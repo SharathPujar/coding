@@ -18,10 +18,20 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code start = [1, 3, 0, 5, 8, 5]}, {@code end = [2, 4, 6, 7, 9, 9]} -&gt; {@code 4}
- *       (select activities [1,2], [3,4], [5,7], [8,9])</li>
- *   <li>{@code start = [10, 12, 20]}, {@code end = [20, 25, 30]} -&gt; {@code 2}
- *       (select [10,20] and [20,30])</li>
+ *   <li>
+ *       Input: {@code start = [1, 3, 0, 5, 8, 5]}, {@code end = [2, 4, 6, 7, 9, 9]}<br>
+ *       Output: {@code 4}<br>
+ *       Explanation: Sort by end time: {@code [1,2], [3,4], [0,6], [5,7], [8,9], [5,9]}. Pick
+ *       {@code [1,2]} (end=2), pick {@code [3,4]} (3 &gt;= 2, end=4), skip {@code [0,6]} (0 &lt; 4),
+ *       pick {@code [5,7]} (5 &gt;= 4, end=7), pick {@code [8,9]} (8 &gt;= 7, end=9), skip {@code [5,9]}.
+ *   </li>
+ *   <li>
+ *       Input: {@code start = [10, 12, 20]}, {@code end = [20, 25, 30]}<br>
+ *       Output: {@code 2}<br>
+ *       Explanation: Already sorted by end time: {@code [10,20], [12,25], [20,30]}. Pick
+ *       {@code [10,20]} (end=20), skip {@code [12,25]} (12 &lt; 20), and pick {@code [20,30]}
+ *       (20 &gt;= 20, touching endpoints do not overlap).
+ *   </li>
  * </ul>
  *
  * <p>Technique: Greedy Sorting by Finish Time — "1. Selection &amp; Scheduling Problems" in

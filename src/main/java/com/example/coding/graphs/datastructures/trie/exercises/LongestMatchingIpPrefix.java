@@ -22,10 +22,14 @@ import java.util.Arrays;
  * prefixes = ["0", "110", "1101", "10"]
  * queries  = ["110101", "110000", "10111", "010", "11100"]
  * Output: ["1101", "110", "10", "0", ""]
+ * Explanation: "110101" matches both "110" and "1101" (longest "1101"); "110000" matches "110";
+ *   "10111" matches "10"; "010" matches "0"; "11100" matches no prefix in the table ("").
  *
  * prefixes = ["", "101"]
  * queries  = ["101", "100", "0"]
  * Output: ["101", "", ""]
+ * Explanation: "101" matches both "" and "101" (longest "101"), whereas "100" and "0" diverge
+ *   from "101" and fall back to the empty default prefix "".
  * </pre>
  *
  * <p>Technique: Binary Trie Traversal Tracking Deepest Word-End Match (Trie.md - Usages: Longest Prefix Matching, IP Routing).

@@ -24,9 +24,20 @@ import java.util.*;
  *
  * <p>Examples:
  * <pre>
- * Input:  "&(|(f))"       -> Output: false
- * Input:  "|(f,f,f,t)"    -> Output: true
- * Input:  "!(&(f,t))"     -> Output: true
+ * Input:  "&(|(f))"
+ * Output: false
+ * Explanation: The inner OR |(f) evaluates to false, and the outer
+ *              AND &(false) evaluates to false.
+ *
+ * Input:  "|(f,f,f,t)"
+ * Output: true
+ * Explanation: Logical OR over [false, false, false, true] returns true
+ *              because at least one inner expression is 't'.
+ *
+ * Input:  "!(&(f,t))"
+ * Output: true
+ * Explanation: The inner AND &(f,t) evaluates to false, and the outer
+ *              NOT !(false) negates it to true.
  * </pre>
  *
  * <p>Technique: Stack-based or recursive parsing of nested boolean operators

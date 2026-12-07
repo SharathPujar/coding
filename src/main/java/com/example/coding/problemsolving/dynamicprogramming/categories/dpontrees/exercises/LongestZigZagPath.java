@@ -22,10 +22,13 @@ import java.util.Queue;
  * <p>Examples:
  * <pre>
  * Input:  root = [1, null, 1, 1, 1, null, null, 1, 1, null, 1, null, null, null, 1]
- * Output: 3  (right -> left -> right)
+ * Output: 3
+ * Explanation: Starting at root.right, alternating right -> left -> right visits 4 nodes along 3 edges
+ *              (the last node only has a right child, so it cannot turn left again).
  *
  * Input:  root = [1, 1, 1, null, 1, null, null, 1, 1, null, 1]
- * Output: 4  (left -> right -> left -> right)
+ * Output: 4
+ * Explanation: Starting at the root, the path left -> right -> left -> right visits 5 nodes across 4 edges.
  * </pre>
  * </p>
  *

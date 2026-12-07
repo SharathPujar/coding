@@ -25,6 +25,8 @@ import java.util.Arrays;
  * <pre>
  * Input:  words = ["wrt", "wrf", "er", "ett", "rftt"]
  * Output: "wertf"
+ * Explanation: Adjacent pairs give edges t -> f ("wrt"/"wrf"), w -> e ("wrf"/"er"),
+ *              r -> t ("er"/"ett"), and e -> r ("ett"/"rftt"). Topological sort yields "wertf".
  *
  * Input:  words = ["z", "x", "z"]
  * Output: ""

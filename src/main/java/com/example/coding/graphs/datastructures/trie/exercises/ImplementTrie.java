@@ -28,10 +28,14 @@ import java.util.Objects;
  * operations = ["insert", "search", "search", "startsWith", "insert", "search"]
  * args       = ["apple",  "apple",  "app",    "app",        "app",    "app"]
  * Output: [true, false, true, true]
+ * Explanation: After inserting "apple", search("apple") is true, search("app") is false (prefix only),
+ *   and startsWith("app") is true. After inserting "app", search("app") becomes true.
  *
  * operations = ["insert", "insert", "search", "startsWith", "search"]
  * args       = ["car",    "card",   "ca",     "card",       "cards"]
  * Output: [false, true, false]
+ * Explanation: After inserting "car" and "card", "ca" is only a prefix so search("ca") is false,
+ *   startsWith("card") is true, and "cards" is not in the trie so search("cards") is false.
  * </pre>
  *
  * <p>Technique: Basic Trie Node, Insert, and Search (Trie.md - Implementation: Node, Insert, Search).

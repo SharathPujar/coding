@@ -19,9 +19,13 @@ package com.example.coding.graphs.strongconnectivity.exercises;
  * <pre>
  * Input:  n = 4, edges = [[0, 1], [1, 2], [2, 3], [3, 0]]
  * Output: true
+ * Explanation: The edges form a directed cycle 0 -> 1 -> 2 -> 3 -> 0 covering all
+ *              4 vertices, so there is a directed path between every pair of vertices.
  *
  * Input:  n = 3, edges = [[0, 1], [1, 2]]
  * Output: false
+ * Explanation: The edges form a one-way chain 0 -> 1 -> 2; vertex 2 cannot reach 0 or 1
+ *              (and 1 cannot reach 0), so the graph is not strongly connected.
  * </pre></p>
  *
  * <p>Technique: Strong Connectivity definition and Kosaraju's Algorithm (see StrongConnectivity.md:

@@ -14,9 +14,19 @@ package com.example.coding.datastructures.hashtable.exercises;
  *
  * <p>Examples:
  * <pre>
- * Input: s = "leetcode"     -> Output: 0
- * Input: s = "loveleetcode" -> Output: 2
- * Input: s = "aabb"         -> Output: -1
+ * Input: s = "leetcode"
+ * Output: 0
+ * Explanation: Character counts are l:1, e:3, t:1, c:1, o:1, d:1; 'l' at index 0 is the
+ * first character with frequency 1.
+ *
+ * Input: s = "loveleetcode"
+ * Output: 2
+ * Explanation: 'l' (indices 0, 4) and 'o' (indices 1, 9) repeat, so 'v' at index 2 is the
+ * first non-repeating character.
+ *
+ * Input: s = "aabb"
+ * Output: -1
+ * Explanation: Both 'a' and 'b' appear twice, so no character has frequency 1.
  * </pre>
  *
  * <p>Technique: 1. Frequency Counting (HashTable.md).

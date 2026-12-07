@@ -19,8 +19,14 @@ import java.util.*;
  *
  * <p>Examples:
  * <pre>
- * Input:  "1 + 1"                  -> Output: 2
- * Input:  "(1+(4+5+2)-3)+(6+8)"    -> Output: 23
+ * Input:  "1 + 1"
+ * Output: 2
+ * Explanation: Adding 1 and 1 directly yields 2.
+ *
+ * Input:  "(1+(4+5+2)-3)+(6+8)"
+ * Output: 23
+ * Explanation: Inner parentheses evaluate first: (4+5+2) = 11, then
+ *              (1+11-3) = 9 and (6+8) = 14; finally 9 + 14 = 23.
  * </pre>
  *
  * <p>Technique: Running sign &amp; total with a stack for parenthesized subexpression state

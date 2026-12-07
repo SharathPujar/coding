@@ -27,6 +27,7 @@ import java.util.Arrays;
  *
  * Input:  n = 3, edges = [[0, 1]], source = 0, destination = 2
  * Output: 0
+ * Explanation: Only edge 0 -> 1 exists, so node 2 is unreachable from source 0 (0 paths).
  * </pre>
  *
  * <p>Technique: Dynamic Programming over Topological Order in a DAG — see {@code DirectedGraphs.md}

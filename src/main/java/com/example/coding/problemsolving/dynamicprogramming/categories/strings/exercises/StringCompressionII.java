@@ -19,10 +19,14 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
  * <p>Examples:
  * <pre>
  *   Input:  s = "aaabcccd", k = 2
- *   Output: 4  (delete 'b' and 'd' -> "aaaccc" -> "a3c3")
+ *   Output: 4
+ *   Explanation: Deleting 'b' (index 3) and 'd' (index 7) leaves "aaaccc", which encodes
+ *     to "a3c3" of length 4 (vs. "a3bc3d", length 6, with 0 deletions).
  *
  *   Input:  s = "aabbaa", k = 2
- *   Output: 2  (delete both 'b' -> "aaaa" -> "a4")
+ *   Output: 2
+ *   Explanation: Deleting both 'b's (indices 2 and 3) merges the two "aa" runs into
+ *     "aaaa", which encodes to "a4" of length 2.
  * </pre>
  *
  * <p>Technique: Template 5 — Position x budget {@code dp[i][k]}

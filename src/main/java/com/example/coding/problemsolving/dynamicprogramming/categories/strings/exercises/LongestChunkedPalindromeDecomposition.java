@@ -21,13 +21,19 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
  * <p>Examples:
  * <pre>
  *   Input:  text = "ghiabcdefhelloadamhelloabcdefghi"
- *   Output: 7  ((ghi)(abcdef)(hello)(adam)(hello)(abcdef)(ghi))
+ *   Output: 7
+ *   Explanation: Matching shortest equal prefix/suffix pairs yields "ghi", "abcdef",
+ *     "hello", and middle "adam", for 7 chunks: (ghi)(abcdef)(hello)(adam)(hello)(abcdef)(ghi).
  *
  *   Input:  text = "merchant"
  *   Output: 1
+ *   Explanation: No non-empty proper prefix equals its matching suffix ("m"!="t",
+ *     "me"!="nt", "mer"!="ant", "merc"!="hant"), so the whole string forms 1 chunk.
  *
  *   Input:  text = "abcba"
  *   Output: 5
+ *   Explanation: Outer characters match greedily ("a"=="a", then "b"=="b", leaving "c"),
+ *     giving 5 single-character chunks: (a)(b)(c)(b)(a).
  * </pre>
  *
  * <p>Technique: Template 3 — Substring DP (interval style)

@@ -21,9 +21,11 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises;
  * <pre>
  * Input: nums = [1, 1, 4, 2, 3], x = 5
  * Output: 2
+ * Explanation: Removing [2, 3] from the right takes 2 operations and reduces x by 2 + 3 = 5, leaving middle subarray [1, 1, 4] of sum 6.
  *
  * Input: nums = [5, 6, 7, 8, 9], x = 4
  * Output: -1
+ * Explanation: Every element is >= 5 > x = 4, so even a single removal from either end overshoots 0.
  * </pre>
  *
  * <p>Technique: Reframing outer removals as longest middle subarray with target sum {@code totalSum - x}

@@ -19,9 +19,19 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code n = 4, edges = [[0,1,10], [0,2,6], [0,3,5], [1,3,15], [2,3,4]]} -&gt; {@code 19}
- *       (edges [2,3,4], [0,3,5], [0,1,10])</li>
- *   <li>{@code n = 4, edges = [[0,1,2], [2,3,3]]} -&gt; {@code -1} (disconnected)</li>
+ *   <li>
+ *       Input: {@code n = 4, edges = [[0,1,10], [0,2,6], [0,3,5], [1,3,15], [2,3,4]]}<br>
+ *       Output: {@code 19}<br>
+ *       Explanation: Sort edges by weight: {@code [2,3,4], [0,3,5], [0,2,6], [0,1,10], [1,3,15]}.
+ *       Pick {@code [2,3,4]} and {@code [0,3,5]}, skip {@code [0,2,6]} (0 and 2 already connected),
+ *       and pick {@code [0,1,10]} to connect all 4 vertices with weight 4 + 5 + 10 = 19.
+ *   </li>
+ *   <li>
+ *       Input: {@code n = 4, edges = [[0,1,2], [2,3,3]]}<br>
+ *       Output: {@code -1}<br>
+ *       Explanation: Adding both edges forms two separate components {@code {0, 1}} and
+ *       {@code {2, 3}}. Only 2 edges (&lt; n - 1 = 3) are available, so the graph is disconnected.
+ *   </li>
  * </ul>
  *
  * <p>Technique: Kruskal's / Prim's MST — "2. Graph Algorithms (Minimum Spanning Trees &amp; Paths)"

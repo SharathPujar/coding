@@ -27,9 +27,13 @@ import java.util.Arrays;
  * <pre>
  * Input:  operations = ["push", "push", "peek", "pop", "empty"], values = [1, 2, 0, 0, 0]
  * Output: [1, 1, 0]
+ * Explanation: push(1) and push(2) yield queue [1, 2]; peek() returns 1, pop() removes and returns 1 (leaving [2]),
+ *              and empty() returns 0 because the queue is non-empty.
  *
  * Input:  operations = ["push", "push", "pop", "push", "pop", "pop", "empty"], values = [10, 20, 0, 30, 0, 0, 0]
  * Output: [10, 20, 30, 1]
+ * Explanation: push(10), push(20) -> [10, 20]; pop() returns 10 (leaving [20]); push(30) -> [20, 30];
+ *              two pop() calls return 20 and 30 in FIFO order (leaving []); empty() returns 1.
  * </pre>
  *
  * <p>Technique: Stack design / two-stack data structure (Stacks.md -> Patterns -> Design).

@@ -22,8 +22,19 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code n = 7, cuts = [1, 3, 4, 5]} -&gt; {@code 16}</li>
- *   <li>{@code n = 9, cuts = [5, 6, 1, 4, 2]} -&gt; {@code 22}</li>
+ *   <li>
+ *     Input: {@code n = 7, cuts = [1, 3, 4, 5]}<br>
+ *     Output: {@code 16}<br>
+ *     Explanation: Cutting in order {@code [3, 1, 5, 4]} incurs costs 7 on {@code [0, 7]} at 3,
+ *     3 on {@code [0, 3]} at 1, 4 on {@code [3, 7]} at 5, and 2 on {@code [3, 5]} at 4, totaling 7 + 3 + 4 + 2 = 16.
+ *   </li>
+ *   <li>
+ *     Input: {@code n = 9, cuts = [5, 6, 1, 4, 2]}<br>
+ *     Output: {@code 22}<br>
+ *     Explanation: Cutting in order {@code [4, 2, 1, 6, 5]} incurs costs 9 on {@code [0, 9]} at 4,
+ *     4 on {@code [0, 4]} at 2, 2 on {@code [0, 2]} at 1, 5 on {@code [4, 9]} at 6, and 2 on {@code [4, 6]} at 5,
+ *     totaling 9 + 4 + 2 + 5 + 2 = 22.
+ *   </li>
  * </ul>
  *
  * <p>Technique practised: <b>Knuth Optimization</b> (Optimizations.md, Section 6).

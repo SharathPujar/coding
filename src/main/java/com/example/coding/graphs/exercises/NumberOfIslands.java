@@ -16,10 +16,17 @@ package com.example.coding.graphs.exercises;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: grid = [['1','1','0'],['1','1','0'],['0','0','1']] -&gt; Output: 2</li>
- *   <li>Input: grid = [['0','0'],['0','0']] -&gt; Output: 0</li>
- * </ul>
+ * <pre>
+ * Input: grid = [['1','1','0'],['1','1','0'],['0','0','1']]
+ * Output: 2
+ * Explanation: The top-left 2x2 block of '1's forms one island, and the isolated '1' at
+ * (2,2) forms a second island (diagonal cells do not connect).
+ *
+ * Input: grid = [['0','0'],['0','0']]
+ * Output: 0
+ * Explanation: Every cell in the grid is '0' (water), so there are no land components
+ * to form an island.
+ * </pre>
  *
  * <p>Technique: Graph Traversal (DFS / BFS connected components on an implicit grid graph).
  * (Graphs.md: "# Traversal")

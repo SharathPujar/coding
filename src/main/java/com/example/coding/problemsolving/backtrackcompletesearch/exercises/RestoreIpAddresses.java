@@ -22,9 +22,13 @@ import java.util.List;
  * <pre>
  * Input: s = "25525511135"
  * Output: ["255.255.11.135", "255.255.111.35"]
+ * Explanation: To partition 11 digits into 4 octets <= 255, the first two octets must be "255"
+ * and "255" (shorter prefixes like "25" leave "525..." > 255), leaving "11135" as "11"."135" or "111"."35".
  *
  * Input: s = "0000"
  * Output: ["0.0.0.0"]
+ * Explanation: Each '0' must form its own single-digit octet because multi-digit octets
+ * starting with '0' (such as "00") have invalid leading zeros.
  * </pre>
  *
  * <p>Technique practised: String partitioning backtracking with prefix validity checks

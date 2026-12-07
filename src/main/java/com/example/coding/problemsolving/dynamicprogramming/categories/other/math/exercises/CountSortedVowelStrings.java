@@ -13,10 +13,18 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.ma
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>n = 1 -&gt; 5 ("a", "e", "i", "o", "u")</li>
- *   <li>n = 2 -&gt; 15 ("aa", "ae", "ai", "ao", "au", "ee", "ei", ..., "uu")</li>
- * </ul>
+ * <pre>
+ * Input: n = 1
+ * Output: 5
+ * Explanation: The 5 sorted vowel strings of length 1 are "a", "e", "i", "o", "u"
+ * (C(1 + 4, 4) = 5).
+ *
+ * Input: n = 2
+ * Output: 15
+ * Explanation: Starting with 'a' gives 5 strings ("aa".."au"), 'e' gives 4 ("ee".."eu"),
+ * 'i' gives 3 ("ii".."iu"), 'o' gives 2 ("oo", "ou"), and 'u' gives 1 ("uu"):
+ * 5 + 4 + 3 + 2 + 1 = 15 (C(2 + 4, 4) = 15).
+ * </pre>
  *
  * <p>Technique: Combinatorics / Counting Dynamic Programming over vowel states
  * (see Math.md, section "### Medium" - Count Sorted Vowel Strings).

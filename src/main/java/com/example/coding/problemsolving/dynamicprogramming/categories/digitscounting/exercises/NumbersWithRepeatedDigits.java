@@ -19,7 +19,8 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.digitsco
  *
  * Input: n = 100
  * Output: 10
- * Explanation: 11, 22, 33, 44, 55, 66, 77, 88, 99, and 100.
+ * Explanation: The 10 integers in [1, 100] with repeated digits are 11, 22, 33, 44, 55, 66, 77,
+ * 88, 99 (repeated non-zero digit), and 100 (repeated 0).
  * </pre>
  *
  * <p>Technique practised: Bitmask Digit DP with {@code (index, tight, started, usedMask)}

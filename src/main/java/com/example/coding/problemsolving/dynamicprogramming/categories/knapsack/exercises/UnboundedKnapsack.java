@@ -18,8 +18,13 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * capacity = 100, weights = [1, 50], values = [1, 30] -> 100
- * capacity = 8, weights = [1, 3, 4, 5], values = [10, 40, 50, 70] -> 110
+ * Input: capacity = 100, weights = [1, 50], values = [1, 30]
+ * Output: 100
+ * Explanation: Item 0 (weight 1, value 1) can be reused 100 times for value 100, beating item 1 (weight 50, value 30, at most 60 for two).
+ *
+ * Input: capacity = 8, weights = [1, 3, 4, 5], values = [10, 40, 50, 70]
+ * Output: 110
+ * Explanation: Taking item 1 (weight 3, value 40) and item 3 (weight 5, value 70) fills capacity 3 + 5 = 8 for maximum value 40 + 70 = 110.
  * </pre>
  *
  * <p>Technique: Unbounded Knapsack (see {@code Knapsack.md} section "Unbounded Knapsack").

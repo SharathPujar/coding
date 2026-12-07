@@ -20,10 +20,14 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.dpontree
  * <p>Examples:
  * <pre>
  * Input:  nums = [2, 1, 3]
- * Output: 1  ([2, 3, 1])
+ * Output: 1
+ * Explanation: The root must be 2, leaving left = [1] and right = [3]; there are C(2, 1) = 2 ways to interleave them ([2, 1, 3] and [2, 3, 1]).
+ *              Excluding the original array leaves 2 - 1 = 1 reordering: [2, 3, 1].
  *
  * Input:  nums = [3, 4, 5, 1, 2]
  * Output: 5
+ * Explanation: Root is 3, splitting into left = [1, 2] (1 valid order) and right = [4, 5] (1 valid order).
+ *              Interleaving the two size-2 groups gives C(4, 2) * 1 * 1 = 6 total orderings; subtracting the original gives 6 - 1 = 5.
  * </pre>
  * </p>
  *

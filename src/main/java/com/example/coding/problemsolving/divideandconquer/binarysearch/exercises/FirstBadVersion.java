@@ -18,8 +18,13 @@ import java.util.function.IntPredicate;
  *
  * <p>Examples:
  * <pre>
- *   Input: n = 5, bad = 4  ->  Output: 4
- *   Input: n = 1, bad = 1  ->  Output: 1
+ *   Input: n = 5, bad = 4
+ *   Output: 4
+ *   Explanation: isBadVersion(1..3) returns false, while isBadVersion(4) and isBadVersion(5) return true, so 4 is the first bad version.
+ *
+ *   Input: n = 1, bad = 1
+ *   Output: 1
+ *   Explanation: Only version 1 exists and isBadVersion(1) returns true, so the first bad version is 1.
  * </pre>
  *
  * <p>Technique: Lower Bound on a Monotonic Boolean Predicate

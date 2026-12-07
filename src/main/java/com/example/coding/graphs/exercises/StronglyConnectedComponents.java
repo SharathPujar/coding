@@ -18,10 +18,17 @@ package com.example.coding.graphs.exercises;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: n = 5, edges = [[1,0],[0,2],[2,1],[0,3],[3,4]] -&gt; Output: 3 ({0,1,2}, {3}, {4})</li>
- *   <li>Input: n = 4, edges = [[0,1],[1,2],[2,3],[3,0]] -&gt; Output: 1</li>
- * </ul>
+ * <pre>
+ * Input: n = 5, edges = [[1,0],[0,2],[2,1],[0,3],[3,4]]
+ * Output: 3 ({0,1,2}, {3}, {4})
+ * Explanation: Vertices {0, 1, 2} form a directed cycle (0 -> 2 -> 1 -> 0) in one SCC,
+ * while 0 -> 3 -> 4 has no return paths, leaving {3} and {4} as separate SCCs (3 total).
+ *
+ * Input: n = 4, edges = [[0,1],[1,2],[2,3],[3,0]]
+ * Output: 1
+ * Explanation: The edges form a single directed cycle 0 -> 1 -> 2 -> 3 -> 0 visiting all 4
+ * vertices, so all vertices are mutually reachable in 1 SCC.
+ * </pre>
  *
  * <p>Technique: Strongly Connected Components (Kosaraju's two-pass DFS or Tarjan's algorithm).
  * (Graphs.md: "# Strong Connectivity")

@@ -19,8 +19,12 @@ import java.util.Objects;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: head = [4, 2, 1, 3] -> Output: [1, 2, 3, 4]</li>
- *   <li>Input: head = [-1, 5, 3, 4, 0] -> Output: [-1, 0, 3, 4, 5]</li>
+ *   <li>Input: head = [4, 2, 1, 3]<br>
+ *       Output: [1, 2, 3, 4]<br>
+ *       Explanation: Insert each node into the sorted prefix in order: [4] -> [2, 4] -> [1, 2, 4] -> [1, 2, 3, 4].</li>
+ *   <li>Input: head = [-1, 5, 3, 4, 0]<br>
+ *       Output: [-1, 0, 3, 4, 5]<br>
+ *       Explanation: The sorted prefix grows step by step: [-1] -> [-1, 5] -> [-1, 3, 5] -> [-1, 3, 4, 5] -> [-1, 0, 3, 4, 5].</li>
  * </ul>
  *
  * <p>Technique practised: Sorting Linked Lists — Pointer-Based Insertion Sort

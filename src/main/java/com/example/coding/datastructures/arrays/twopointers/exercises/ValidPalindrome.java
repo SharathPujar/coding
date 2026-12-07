@@ -16,8 +16,15 @@ package com.example.coding.datastructures.arrays.twopointers.exercises;
  *
  * <p>Examples:
  * <pre>
- * Input:  s = "A man, a plan, a canal: Panama" -> Output: true
- * Input:  s = "race a car"                     -> Output: false
+ * Input:       s = "A man, a plan, a canal: Panama"
+ * Output:      true
+ * Explanation: Keeping only alphanumeric characters and lowercasing produces
+ *              "amanaplanacanalpanama", which reads the same forward and backward.
+ *
+ * Input:       s = "race a car"
+ * Output:      false
+ * Explanation: After stripping spaces and lowercasing to "raceacar", two pointers match
+ *              'r', 'a', 'c' from both ends, then 'e' (idx 3) != 'a' (idx 4).
  * </pre>
  *
  * <p>Technique practised: Running from both ends of an array — Checking if a String is a Palindrome

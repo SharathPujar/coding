@@ -28,8 +28,16 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.me
  *
  * <p>Examples:
  * <pre>
- * Input: s1 = "great", s2 = "rgeat" -> Output: true
- * Input: s1 = "abcde", s2 = "caebd" -> Output: false
+ * Input: s1 = "great", s2 = "rgeat"
+ * Output: true
+ * Explanation: Split "great" into "gr" + "eat" (keep order). Swap "gr" into
+ *              "rg" and keep "eat" unchanged to form "rg" + "eat" = "rgeat".
+ *
+ * Input: s1 = "abcde", s2 = "caebd"
+ * Output: false
+ * Explanation: No top-level split of "abcde" matches character multisets in "caebd":
+ *              "a"/"e" aren't at the ends (1+4, 4+1), "ab" != "ca"/"bd" (2+3),
+ *              and "de" != "bd"/"ca" (3+2).
  * </pre>
  *
  * <p>Technique: Top-down Memoization on substring pairs / index intervals (practises

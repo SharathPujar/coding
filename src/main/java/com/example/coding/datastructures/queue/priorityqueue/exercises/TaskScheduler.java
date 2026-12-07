@@ -23,8 +23,15 @@ import java.util.Queue;
  *
  * <p>Examples:
  * <pre>
- * Input: tasks = ['A', 'A', 'A', 'B', 'B', 'B'], n = 2 -> Output: 8
- * Input: tasks = ['A', 'C', 'A', 'B', 'D', 'B'], n = 1 -> Output: 6
+ * Input: tasks = ['A', 'A', 'A', 'B', 'B', 'B'], n = 2
+ * Output: 8
+ * Explanation: A and B each appear 3 times with cooldown n=2; one optimal schedule is
+ * A -> B -> idle -> A -> B -> idle -> A -> B, taking 8 intervals.
+ *
+ * Input: tasks = ['A', 'C', 'A', 'B', 'D', 'B'], n = 1
+ * Output: 6
+ * Explanation: With cooldown n=1 and enough distinct tasks, a schedule like
+ * A -> B -> C -> A -> B -> D satisfies the gap without idle intervals, taking 6 intervals.
  * </pre>
  *
  * <p>Technique: Minimum Number (PriorityQueue.md &rarr; Patterns &rarr; Minimum Number) using a

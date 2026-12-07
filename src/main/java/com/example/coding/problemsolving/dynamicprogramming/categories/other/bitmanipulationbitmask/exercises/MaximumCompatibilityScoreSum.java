@@ -16,12 +16,17 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.bi
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: {@code students = [[1,1,0],[1,0,1],[0,0,1]], mentors = [[1,0,0],[0,0,1],[1,1,0]]}
- *       -&gt; Output: {@code 8}</li>
- *   <li>Input: {@code students = [[0,0],[0,0],[0,0]], mentors = [[1,1],[1,1],[1,1]]}
- *       -&gt; Output: {@code 0}</li>
- * </ul>
+ * <pre>
+ * Input: students = [[1,1,0],[1,0,1],[0,0,1]], mentors = [[1,0,0],[0,0,1],[1,1,0]]
+ * Output: 8
+ * Explanation: Pair student 0 with mentor 2 (score 3), student 1 with mentor 0 (score 2),
+ *              and student 2 with mentor 1 (score 3), giving total compatibility 3 + 2 + 3 = 8.
+ *
+ * Input: students = [[0,0],[0,0],[0,0]], mentors = [[1,1],[1,1],[1,1]]
+ * Output: 0
+ * Explanation: Every student answered [0, 0] while every mentor answered [1, 1],
+ *              so all pairs have 0 matching answers and any assignment totals 0.
+ * </pre>
  *
  * <p>Technique practised: Assignment / Matching Bitmask DP using {@code Integer.bitCount(mask)}
  * (see {@code BitManipulationBitmask.md} - "Minimum XOR Sum of Two Arrays - Bitmask DP").

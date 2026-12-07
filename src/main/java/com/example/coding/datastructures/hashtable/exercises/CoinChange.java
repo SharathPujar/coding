@@ -17,8 +17,15 @@ package com.example.coding.datastructures.hashtable.exercises;
  *
  * <p>Examples:
  * <pre>
- * Input: coins = [1, 2, 5], amount = 11 -> Output: 3  (5 + 5 + 1)
- * Input: coins = [2], amount = 3        -> Output: -1
+ * Input: coins = [1, 2, 5], amount = 11
+ * Output: 3
+ * Explanation: 11 can be formed with 3 coins via 5 + 5 + 1 = 11; at most 10 is reachable
+ * with 2 coins (5 + 5), so 3 is the minimum.
+ *
+ * Input: coins = [2], amount = 3
+ * Output: -1
+ * Explanation: Only coins of value 2 exist, so every combination sums to an even number
+ * and cannot equal 3.
  * </pre>
  *
  * <p>Technique: 9. HashMap as Cache (HashTable.md).

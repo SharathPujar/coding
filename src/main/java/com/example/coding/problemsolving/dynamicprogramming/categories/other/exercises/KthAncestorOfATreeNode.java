@@ -20,8 +20,12 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: n = 7, parent = [-1, 0, 0, 1, 1, 2, 2], queries = [[3, 1], [5, 2], [6, 3]]
- *       -&gt; Output: [1, 0, -1]</li>
+ *   <li>
+ *     Input: n = 7, parent = [-1, 0, 0, 1, 1, 2, 2], queries = [[3, 1], [5, 2], [6, 3]]<br>
+ *     Output: [1, 0, -1]<br>
+ *     Explanation: For [3, 1], parent[3] = 1; for [5, 2], 5 -&gt; 2 -&gt; 0 gives 0; for [6, 3],
+ *     6 -&gt; 2 -&gt; 0 reaches the root in 2 steps, so a 3rd ancestor does not exist (-1).
+ *   </li>
  * </ul>
  *
  * <p>Technique: Binary Lifting (Other.md: "Binary Lifting" - precomputing 2^j-th ancestors in

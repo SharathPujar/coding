@@ -16,8 +16,18 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code dist = [[0, 10, 15, 20], [10, 0, 35, 25], [15, 35, 0, 30], [20, 25, 30, 0]]} -&gt; {@code 80} (0 -&gt; 1 -&gt; 3 -&gt; 2 -&gt; 0)</li>
- *   <li>{@code dist = [[0, 5], [7, 0]]} -&gt; {@code 12} (0 -&gt; 1 -&gt; 0)</li>
+ *   <li>
+ *     Input: {@code dist = [[0, 10, 15, 20], [10, 0, 35, 25], [15, 35, 0, 30], [20, 25, 30, 0]]}<br>
+ *     Output: {@code 80}<br>
+ *     Explanation: The minimum Hamiltonian cycle is {@code 0 -> 1 -> 3 -> 2 -> 0} with total cost
+ *     {@code dist[0][1] + dist[1][3] + dist[3][2] + dist[2][0] = 10 + 25 + 30 + 15 = 80}.
+ *   </li>
+ *   <li>
+ *     Input: {@code dist = [[0, 5], [7, 0]]}<br>
+ *     Output: {@code 12}<br>
+ *     Explanation: The only Hamiltonian cycle visiting both cities is {@code 0 -> 1 -> 0} with cost
+ *     {@code dist[0][1] + dist[1][0] = 5 + 7 = 12}.
+ *   </li>
  * </ul>
  *
  * <p>Technique practised: <b>Bitmasking</b> (Optimizations.md, Section 4).

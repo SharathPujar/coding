@@ -17,8 +17,12 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: grid = [[1, 3, 1], [1, 5, 1], [4, 2, 1]] -&gt; Output: 7 (path 1 -&gt; 3 -&gt; 1 -&gt; 1 -&gt; 1)</li>
- *   <li>Input: grid = [[1, 2, 3], [4, 5, 6]] -&gt; Output: 12 (path 1 -&gt; 2 -&gt; 3 -&gt; 6)</li>
+ *   <li>Input: grid = [[1, 3, 1], [1, 5, 1], [4, 2, 1]]<br>
+ *       Output: 7<br>
+ *       Explanation: Minimum path sums per cell are [[1, 4, 5], [2, 7, 6], [6, 8, 7]]; the path 1 -&gt; 3 -&gt; 1 -&gt; 1 -&gt; 1 (right, right, down, down) minimizes the sum at 7.</li>
+ *   <li>Input: grid = [[1, 2, 3], [4, 5, 6]]<br>
+ *       Output: 12<br>
+ *       Explanation: Minimum path sums per cell are [[1, 3, 6], [5, 8, 12]]; the path 1 -&gt; 2 -&gt; 3 -&gt; 6 (right, right, down) gives the minimum sum 12.</li>
  * </ul>
  *
  * <p>Technique: 2D Grid DP / Traversal

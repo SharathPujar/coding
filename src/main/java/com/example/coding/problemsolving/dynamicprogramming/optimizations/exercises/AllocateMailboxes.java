@@ -19,8 +19,18 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code houses = [1, 4, 8, 10, 20], k = 3} -&gt; {@code 5}</li>
- *   <li>{@code houses = [2, 3, 5, 12, 18], k = 2} -&gt; {@code 9}</li>
+ *   <li>
+ *     Input: {@code houses = [1, 4, 8, 10, 20], k = 3}<br>
+ *     Output: {@code 5}<br>
+ *     Explanation: Place mailboxes at positions 4 (serving [1, 4]), 9 (serving [8, 10]), and 20
+ *     (serving [20]); distances are (|1 - 4| + |4 - 4|) + (|8 - 9| + |10 - 9|) + |20 - 20| = 3 + 2 + 0 = 5.
+ *   </li>
+ *   <li>
+ *     Input: {@code houses = [2, 3, 5, 12, 18], k = 2}<br>
+ *     Output: {@code 9}<br>
+ *     Explanation: Place mailboxes at positions 3 (serving [2, 3, 5]) and 15 (serving [12, 18]);
+ *     distances are (|2 - 3| + |3 - 3| + |5 - 3|) + (|12 - 15| + |18 - 15|) = 3 + 6 = 9.
+ *   </li>
  * </ul>
  *
  * <p>Technique practised: <b>Divide and Conquer DP (DP with Monotonicity)</b> (Optimizations.md, Section 5).

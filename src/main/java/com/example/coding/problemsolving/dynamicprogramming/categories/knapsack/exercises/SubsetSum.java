@@ -18,8 +18,13 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * nums = [3, 34, 4, 12, 5, 2], target = 9 -> true   (4 + 5 = 9)
- * nums = [3, 34, 4, 12, 5, 2], target = 30 -> false
+ * Input: nums = [3, 34, 4, 12, 5, 2], target = 9
+ * Output: true
+ * Explanation: The subset [4, 5] (indices 2 and 4) sums to 4 + 5 = 9 (as does [3, 4, 2]).
+ *
+ * Input: nums = [3, 34, 4, 12, 5, 2], target = 30
+ * Output: false
+ * Explanation: Element 34 exceeds 30 so it cannot be used, and the remaining elements [3, 4, 12, 5, 2] sum to only 26 < 30.
  * </pre>
  *
  * <p>Technique: Subset Sum (see {@code Knapsack.md} section "Subset Sum").

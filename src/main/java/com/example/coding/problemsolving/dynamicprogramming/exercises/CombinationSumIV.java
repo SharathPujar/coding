@@ -18,10 +18,17 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: nums = [1, 2, 3], target = 4 -&gt; Output: 7</li>
- *   <li>Input: nums = [9], target = 3 -&gt; Output: 0</li>
- * </ul>
+ * <pre>
+ * Input: nums = [1, 2, 3], target = 4
+ * Output: 7
+ * Explanation: Starting from dp[0] = 1, we get dp[1] = 1, dp[2] = 2, dp[3] = 4, and
+ * dp[4] = dp[3] + dp[2] + dp[1] = 7 sequences: (1,1,1,1), (1,1,2), (1,2,1), (2,1,1),
+ * (1,3), (2,2), and (3,1).
+ *
+ * Input: nums = [9], target = 3
+ * Output: 0
+ * Explanation: The only coin value 9 exceeds target 3 (3 - 9 &lt; 0), so no sequence can sum to 3.
+ * </pre>
  *
  * <p>Technique: Counting problems (calculating the number of possible solutions) — see
  * {@code DynamicProgramming.md} section "Categories -&gt; Counting problems".

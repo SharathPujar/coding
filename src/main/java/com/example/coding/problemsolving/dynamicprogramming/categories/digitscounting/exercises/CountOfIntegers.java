@@ -20,10 +20,13 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.digitsco
  * <pre>
  * Input: num1 = "1", num2 = "12", minSum = 1, maxSum = 8
  * Output: 11
- * Explanation: Every integer in [1, 12] except 9 has digit sum in [1, 8].
+ * Explanation: Digit sums of 1..12 are 1, 2, 3, 4, 5, 6, 7, 8, 9, 1, 2, 3;
+ * every integer except 9 (sum 9 > 8) has digit sum in [1, 8], leaving 11.
  *
  * Input: num1 = "1", num2 = "5", minSum = 1, maxSum = 5
  * Output: 5
+ * Explanation: Integers 1, 2, 3, 4, 5 have digit sums 1, 2, 3, 4, 5, all within [1, 5],
+ * giving 5 valid integers.
  * </pre>
  *
  * <p>Technique practised: String-bounded Digit DP with {@code dp[index][tight][sum]} and modulo

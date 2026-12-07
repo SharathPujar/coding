@@ -14,10 +14,17 @@ package com.example.coding.problemsolving.dynamicprogramming.exercises;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: s = "bbbab" -&gt; Output: 4 ("bbbb")</li>
- *   <li>Input: s = "cbbd" -&gt; Output: 2 ("bb")</li>
- * </ul>
+ * <pre>
+ * Input: s = "bbbab"
+ * Output: 4
+ * Explanation: Deleting 'a' at index 3 leaves "bbbb" (indices 0, 1, 2, 4), a palindrome of
+ * length 4; the full string is not a palindrome since s[1] ('b') != s[3] ('a').
+ *
+ * Input: s = "cbbd"
+ * Output: 2
+ * Explanation: Indices 1 and 2 form the palindrome "bb" (dp[1][2] = 2), while 'c' (index 0)
+ * and 'd' (index 3) have no matching pair, so dp[0][3] = max(dp[1][3], dp[0][2]) = 2.
+ * </pre>
  *
  * <p>Technique: Right-to-left looping for suffix/interval DP ({@code dp[i][j]} depends on
  * {@code dp[i+1][j-1]}, {@code dp[i+1][j]}, and {@code dp[i][j-1]}) — see

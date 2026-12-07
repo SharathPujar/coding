@@ -15,10 +15,13 @@ package com.example.coding.graphs.datastructures.trie.exercises;
  * <p>Examples:
  * <pre>
  * nums = [3, 10, 5, 25, 2, 8]
- * Output: 28  (since 5 ^ 25 = 28)
+ * Output: 28
+ * Explanation: Pairing 5 (00101) and 25 (11001) yields 5 ^ 25 = 11100 (binary) = 28,
+ *   which is the largest XOR across all pairs (i, j).
  *
  * nums = [5]
  * Output: 0
+ * Explanation: Only index pair (0, 0) exists, and 5 ^ 5 = 0.
  * </pre>
  *
  * <p>Technique: Bitwise Trie Greedy Bit-Prefix Matching (Trie.md - Usages: Longest Prefix Matching).

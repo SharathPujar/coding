@@ -22,10 +22,14 @@ import java.util.Queue;
  * <p>Examples:
  * <pre>
  * Input:  root = [3, 2, 3, null, 3, null, 1]
- * Output: 7  (rob 3 + 3 + 1)
+ * Output: 7
+ * Explanation: Robbing root (3) skips its children (2 and 3) and allows robbing both grandchildren (3 and 1) for 3 + 3 + 1 = 7.
+ *              Skipping root yields at most max(2, 3) + max(3, 1) = 3 + 3 = 6.
  *
  * Input:  root = [3, 4, 5, 1, 3, null, 1]
- * Output: 9  (rob 4 + 5)
+ * Output: 9
+ * Explanation: Skipping root (3) and robbing its two children (4 and 5) gives 4 + 5 = 9.
+ *              Robbing root (3) with grandchildren (1, 3, 1) yields only 3 + 1 + 3 + 1 = 8.
  * </pre>
  * </p>
  *

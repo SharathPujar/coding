@@ -18,8 +18,12 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: nums = [1, 1, 1, 1, 1], target = 2 -&gt; Output: 2</li>
- *   <li>Input: nums = [-1, 3, 5, 1, 4, 2, -9], target = 6 -&gt; Output: 2 ([5, 1] and [4, 2])</li>
+ *   <li>Input: nums = [1, 1, 1, 1, 1], target = 2<br>
+ *       Output: 2<br>
+ *       Explanation: Each matching subarray needs two 1s; taking [1, 1] at indices 0..1 and [1, 1] at indices 2..3 yields 2 non-overlapping subarrays (leaving a single 1 at index 4).</li>
+ *   <li>Input: nums = [-1, 3, 5, 1, 4, 2, -9], target = 6<br>
+ *       Output: 2<br>
+ *       Explanation: Prefix sums are [-1, 2, 7, 8, 12, 14, 5]; greedy left-to-right matching finds [5, 1] at indices 2..3 (8 - 6 = 2 seen at 1) and [4, 2] at indices 4..5 (14 - 6 = 8 seen at 3), giving 2 subarrays.</li>
  * </ul>
  *
  * <p>Technique: Prefix Sum + HashMap with greedy non-overlapping boundary

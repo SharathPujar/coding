@@ -18,11 +18,22 @@ package com.example.coding.problemsolving.dynamicprogramming.exercises;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: s = "12" -&gt; Output: 2 ("AB" or "L")</li>
- *   <li>Input: s = "226" -&gt; Output: 3 ("BZ", "VF", "BBF")</li>
- *   <li>Input: s = "06" -&gt; Output: 0</li>
- * </ul>
+ * <pre>
+ * Input: s = "12"
+ * Output: 2
+ * Explanation: With dp[0] = 1 and dp[1] = 1 ('1' -> "A"), index 2 pairs "12" -> "L" and
+ * extends '2' -> "B", giving dp[2] = dp[1] + dp[0] = 2 ("AB" and "L").
+ *
+ * Input: s = "226"
+ * Output: 3
+ * Explanation: dp[1] = 1 ("B"), dp[2] = dp[1] + dp[0] = 2 ("BB", "V" from "22"), and
+ * dp[3] = dp[2] + dp[1] = 3 ("BBF", "VF", and "BZ" from "2" + "26").
+ *
+ * Input: s = "06"
+ * Output: 0
+ * Explanation: Leading '0' at index 0 has no valid mapping (1..26), so dp[1] = 0 and "06"
+ * is not a valid two-digit code for 'F' ("6"), leaving dp[2] = 0.
+ * </pre>
  *
  * <p>Technique: DP array sizing {@code n + 1} (empty prefix base case {@code dp[0]}) — see
  * {@code DynamicProgramming.md} section "Observations -&gt; 1. DP size - why n+1?".

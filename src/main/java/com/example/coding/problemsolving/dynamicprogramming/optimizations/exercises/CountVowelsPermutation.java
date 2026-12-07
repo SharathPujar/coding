@@ -22,9 +22,25 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code n = 1} -&gt; {@code 5}</li>
- *   <li>{@code n = 2} -&gt; {@code 10}</li>
- *   <li>{@code n = 5} -&gt; {@code 68}</li>
+ *   <li>
+ *     Input: {@code n = 1}<br>
+ *     Output: {@code 5}<br>
+ *     Explanation: Each of the 5 vowels forms a valid length-1 string: {@code "a"}, {@code "e"},
+ *     {@code "i"}, {@code "o"}, and {@code "u"}.
+ *   </li>
+ *   <li>
+ *     Input: {@code n = 2}<br>
+ *     Output: {@code 10}<br>
+ *     Explanation: Valid 2-letter strings by starting vowel are {@code "ae"} (1), {@code "ea", "ei"} (2),
+ *     {@code "ia", "ie", "io", "iu"} (4), {@code "oi", "ou"} (2), and {@code "ua"} (1), totaling 10.
+ *   </li>
+ *   <li>
+ *     Input: {@code n = 5}<br>
+ *     Output: {@code 68}<br>
+ *     Explanation: Counts ending in {@code (a, e, i, o, u)} evolve from length 1: {@code (1, 1, 1, 1, 1)}
+ *     -&gt; length 2: {@code (3, 2, 2, 1, 2)} -&gt; length 3: {@code (6, 5, 3, 2, 3)}
+ *     -&gt; length 4: {@code (11, 9, 7, 3, 5)} -&gt; length 5: {@code (21, 18, 12, 7, 10)}, summing to 68.
+ *   </li>
  * </ul>
  *
  * <p>Technique practised: <b>Matrix Exponentiation</b> (Optimizations.md, Section 13).

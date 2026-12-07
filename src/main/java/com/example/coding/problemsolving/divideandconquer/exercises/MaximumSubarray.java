@@ -16,9 +16,16 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: {@code nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]} -> Output: {@code 6}
- *       (subarray {@code [4, -1, 2, 1]} has the largest sum)</li>
- *   <li>Input: {@code nums = [5, 4, -1, 7, 8]} -> Output: {@code 23}</li>
+ *   <li>Input: {@code nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]}<br>
+ *       Output: {@code 6}<br>
+ *       Explanation: The contiguous subarray {@code nums[3..6] = [4, -1, 2, 1]} has sum
+ *       {@code 4 + (-1) + 2 + 1 = 6} (combining left suffix {@code [4, -1]} = {@code 3} and right
+ *       prefix {@code [2, 1]} = {@code 3} across the midpoint), which is the maximum possible.</li>
+ *   <li>Input: {@code nums = [5, 4, -1, 7, 8]}<br>
+ *       Output: {@code 23}<br>
+ *       Explanation: Taking the entire array {@code nums[0..4] = [5, 4, -1, 7, 8]} yields
+ *       {@code 5 + 4 - 1 + 7 + 8 = 23}; including {@code -1} bridges {@code [5, 4]} ({@code 9}) and
+ *       {@code [7, 8]} ({@code 15}), beating either side alone.</li>
  * </ul>
  *
  * <p>Technique practised: General Divide, Conquer, and Combine strategy

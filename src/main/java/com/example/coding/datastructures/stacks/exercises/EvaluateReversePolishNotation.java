@@ -22,11 +22,11 @@ import java.util.Arrays;
  * <pre>
  * Input:  tokens = ["2", "1", "+", "3", "*"]
  * Output: 9
- * Explanation: ((2 + 1) * 3) = 9
+ * Explanation: Push 2 and 1; "+" pops them for 2 + 1 = 3. Push 3; "*" pops 3 and 3 for ((2 + 1) * 3) = 9.
  *
  * Input:  tokens = ["4", "13", "5", "/", "+"]
  * Output: 6
- * Explanation: (4 + (13 / 5)) = 6
+ * Explanation: Push 4, 13, 5; "/" pops 13 and 5 for 13 / 5 = 2 (truncating toward zero), then "+" computes 4 + 2 = 6.
  * </pre>
  *
  * <p>Technique: Expression evaluation (Stacks.md -> Patterns -> Expression evaluation).

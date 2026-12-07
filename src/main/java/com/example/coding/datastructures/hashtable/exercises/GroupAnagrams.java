@@ -22,8 +22,12 @@ import java.util.List;
  * <pre>
  * Input: strs = ["eat", "tea", "tan", "ate", "nat", "bat"]
  * Output: [["bat"], ["nat", "tan"], ["ate", "eat", "tea"]]
+ * Explanation: Grouping by sorted letters gives "abt" -> ["bat"], "ant" -> ["nat", "tan"],
+ * and "aet" -> ["ate", "eat", "tea"].
  *
- * Input: strs = [""] -> Output: [[""]]
+ * Input: strs = [""]
+ * Output: [[""]]
+ * Explanation: The single empty string "" forms one group containing itself.
  * </pre>
  *
  * <p>Technique: 4. Grouping Pattern (HashTable.md).

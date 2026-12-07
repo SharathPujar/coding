@@ -21,9 +21,13 @@ import java.util.List;
  * <pre>
  * Input: words = ["i", "love", "leetcode", "i", "love", "coding"], k = 2
  * Output: ["i", "love"]
+ * Explanation: Frequencies are "i": 2, "love": 2, "leetcode": 1, "coding": 1; "i" and
+ * "love" tie for highest count (2) and are ordered alphabetically ("i" before "love").
  *
  * Input: words = ["the", "day", "is", "sunny", "the", "the", "the", "sunny", "is", "is"], k = 4
  * Output: ["the", "is", "sunny", "day"]
+ * Explanation: Word counts are "the": 4, "is": 3, "sunny": 2, "day": 1; sorting from
+ * highest to lowest frequency gives ["the", "is", "sunny", "day"].
  * </pre>
  *
  * <p>Technique: 8. Map + Heap Pattern (HashTable.md).

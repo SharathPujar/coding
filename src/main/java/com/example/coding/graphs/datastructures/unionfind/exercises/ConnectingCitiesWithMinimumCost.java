@@ -19,10 +19,17 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>{@code n = 3, connections = [[1,2,5],[1,3,6],[2,3,1]]} -&gt; {@code 6}</li>
- *   <li>{@code n = 4, connections = [[1,2,3],[3,4,4]]} -&gt; {@code -1}</li>
- * </ul>
+ * <pre>
+ * Input: n = 3, connections = [[1,2,5],[1,3,6],[2,3,1]]
+ * Output: 6
+ * Explanation: Pick cheapest edges [2,3,1] (cost 1) and [1,2,5] (cost 5) to connect all 3 cities;
+ * [1,3,6] is skipped as 1 and 3 are already connected, giving total cost 1 + 5 = 6.
+ *
+ * Input: n = 4, connections = [[1,2,3],[3,4,4]]
+ * Output: -1
+ * Explanation: The edges only form components {1,2} and {3,4}; with no edge between them,
+ * all 4 cities cannot be connected.
+ * </pre>
  *
  * <p>Technique: Usages &gt; Kruskal's Minimum Spanning Tree (MST) Algorithm.
  */

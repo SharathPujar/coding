@@ -16,8 +16,14 @@ package com.example.coding.datastructures.hashtable.exercises;
  *
  * <p>Examples:
  * <pre>
- * Input: nums = [1, 2, 3, 1], k = 3       -> Output: true
- * Input: nums = [1, 2, 3, 1, 2, 3], k = 2 -> Output: false
+ * Input: nums = [1, 2, 3, 1], k = 3
+ * Output: true
+ * Explanation: nums[0] == nums[3] == 1, and the index distance |0 - 3| = 3 is within k = 3.
+ *
+ * Input: nums = [1, 2, 3, 1, 2, 3], k = 2
+ * Output: false
+ * Explanation: Equal pairs are at indices (0, 3) for 1, (1, 4) for 2, and (2, 5) for 3;
+ * each pair has distance 3, which exceeds k = 2.
  * </pre>
  *
  * <p>Technique: 6. Index Mapping (HashTable.md).

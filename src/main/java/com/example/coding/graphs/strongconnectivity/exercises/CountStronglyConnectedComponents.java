@@ -20,9 +20,13 @@ package com.example.coding.graphs.strongconnectivity.exercises;
  * <pre>
  * Input:  n = 5, edges = [[1, 0], [0, 2], [2, 1], [0, 3], [3, 4]]
  * Output: 3  (components: {0, 1, 2}, {3}, {4})
+ * Explanation: Vertices 0, 1, and 2 form a cycle (0 -> 2 -> 1 -> 0), while edges
+ *              0 -> 3 -> 4 are one-way only, giving 3 SCCs: {0, 1, 2}, {3}, and {4}.
  *
  * Input:  n = 3, edges = [[0, 1], [1, 2], [2, 0]]
  * Output: 1
+ * Explanation: The edges form a single directed cycle 0 -> 1 -> 2 -> 0 visiting all
+ *              3 vertices, so every vertex reaches every other and there is 1 SCC.
  * </pre></p>
  *
  * <p>Technique: Kosaraju's Algorithm — two DFS passes using finishing times and the reversed graph

@@ -15,8 +15,15 @@ package com.example.coding.datastructures.hashtable.exercises;
  *
  * <p>Examples:
  * <pre>
- * Input: s = "ADOBECODEBANC", t = "ABC" -> Output: "BANC"
- * Input: s = "a", t = "aa"              -> Output: ""
+ * Input: s = "ADOBECODEBANC", t = "ABC"
+ * Output: "BANC"
+ * Explanation: Windows covering A, B, and C include "ADOBEC" (len 6), "CODEBA" (len 6), and
+ * "BANC" (indices 9..12, len 4); "BANC" is the shortest.
+ *
+ * Input: s = "a", t = "aa"
+ * Output: ""
+ * Explanation: Target t requires two 'a' characters, while s only has one 'a', so no valid
+ * window exists.
  * </pre>
  *
  * <p>Technique: 7. Sliding Window + HashMap (HashTable.md).

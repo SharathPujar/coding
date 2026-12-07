@@ -25,9 +25,11 @@ import java.util.Arrays;
  * <pre>
  * Input: mat = [[1, 2, 3], [4, 5, 6], [7, 8, 9]], k = 1
  * Output: [[12, 21, 16], [27, 45, 33], [24, 39, 28]]
+ * Explanation: Each cell sums its clamped k=1 window: e.g. (0, 0) sums 1+2+4+5 = 12, (1, 1) sums all 9 cells = 45, (2, 2) sums 5+6+8+9 = 28.
  *
  * Input: mat = [[1, 2, 3], [4, 5, 6], [7, 8, 9]], k = 2
  * Output: [[45, 45, 45], [45, 45, 45], [45, 45, 45]]
+ * Explanation: With k = 2 on a 3x3 grid, the clamped window covers all rows [0..2] and cols [0..2] for every cell, each summing to 45.
  * </pre>
  *
  * <p>Technique: 2D Prefix Sum with clamped bounding rectangles

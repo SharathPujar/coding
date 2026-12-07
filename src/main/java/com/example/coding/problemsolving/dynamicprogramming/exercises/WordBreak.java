@@ -17,10 +17,17 @@ import java.util.List;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: s = "leetcode", wordDict = ["leet", "code"] -&gt; Output: true</li>
- *   <li>Input: s = "catsandog", wordDict = ["cats", "dog", "sand", "and", "cat"] -&gt; Output: false</li>
- * </ul>
+ * <pre>
+ * Input: s = "leetcode", wordDict = ["leet", "code"]
+ * Output: true
+ * Explanation: Starting with dp[0] = true, "leet" (indices 0..3) sets dp[4] = true, and
+ * "code" (indices 4..7) extends dp[4] to set dp[8] = true ("leet code").
+ *
+ * Input: s = "catsandog", wordDict = ["cats", "dog", "sand", "and", "cat"]
+ * Output: false
+ * Explanation: Reachable splits "cat" + "sand" (dp[3] -> dp[7]) and "cats" + "and"
+ * (dp[4] -> dp[7]) both leave the suffix "og", which is not in wordDict (dp[9] = false).
+ * </pre>
  *
  * <p>Technique: Possibility problems (determining if a task is achievable) — see
  * {@code DynamicProgramming.md} section "Categories -&gt; Possibility problems".

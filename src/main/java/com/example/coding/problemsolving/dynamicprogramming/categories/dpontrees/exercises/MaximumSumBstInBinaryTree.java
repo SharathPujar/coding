@@ -22,10 +22,14 @@ import java.util.Queue;
  * <p>Examples:
  * <pre>
  * Input:  root = [1, 4, 3, 2, 4, 2, 5, null, null, null, null, null, null, 4, 6]
- * Output: 20  (BST rooted at 3 with nodes 3, 2, 5, 4, 6)
+ * Output: 20
+ * Explanation: Subtree rooted at 3 (nodes 3, 2, 5, 4, 6) is a valid BST with sum 3 + 2 + 5 + 4 + 6 = 20.
+ *              Left subtree at 4 is invalid since its right child equals 4, and root 1 fails BST ordering.
  *
  * Input:  root = [-4, -2, -5]
- * Output: 0  (empty BST gives 0 when all valid BSTs have negative sums)
+ * Output: 0
+ * Explanation: Only the leaf subtrees [-2] and [-5] are valid BSTs (root -4 is invalid since -2 &gt; -4 and -5 &lt; -4).
+ *              Because both have negative sums and an empty subtree is a valid BST with sum 0, the maximum sum is 0.
  * </pre>
  * </p>
  *

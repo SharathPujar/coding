@@ -20,6 +20,8 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.digitsco
  *
  * Input: n = 1
  * Output: 2
+ * Explanation: Binary representations of 0..1 are 0 and 1; neither contains consecutive ones,
+ * leaving 2 valid integers.
  * </pre>
  *
  * <p>Technique practised: Binary Digit DP tracking {@code (bitIndex, tight, prevBit)}

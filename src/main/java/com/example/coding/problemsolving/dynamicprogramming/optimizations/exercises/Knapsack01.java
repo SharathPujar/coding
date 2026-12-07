@@ -17,8 +17,18 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code capacity = 4, weights = [4, 5, 1], values = [1, 2, 3]} -&gt; {@code 3}</li>
- *   <li>{@code capacity = 7, weights = [1, 3, 4, 5], values = [1, 4, 5, 7]} -&gt; {@code 9}</li>
+ *   <li>
+ *     Input: {@code capacity = 4, weights = [4, 5, 1], values = [1, 2, 3]}<br>
+ *     Output: {@code 3}<br>
+ *     Explanation: Item 1 (weight 5) exceeds capacity 4, and items 0 and 2 together weigh 4 + 1 = 5 &gt; 4;
+ *     taking item 2 alone (weight 1, value 3) beats item 0 (weight 4, value 1).
+ *   </li>
+ *   <li>
+ *     Input: {@code capacity = 7, weights = [1, 3, 4, 5], values = [1, 4, 5, 7]}<br>
+ *     Output: {@code 9}<br>
+ *     Explanation: Selecting items 1 and 2 (weights 3 + 4 = 7 &lt;= 7) gives value 4 + 5 = 9,
+ *     which beats items 0 and 3 (weight 1 + 5 = 6, value 1 + 7 = 8).
+ *   </li>
  * </ul>
  *
  * <p>Technique practised: <b>Tabulation</b> (Optimizations.md, Section 2).

@@ -17,10 +17,14 @@ package com.example.coding.datastructures.stacks.monotonicdeque.exercises;
  * <p>Examples:
  * <pre>
  * Input:  nums = [8, 2, 4, 7], limit = 4
- * Output: 2  (subarray [2, 4] or [4, 7])
+ * Output: 2
+ * Explanation: Longest valid windows are [2, 4] (4 - 2 = 2 <= 4) and [4, 7] (7 - 4 = 3 <= 4).
+ *              Wider windows [8, 2] (diff 6) and [2, 4, 7] (diff 5) exceed limit 4.
  *
  * Input:  nums = [10, 1, 2, 4, 7, 2], limit = 5
- * Output: 4  (subarray [2, 4, 7, 2])
+ * Output: 4
+ * Explanation: Subarray [2, 4, 7, 2] (indices 2..5) has max 7 and min 2, so 7 - 2 = 5 <= 5
+ *              and length 4. Extending left to include 1 gives diff 7 - 1 = 6 > 5.
  * </pre>
  *
  * <p>Technique: Monotonic Deque — "Sliding Window Maximum" section of {@code MonotonicDeque.md}

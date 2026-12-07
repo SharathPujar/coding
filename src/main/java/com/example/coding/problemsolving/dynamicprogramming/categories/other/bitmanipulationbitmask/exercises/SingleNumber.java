@@ -19,10 +19,16 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: {@code nums = [2, 2, 1]} -&gt; Output: {@code 1}</li>
- *   <li>Input: {@code nums = [4, 1, 2, 1, 2]} -&gt; Output: {@code 4}</li>
- * </ul>
+ * <pre>
+ * Input: nums = [2, 2, 1]
+ * Output: 1
+ * Explanation: XORing all elements gives 2 ^ 2 ^ 1 = 0 ^ 1 = 1, since identical pairs
+ *              cancel out (a ^ a = 0).
+ *
+ * Input: nums = [4, 1, 2, 1, 2]
+ * Output: 4
+ * Explanation: Pairs 1 and 2 cancel out via XOR: 4 ^ (1 ^ 1) ^ (2 ^ 2) = 4 ^ 0 ^ 0 = 4.
+ * </pre>
  *
  * <p>Technique practised: Bit Manipulation using bitwise XOR ({@code ^}) properties
  * (see {@code BitManipulationBitmask.md} - "Key Concepts: Bit Manipulation").

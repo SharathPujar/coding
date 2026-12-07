@@ -22,9 +22,11 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises;
  * <pre>
  * Input: nums = [10, 4, -8, 7]
  * Output: 2
+ * Explanation: Total sum is 13; split i=0 gives 10 >= 3 (valid), i=1 gives 14 >= -1 (valid), and i=2 gives 6 >= 7 (invalid), totaling 2 valid splits.
  *
  * Input: nums = [2, 3, 1, 0]
  * Output: 2
+ * Explanation: Total sum is 6; split i=0 gives 2 >= 4 (invalid), i=1 gives 5 >= 1 (valid), and i=2 gives 6 >= 0 (valid), totaling 2 valid splits.
  * </pre>
  *
  * <p>Technique: Prefix vs Suffix sum comparison using total sum

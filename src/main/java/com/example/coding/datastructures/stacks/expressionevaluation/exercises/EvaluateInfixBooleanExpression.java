@@ -25,8 +25,15 @@ import java.util.*;
  *
  * <p>Examples:
  * <pre>
- * Input:  "true AND false OR NOT false"  -> Output: true
- * Input:  "true OR false AND false"      -> Output: true
+ * Input:  "true AND false OR NOT false"
+ * Output: true
+ * Explanation: Precedence evaluates NOT first (NOT false = true), then AND
+ *              (true AND false = false), then OR (false OR true = true).
+ *
+ * Input:  "true OR false AND false"
+ * Output: true
+ * Explanation: AND has higher precedence than OR, so (false AND false) = false
+ *              is evaluated first, then (true OR false) = true.
  * </pre>
  *
  * <p>Technique: Recursive descent or two-stack parser respecting boolean operator precedence

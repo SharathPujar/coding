@@ -23,9 +23,11 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises;
  * <pre>
  * Input: trips = [[2, 1, 5], [3, 3, 7]], capacity = 4
  * Output: false
+ * Explanation: Trip 1 carries 2 passengers on [1, 5) and trip 2 carries 3 on [3, 7); on [3, 5) they overlap for 2 + 3 = 5 passengers > capacity 4.
  *
  * Input: trips = [[2, 1, 5], [3, 3, 7]], capacity = 5
  * Output: true
+ * Explanation: Occupancy is 2 on [1, 3), peaks at 2 + 3 = 5 on [3, 5), and drops to 3 on [5, 7) after stop 5 drops off; peak 5 <= capacity 5.
  * </pre>
  *
  * <p>Technique: Difference Array for interval occupancy updates

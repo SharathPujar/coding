@@ -19,9 +19,20 @@ package com.example.coding.problemsolving.greedyalgorithms.exercises;
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code boxTypes = [[1,3], [2,2], [3,1]], truckSize = 4} -&gt; {@code 8}
- *       (1*3 + 2*2 + 1*1 = 8)</li>
- *   <li>{@code boxTypes = [[5,10], [2,5], [4,7], [3,9]], truckSize = 10} -&gt; {@code 91}</li>
+ *   <li>
+ *       Input: {@code boxTypes = [[1,3], [2,2], [3,1]]}, {@code truckSize = 4}<br>
+ *       Output: {@code 8}<br>
+ *       Explanation: Sorted by units/box descending: take 1 box of 3 units (rem size 3), 2 boxes
+ *       of 2 units (rem size 1), and 1 of the 3 boxes of 1 unit (rem size 0), totaling
+ *       {@code 1*3 + 2*2 + 1*1 = 8}.
+ *   </li>
+ *   <li>
+ *       Input: {@code boxTypes = [[5,10], [2,5], [4,7], [3,9]]}, {@code truckSize = 10}<br>
+ *       Output: {@code 91}<br>
+ *       Explanation: Sort by units/box descending: {@code [5,10], [3,9], [4,7], [2,5]}. Take
+ *       5 boxes of 10 (50), 3 boxes of 9 (27), and 2 of the 4 boxes of 7 (14), totaling
+ *       50 + 27 + 14 = 91.
+ *   </li>
  * </ul>
  *
  * <p>Technique: Greedy Resource Allocation by Unit Value — "4. Resource Allocation (Knapsack

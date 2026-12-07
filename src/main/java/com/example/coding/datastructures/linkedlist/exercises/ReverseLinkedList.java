@@ -17,8 +17,12 @@ import java.util.Objects;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: head = [1, 2, 3, 4, 5] -> Output: [5, 4, 3, 2, 1]</li>
- *   <li>Input: head = [1, 2] -> Output: [2, 1]</li>
+ *   <li>Input: head = [1, 2, 3, 4, 5]<br>
+ *       Output: [5, 4, 3, 2, 1]<br>
+ *       Explanation: Reversing each next pointer (null <- 1 <- 2 <- 3 <- 4 <- 5) makes 5 the new head and produces [5, 4, 3, 2, 1].</li>
+ *   <li>Input: head = [1, 2]<br>
+ *       Output: [2, 1]<br>
+ *       Explanation: Redirecting 1.next = null and 2.next = 1 reverses the two-node chain to [2, 1].</li>
  * </ul>
  *
  * <p>Technique practised: Reversal Problems — Three-Pointer Iterative Reversal

@@ -18,8 +18,15 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.bi
  *
  * <p>Examples:
  * <pre>
- * Input: nums1 = [1, 2], nums2 = [2, 3]       -> Output: 2  (rearrange nums2 to [3, 2]: (1^3) + (2^2) = 2)
- * Input: nums1 = [1, 0, 3], nums2 = [5, 3, 4] -> Output: 8  (rearrange nums2 to [5, 4, 3]: (1^5) + (0^4) + (3^3) = 8)
+ * Input: nums1 = [1, 2], nums2 = [2, 3]
+ * Output: 2
+ * Explanation: Rearranging nums2 to [3, 2] gives (1 XOR 3) + (2 XOR 2) = 2 + 0 = 2,
+ *   which beats [2, 3] with (1 XOR 2) + (2 XOR 3) = 3 + 1 = 4.
+ *
+ * Input: nums1 = [1, 0, 3], nums2 = [5, 3, 4]
+ * Output: 8
+ * Explanation: Rearranging nums2 to [5, 4, 3] gives (1 XOR 5) + (0 XOR 4) + (3 XOR 3)
+ *   = 4 + 4 + 0 = 8, which is minimal across all 6 permutations of nums2.
  * </pre>
  *
  * <p>Technique: Pattern A — DP over subsets / assignment problem (BitmaskDP.md — Section 3:

@@ -29,12 +29,20 @@ import java.util.Map;
  * <pre>
  * Input:  n = 4, edges = [[0, 1], [1, 2], [2, 3], [3, 0], [0, 2]]
  * Output: [0, 1, 2, 0, 3, 2]  (any valid Eulerian path traversing all 5 edges once)
+ * Explanation: Vertex degrees are deg(0)=3, deg(1)=2, deg(2)=3, deg(3)=2 in one connected
+ *              component; having 2 odd-degree vertices (0 and 2) guarantees a path between them.
+ *              Walking 0->1->2->0->3->2 uses [0,1], [1,2], [0,2], [3,0], [2,3] once each.
  *
  * Input:  n = 4, edges = [[0, 1], [0, 2], [0, 3], [1, 2]]
  * Output: [0, 1, 2, 0, 3]  (2 odd-degree vertices: 0 and 3)
+ * Explanation: Vertex degrees are deg(0)=3, deg(1)=2, deg(2)=2, deg(3)=1 in one connected
+ *              component, so a path must start/end at the 2 odd vertices (0 and 3).
+ *              The sequence 0->1->2->0->3 traverses [0,1], [1,2], [0,2], and [0,3] once each.
  *
  * Input:  n = 4, edges = [[0, 1], [2, 3]]
  * Output: []  (disconnected components with edges -> no Eulerian path)
+ * Explanation: Edges [0,1] and [2,3] lie in two disconnected components (and give 4 odd-degree
+ *              vertices, deg=1 each), so no single walk can traverse every edge; returns [].
  * </pre>
  *
  * <p>Technique practised: Undirected Eulerian Path existence check (odd-degree vertex count and

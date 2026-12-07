@@ -15,8 +15,15 @@ package com.example.coding.problemsolving.divideandconquer.binarysearch.exercise
  *
  * <p>Examples:
  * <pre>
- *   Input: n = 5  ->  Output: 2  (row 1 takes 1, row 2 takes 2, row 3 needs 3 but only 2 remain)
- *   Input: n = 8  ->  Output: 3  (1 + 2 + 3 = 6 <= 8, 1 + 2 + 3 + 4 = 10 > 8)
+ *   Input: n = 5
+ *   Output: 2
+ *   Explanation: Row 1 uses 1 coin and row 2 uses 2 coins (total 3, leaving 2).
+ *   Row 3 requires 3 coins, so it is incomplete and only 2 complete rows are built.
+ *
+ *   Input: n = 8
+ *   Output: 3
+ *   Explanation: Rows 1 to 3 require 1 + 2 + 3 = 6 <= 8 coins, leaving 2 coins.
+ *   Row 4 requires 4 coins (1 + 2 + 3 + 4 = 10 > 8), so 3 complete rows are built.
  * </pre>
  *
  * <p>Technique: Upper Bound Binary Search on a Monotonic Math Formula

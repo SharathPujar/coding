@@ -26,13 +26,17 @@ package com.example.coding.graphs.flowsandcuts.exercises;
  *   numStudents = 4
  *   schoolCapacities = [2, 1]
  *   eligibleSchools = [[0, 1], [0], [0], [0, 1]]
- *   Output: 3  (students 1, 2 -> school 0; student 0 or 3 -> school 1)
+ *   Output: 3
+ *   Explanation: Total seats across both schools is 2 + 1 = 3. Assign students 1 and 2 (only
+ *     eligible for school 0) to school 0's 2 seats, and either student 0 or 3 to school 1's 1 seat.
  *
  * Example 2:
  *   numStudents = 4
  *   schoolCapacities = [1, 3]
  *   eligibleSchools = [[0], [0], [0, 1], [1]]
- *   Output: 3  (only one of students {0, 1} fits in school 0; students 2, 3 -> school 1)
+ *   Output: 3
+ *   Explanation: Students 0 and 1 can only attend school 0 (capacity 1), so only one of them
+ *     can be placed there; students 2 and 3 both go to school 1 (capacity 3), leaving 1 seat unused.
  * </pre>
  *
  * <p>Technique: Maximum Bipartite Flow (source -> students capacity 1, student -> school

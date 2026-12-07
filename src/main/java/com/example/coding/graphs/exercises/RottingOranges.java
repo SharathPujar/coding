@@ -20,10 +20,17 @@ package com.example.coding.graphs.exercises;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: grid = [[2,1,1],[1,1,0],[0,1,1]] -&gt; Output: 4</li>
- *   <li>Input: grid = [[2,1,1],[0,1,1],[1,0,1]] -&gt; Output: -1</li>
- * </ul>
+ * <pre>
+ * Input: grid = [[2,1,1],[1,1,0],[0,1,1]]
+ * Output: 4
+ * Explanation: Starting from rotten orange (0,0), rot spreads 1 step per minute: min 1 -> (0,1),(1,0);
+ * min 2 -> (0,2),(1,1); min 3 -> (2,1); min 4 -> (2,2), rotting all oranges in 4 minutes.
+ *
+ * Input: grid = [[2,1,1],[0,1,1],[1,0,1]]
+ * Output: -1
+ * Explanation: The fresh orange at bottom-left (2,0) is surrounded by empty cells at (1,0)
+ * and (2,1), so rot from (0,0) can never reach it.
+ * </pre>
  *
  * <p>Technique: Multi-source BFS level-order graph traversal.
  * (Graphs.md: "# Traversal")

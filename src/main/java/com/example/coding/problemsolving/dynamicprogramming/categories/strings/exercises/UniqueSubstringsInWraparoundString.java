@@ -17,10 +17,14 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
  * <p>Examples:
  * <pre>
  *   Input:  p = "zab"
- *   Output: 6  ("z", "a", "b", "za", "ab", "zab")
+ *   Output: 6
+ *   Explanation: Since 'z'->'a'->'b' wraps consecutively in base, all 6 non-empty
+ *     substrings ("z", "a", "b", "za", "ab", "zab") appear in base (dp['z']=1, dp['a']=2, dp['b']=3).
  *
  *   Input:  p = "cac"
- *   Output: 2  ("a", "c")
+ *   Output: 2
+ *   Explanation: Neither "ca" nor "ac" is consecutive in base, so only single characters
+ *     appear: "c" and "a" (the trailing "c" is a duplicate), giving 2.
  * </pre>
  *
  * <p>Technique: Template 4 — Ending-character table {@code dp[26]}

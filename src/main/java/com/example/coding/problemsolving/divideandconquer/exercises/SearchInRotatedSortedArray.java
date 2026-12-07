@@ -19,8 +19,16 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: {@code nums = [4, 5, 6, 7, 0, 1, 2], target = 0} -> Output: {@code 4}</li>
- *   <li>Input: {@code nums = [4, 5, 6, 7, 0, 1, 2], target = 3} -> Output: {@code -1}</li>
+ *   <li>Input: {@code nums = [4, 5, 6, 7, 0, 1, 2], target = 0}<br>
+ *       Output: {@code 4}<br>
+ *       Explanation: At {@code mid = 3} ({@code nums[3] = 7}), the left half {@code [4, 5, 6, 7]} is
+ *       sorted and excludes {@code 0}, so the search narrows to {@code [0, 1, 2]} ({@code lo = 4, hi = 6}),
+ *       then checks {@code mid = 5} ({@code 1}) and locates {@code 0} at index {@code 4}.</li>
+ *   <li>Input: {@code nums = [4, 5, 6, 7, 0, 1, 2], target = 3}<br>
+ *       Output: {@code -1}<br>
+ *       Explanation: {@code 3} is not in {@code nums}; at {@code mid = 3} ({@code 7}), {@code 3} falls
+ *       outside sorted left {@code [4, 5, 6, 7]}, and checking {@code [0, 1, 2]} at {@code mid = 5}
+ *       ({@code 1}) and {@code mid = 6} ({@code 2}) exhausts the range and returns {@code -1}.</li>
  * </ul>
  *
  * <p>Technique practised: Binary Search — repeatedly halve the search space by checking

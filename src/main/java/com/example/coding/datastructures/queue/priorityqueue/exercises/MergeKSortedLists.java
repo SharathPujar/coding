@@ -22,8 +22,14 @@ import java.util.PriorityQueue;
  *
  * <p>Examples:
  * <pre>
- * Input: lists = [[1, 4, 5], [1, 3, 4], [2, 6]] -> Output: [1, 1, 2, 3, 4, 4, 5, 6]
- * Input: lists = [] -> Output: []
+ * Input: lists = [[1, 4, 5], [1, 3, 4], [2, 6]]
+ * Output: [1, 1, 2, 3, 4, 4, 5, 6]
+ * Explanation: Merging the three sorted lists 1->4->5, 1->3->4, and 2->6 in non-decreasing
+ * order pulls nodes 1, 1, 2, 3, 4, 4, 5, 6.
+ *
+ * Input: lists = []
+ * Output: []
+ * Explanation: There are no input lists to merge, so the merged list is empty.
  * </pre>
  *
  * <p>Technique: Merge K sorted (PriorityQueue.md &rarr; Patterns &rarr; Merge K sorted) using a

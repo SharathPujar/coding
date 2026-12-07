@@ -21,9 +21,13 @@ import java.util.Objects;
  * <pre>
  * words = ["w", "wo", "wor", "worl", "world"]
  * Output: "world"
+ * Explanation: "world" is built one character at a time from "w" -> "wo" -> "wor" -> "worl" -> "world",
+ *   and every prefix exists in words.
  *
  * words = ["a", "banana", "app", "appl", "ap", "apply", "apple"]
  * Output: "apple"
+ * Explanation: Both "apple" and "apply" can be built from "a" -> "ap" -> "app" -> "appl", while
+ *   "banana" is missing prefixes ("b", "ba", ...). "apple" beats "apply" lexicographically.
  * </pre>
  *
  * <p>Technique: Trie Dictionary Traversal Restricted to Word-End Nodes (Trie.md - Usages: Dictionary Implementation).

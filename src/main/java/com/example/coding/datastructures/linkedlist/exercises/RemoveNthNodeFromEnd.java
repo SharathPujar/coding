@@ -19,8 +19,12 @@ import java.util.Objects;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: head = [1, 2, 3, 4, 5], n = 2 -> Output: [1, 2, 3, 5]</li>
- *   <li>Input: head = [1], n = 1 -> Output: []</li>
+ *   <li>Input: head = [1, 2, 3, 4, 5], n = 2<br>
+ *       Output: [1, 2, 3, 5]<br>
+ *       Explanation: Counting from the tail (5 is 1st, 4 is 2nd), the 2nd node from the end is 4; linking 3 -> 5 removes 4 and yields [1, 2, 3, 5].</li>
+ *   <li>Input: head = [1], n = 1<br>
+ *       Output: []<br>
+ *       Explanation: In a 1-node list, the 1st node from the end is the sole node 1; unlinking it from the dummy head leaves [].</li>
  * </ul>
  *
  * <p>Technique practised: Deletion Problems — Fixed-Gap Two Pointers with Dummy Head

@@ -20,8 +20,12 @@ import java.util.Objects;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: head = [1, 2, 3, 4, 5] -> Output: [1, 3, 5, 2, 4]</li>
- *   <li>Input: head = [2, 1, 3, 5, 6, 4, 7] -> Output: [2, 3, 6, 7, 1, 5, 4]</li>
+ *   <li>Input: head = [1, 2, 3, 4, 5]<br>
+ *       Output: [1, 3, 5, 2, 4]<br>
+ *       Explanation: Odd 1-based positions (1, 3, 5) form [1, 3, 5] and even positions (2, 4) form [2, 4]; connecting odd tail (5) to even head (2) gives [1, 3, 5, 2, 4].</li>
+ *   <li>Input: head = [2, 1, 3, 5, 6, 4, 7]<br>
+ *       Output: [2, 3, 6, 7, 1, 5, 4]<br>
+ *       Explanation: Odd positions (1, 3, 5, 7) collect [2, 3, 6, 7] and even positions (2, 4, 6) collect [1, 5, 4]; linking 7 to 1 produces [2, 3, 6, 7, 1, 5, 4].</li>
  * </ul>
  *
  * <p>Technique practised: Reordering Linked Lists — Dual-Chain Partitioning (Odd/Even Pointers)

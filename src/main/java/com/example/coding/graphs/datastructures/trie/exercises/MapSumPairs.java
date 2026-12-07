@@ -27,6 +27,8 @@ import java.util.Objects;
  * keys       = ["apple",  "ap",  "app",    "ap"]
  * values     = [3,        0,     2,        0]
  * Output: [3, 5]
+ * Explanation: insert("apple", 3) stores 3, so sum("ap") returns 3. Next, insert("app", 2) adds
+ *   another key under prefix "ap", so sum("ap") returns 3 + 2 = 5.
  * </pre>
  *
  * <p>Technique: Prefix-Indexed Trie with Aggregated Node Weights (Trie.md - Usages: Search Engine Indexing).

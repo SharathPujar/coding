@@ -17,8 +17,13 @@ package com.example.coding.problemsolving.divideandconquer.binarysearch.exercise
  *
  * <p>Examples:
  * <pre>
- *   Input: nums = [4, 5, 6, 7, 0, 1, 2], target = 0  ->  Output: 4
- *   Input: nums = [4, 5, 6, 7, 0, 1, 2], target = 3  ->  Output: -1
+ *   Input: nums = [4, 5, 6, 7, 0, 1, 2], target = 0
+ *   Output: 4
+ *   Explanation: Checking the rotated array [4, 5, 6, 7, 0, 1, 2], target 0 is located at index 4 (nums[4] = 0).
+ *
+ *   Input: nums = [4, 5, 6, 7, 0, 1, 2], target = 3
+ *   Output: -1
+ *   Explanation: Neither sorted half ([4, 5, 6, 7] with values >= 4 nor [0, 1, 2] with values <= 2) contains 3, so -1 is returned.
  * </pre>
  *
  * <p>Technique: Binary Search on a Rotated Sorted Array (identifying the sorted half)

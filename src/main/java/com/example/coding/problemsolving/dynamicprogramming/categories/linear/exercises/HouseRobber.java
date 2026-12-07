@@ -18,8 +18,18 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: {@code [1, 2, 3, 1]} -> Output: {@code 4} (rob house 0 and house 2: {@code 1 + 3})</li>
- *   <li>Input: {@code [2, 7, 9, 3, 1]} -> Output: {@code 12} (rob houses 0, 2, 4: {@code 2 + 9 + 1})</li>
+ *   <li>
+ *     Input: {@code nums = [1, 2, 3, 1]}<br>
+ *     Output: {@code 4}<br>
+ *     Explanation: Robbing non-adjacent houses at indices 0 and 2 yields {@code 1 + 3 = 4}, beating
+ *     indices 1 and 3 ({@code 2 + 1 = 3}); intermediate best totals are {@code [1, 2, 4, 4]}.
+ *   </li>
+ *   <li>
+ *     Input: {@code nums = [2, 7, 9, 3, 1]}<br>
+ *     Output: {@code 12}<br>
+ *     Explanation: Robbing non-adjacent houses at indices 0, 2, and 4 yields {@code 2 + 9 + 1 = 12},
+ *     beating alternatives like indices 1 and 3 ({@code 7 + 3 = 10}); intermediate bests are {@code [2, 7, 11, 11, 12]}.
+ *   </li>
  * </ul>
  *
  * <p>Technique: Linear Recurrence Relation / Sequential Dependency (Fibonacci-style take/skip state transition)

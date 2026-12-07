@@ -16,10 +16,15 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
  * <p>Examples:
  * <pre>
  *   Input:  s = "bccb"
- *   Output: 6  ("b", "c", "bb", "cc", "bcb", "bccb")
+ *   Output: 6
+ *   Explanation: The 6 distinct non-empty palindromic subsequences are "b", "c", "bb",
+ *     "cc", "bcb", and "bccb". Notice "bcb" can be formed at indices [0,1,3] and [0,2,3],
+ *     but duplicates count only once.
  *
  *   Input:  s = "aaa"
- *   Output: 3  ("a", "aa", "aaa")
+ *   Output: 3
+ *   Explanation: The 3 distinct non-empty palindromic subsequences are "a", "aa", and
+ *     "aaa"; duplicate index selections (e.g., three ways to form "a") count once.
  * </pre>
  *
  * <p>Technique: Template 3 — Substring DP (interval style, distinct count with lo/hi)

@@ -19,10 +19,12 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: mat = [[1, 2, 3], [4, 5, 6], [7, 8, 9]], k = 1
- *       -&gt; Output: [[12, 21, 16], [27, 45, 33], [24, 39, 28]]</li>
- *   <li>Input: mat = [[1, 2, 3], [4, 5, 6], [7, 8, 9]], k = 2
- *       -&gt; Output: [[45, 45, 45], [45, 45, 45], [45, 45, 45]]</li>
+ *   <li>Input: mat = [[1, 2, 3], [4, 5, 6], [7, 8, 9]], k = 1<br>
+ *       Output: [[12, 21, 16], [27, 45, 33], [24, 39, 28]]<br>
+ *       Explanation: Each answer[i][j] sums the clamped block [max(0, i-1)..min(2, i+1)] x [max(0, j-1)..min(2, j+1)]: e.g., answer[0][0] sums rows 0..1, cols 0..1 (1+2+4+5 = 12) and answer[1][1] sums all 9 cells (45).</li>
+ *   <li>Input: mat = [[1, 2, 3], [4, 5, 6], [7, 8, 9]], k = 2<br>
+ *       Output: [[45, 45, 45], [45, 45, 45], [45, 45, 45]]<br>
+ *       Explanation: Since k = 2 covers at least 2 cells in every direction on a 3x3 grid, the clamped window for every cell spans all rows 0..2 and cols 0..2, summing to 1+2+...+9 = 45.</li>
  * </ul>
  *
  * <p>Technique: 2D Cumulative (Prefix) Sum

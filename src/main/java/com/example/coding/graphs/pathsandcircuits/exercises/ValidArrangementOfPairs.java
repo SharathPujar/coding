@@ -27,9 +27,13 @@ import java.util.Map;
  * <pre>
  * Input:  pairs = [[5,1],[4,5],[11,9],[9,4]]
  * Output: [[11,9],[9,4],[4,5],[5,1]]
+ * Explanation: Node 11 has outDegree - inDegree = 1 - 0 = 1 (start) and node 1 has in - out = 1 (end).
+ *              Chaining end == next start from 11 gives [11,9] -> [9,4] -> [4,5] -> [5,1].
  *
  * Input:  pairs = [[1,3],[3,2],[2,1]]
  * Output: [[1,3],[3,2],[2,1]]  (any cyclic rotation is valid)
+ * Explanation: Nodes 1, 2, and 3 each have inDegree == outDegree == 1, forming a directed cycle.
+ *              Starting from any pair chains end == next start: [1,3] -> [3,2] -> [2,1].
  * </pre>
  *
  * <p>Technique practised: Directed Eulerian Path / Circuit using degree balance

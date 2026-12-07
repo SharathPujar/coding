@@ -20,8 +20,12 @@ import java.util.Objects;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: list1 = [1, 2, 4], list2 = [1, 3, 4] -> Output: [1, 1, 2, 3, 4, 4]</li>
- *   <li>Input: list1 = [], list2 = [0] -> Output: [0]</li>
+ *   <li>Input: list1 = [1, 2, 4], list2 = [1, 3, 4]<br>
+ *       Output: [1, 1, 2, 3, 4, 4]<br>
+ *       Explanation: Compare current heads and append the smaller node each step: 1 (list1), 1 (list2), 2 (list1), 3 (list2), 4 (list1), and finally the remaining 4 (list2).</li>
+ *   <li>Input: list1 = [], list2 = [0]<br>
+ *       Output: [0]<br>
+ *       Explanation: list1 is empty (null), so the remaining non-empty list2 ([0]) is attached directly as the merged list.</li>
  * </ul>
  *
  * <p>Technique practised: Merging and Splitting — Two-Pointer Merge with Dummy Node

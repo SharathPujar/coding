@@ -17,8 +17,13 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * nums = [1, 5, 11, 5] -> true   ([1, 5, 5] and [11])
- * nums = [1, 2, 3, 5] -> false
+ * Input: nums = [1, 5, 11, 5]
+ * Output: true
+ * Explanation: Total sum is 22; the array partitions into [1, 5, 5] and [11], each summing to 11.
+ *
+ * Input: nums = [1, 2, 3, 5]
+ * Output: false
+ * Explanation: Total sum is 11 (odd), so the array cannot be split into two subsets with equal integer sums.
  * </pre>
  *
  * <p>Technique: Partition Equal Subset Sum (see {@code Knapsack.md} section

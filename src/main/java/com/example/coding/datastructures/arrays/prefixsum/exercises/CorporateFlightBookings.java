@@ -25,9 +25,11 @@ import java.util.Arrays;
  * <pre>
  * Input: bookings = [[1, 2, 10], [2, 3, 20], [2, 5, 25]], n = 5
  * Output: [10, 55, 45, 25, 25]
+ * Explanation: Flight totals accumulate overlapping bookings: [10, 10+20+25, 20+25, 25, 25] = [10, 55, 45, 25, 25].
  *
  * Input: bookings = [[1, 2, 10], [2, 2, 15]], n = 2
  * Output: [10, 25]
+ * Explanation: Flight 1 gets 10 seats from booking [1, 2, 10]; flight 2 gets 10 + 15 = 25 seats from both bookings.
  * </pre>
  *
  * <p>Technique: Difference Array with Prefix Sum reconstruction

@@ -19,8 +19,18 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code nums = [4, 2, 1, 4, 3, 4, 5, 8, 15], k = 3} -&gt; {@code 5} ({@code [1, 3, 4, 5, 8]})</li>
- *   <li>{@code nums = [7, 4, 5, 1, 8, 12, 4, 7], k = 5} -&gt; {@code 4} ({@code [4, 5, 8, 12]})</li>
+ *   <li>
+ *     Input: {@code nums = [4, 2, 1, 4, 3, 4, 5, 8, 15], k = 3}<br>
+ *     Output: {@code 5}<br>
+ *     Explanation: The subsequence {@code [1, 3, 4, 5, 8]} (indices 2, 4, 5, 6, 7) has adjacent steps
+ *     2, 1, 1, 3 &lt;= 3 and length 5; {@code 15} cannot follow {@code 8} because 15 - 8 = 7 &gt; 3.
+ *   </li>
+ *   <li>
+ *     Input: {@code nums = [7, 4, 5, 1, 8, 12, 4, 7], k = 5}<br>
+ *     Output: {@code 4}<br>
+ *     Explanation: The subsequence {@code [4, 5, 8, 12]} (indices 1, 2, 4, 5) has adjacent steps
+ *     1, 3, 4 &lt;= 5 and length 4 (note {@code 1 -> 8} is invalid since 8 - 1 = 7 &gt; 5).
+ *   </li>
  * </ul>
  *
  * <p>Technique practised: <b>Sparse Table / Segment Tree in DP</b> (Optimizations.md, Section 9).

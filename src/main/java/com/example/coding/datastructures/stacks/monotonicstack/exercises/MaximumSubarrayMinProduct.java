@@ -17,10 +17,14 @@ package com.example.coding.datastructures.stacks.monotonicstack.exercises;
  * <p>Examples:
  * <pre>
  * Input: nums = [1, 2, 3, 2]
- * Output: 14  (subarray [2, 3, 2] -> min 2 * sum 7 = 14)
+ * Output: 14
+ * Explanation: Subarray [2, 3, 2] (indices 1..3) has min 2 and sum 2 + 3 + 2 = 7, giving 2 * 7 = 14,
+ *              beating [1, 2, 3, 2] (1 * 8 = 8) and [3] (3 * 3 = 9).
  *
  * Input: nums = [2, 3, 3, 1, 2]
- * Output: 18  (subarray [3, 3] -> min 3 * sum 6 = 18)
+ * Output: 18
+ * Explanation: Subarray [3, 3] (indices 1..2) has min 3 and sum 3 + 3 = 6, giving 3 * 6 = 18,
+ *              beating [2, 3, 3] (2 * 8 = 16) and the full array (1 * 11 = 11).
  * </pre>
  *
  * <p>Technique: Monotonic Increasing Stack + Prefix Sum — find nearest smaller element bounds

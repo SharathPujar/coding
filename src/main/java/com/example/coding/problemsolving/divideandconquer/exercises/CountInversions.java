@@ -18,9 +18,16 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: {@code nums = [2, 4, 1, 3, 5]} -> Output: {@code 3}
- *       (inversions are {@code (2, 1)}, {@code (4, 1)}, {@code (4, 3)})</li>
- *   <li>Input: {@code nums = [5, 4, 3, 2, 1]} -> Output: {@code 10}</li>
+ *   <li>Input: {@code nums = [2, 4, 1, 3, 5]}<br>
+ *       Output: {@code 3}<br>
+ *       Explanation: The pairs {@code (i, j)} with {@code i < j} and {@code nums[i] > nums[j]} are
+ *       indices {@code (0, 2)} ({@code 2 > 1}), {@code (1, 2)} ({@code 4 > 1}), and {@code (1, 3)}
+ *       ({@code 4 > 3}), giving {@code 3} inversions.</li>
+ *   <li>Input: {@code nums = [5, 4, 3, 2, 1]}<br>
+ *       Output: {@code 10}<br>
+ *       Explanation: The array is strictly decreasing, so every pair {@code (i, j)} with {@code i < j}
+ *       is an inversion: {@code 4} pairs starting with {@code 5}, {@code 3} with {@code 4}, {@code 2}
+ *       with {@code 3}, and {@code 1} with {@code 2} ({@code 5 * 4 / 2 = 10} total).</li>
  * </ul>
  *
  * <p>Technique practised: Merge Sort combine step — counting split inversions while

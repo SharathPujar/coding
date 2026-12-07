@@ -19,8 +19,15 @@ import java.util.*;
  *
  * <p>Examples:
  * <pre>
- * Input:  "3 + 5 * 2"          -> Output: "3 5 2 * +"
- * Input:  "(3 + 5) * 2"        -> Output: "3 5 + 2 *"
+ * Input:  "3 + 5 * 2"
+ * Output: "3 5 2 * +"
+ * Explanation: Operands 3, 5, 2 are emitted in order; '*' has higher precedence
+ *              than '+', so '*' is popped before '+' at the end.
+ *
+ * Input:  "(3 + 5) * 2"
+ * Output: "3 5 + 2 *"
+ * Explanation: Parentheses force '+' to pop at ')' yielding "3 5 +",
+ *              before 2 and '*' are appended to form "3 5 + 2 *".
  * </pre>
  *
  * <p>Technique: Shunting-Yard Algorithm with an operator stack

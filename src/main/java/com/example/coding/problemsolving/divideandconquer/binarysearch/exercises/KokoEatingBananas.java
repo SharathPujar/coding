@@ -19,8 +19,15 @@ package com.example.coding.problemsolving.divideandconquer.binarysearch.exercise
  *
  * <p>Examples:
  * <pre>
- *   Input: piles = [3, 6, 7, 11], h = 8       ->  Output: 4
- *   Input: piles = [30, 11, 23, 4, 20], h = 5 ->  Output: 30
+ *   Input: piles = [3, 6, 7, 11], h = 8
+ *   Output: 4
+ *   Explanation: At k = 4, hours per pile are ceil(3/4) + ceil(6/4) + ceil(7/4) + ceil(11/4) = 1 + 2 + 2 + 3 = 8 <= 8.
+ *   At k = 3, hours total 1 + 2 + 3 + 4 = 10 > 8, so 4 is the minimum feasible speed.
+ *
+ *   Input: piles = [30, 11, 23, 4, 20], h = 5
+ *   Output: 30
+ *   Explanation: With 5 piles and h = 5 hours, each pile must take 1 hour, requiring k >= max(piles) = 30.
+ *   At k = 29, the 30-banana pile takes 2 hours, raising the total to 6 > 5 hours.
  * </pre>
  *
  * <p>Technique: Binary Search on Answer — Lower Bound with Feasibility Predicate

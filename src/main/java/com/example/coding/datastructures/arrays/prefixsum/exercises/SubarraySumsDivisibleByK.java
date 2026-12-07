@@ -17,9 +17,11 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises;
  * <pre>
  * Input: nums = [4, 5, 0, -2, -3, 1], k = 5
  * Output: 7
+ * Explanation: Seven subarrays have sums divisible by 5: [4,5,0,-2,-3,1] (5), [5] (5), [5,0] (5), [5,0,-2,-3] (0), [0] (0), [0,-2,-3] (-5), and [-2,-3] (-5).
  *
  * Input: nums = [5], k = 9
  * Output: 0
+ * Explanation: The only non-empty subarray is [5], whose sum 5 is not divisible by 9.
  * </pre>
  *
  * <p>Technique: Prefix Sum Modulo Remainder + HashMap

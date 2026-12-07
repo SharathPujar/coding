@@ -12,10 +12,16 @@ package com.example.coding.problemsolving.dynamicprogramming.exercises;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: n = 2 -&gt; Output: 2 (1+1, 2)</li>
- *   <li>Input: n = 3 -&gt; Output: 3 (1+1+1, 1+2, 2+1)</li>
- * </ul>
+ * <pre>
+ * Input: n = 2
+ * Output: 2
+ * Explanation: Two distinct ways climb to step 2: (1 + 1) and (2), so dp[2] = 2.
+ *
+ * Input: n = 3
+ * Output: 3
+ * Explanation: From dp[1] = 1 and dp[2] = 2, dp[3] = dp[2] + dp[1] = 3 ways:
+ * (1 + 1 + 1), (1 + 2), and (2 + 1).
+ * </pre>
  *
  * <p>Technique: Left-to-right looping with forward dependencies ({@code dp[i]} depends on
  * {@code dp[i-1]} and {@code dp[i-2]}) — see {@code DynamicProgramming.md} section

@@ -17,9 +17,15 @@ package com.example.coding.datastructures.stacks.monotonicstack.exercises;
  * <pre>
  * Input: arr = [3, 1, 2, 4]
  * Output: 17
+ * Explanation: Subarray minimums are [3]->3, [1]->1, [2]->2, [4]->4, [3,1]->1, [1,2]->1,
+ *              [2,4]->2, [3,1,2]->1, [1,2,4]->1, [3,1,2,4]->1; total = 17
+ *              (contributions: 3*1 + 1*6 + 2*2 + 4*1 = 17).
  *
  * Input: arr = [11, 81, 94, 43, 3]
  * Output: 444
+ * Explanation: Element contributions (value * left_span * right_span):
+ *              11*(1*4)=44, 81*(1*2)=162, 94*(1*1)=94, 43*(3*1)=129, 3*(5*1)=15;
+ *              summing 44 + 162 + 94 + 129 + 15 = 444.
  * </pre>
  *
  * <p>Technique: Monotonic Stack + Dynamic Programming / Contribution Counting — compute each

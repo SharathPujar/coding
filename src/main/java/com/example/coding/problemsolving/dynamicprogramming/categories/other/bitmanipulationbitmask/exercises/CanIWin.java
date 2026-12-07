@@ -16,11 +16,23 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.bi
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: {@code maxChoosableInteger = 10, desiredTotal = 11} -&gt; Output: {@code false}</li>
- *   <li>Input: {@code maxChoosableInteger = 10, desiredTotal = 0} -&gt; Output: {@code true}</li>
- *   <li>Input: {@code maxChoosableInteger = 10, desiredTotal = 1} -&gt; Output: {@code true}</li>
- * </ul>
+ * <pre>
+ * Input: maxChoosableInteger = 10, desiredTotal = 11
+ * Output: false
+ * Explanation: Whatever number x in 1..10 the first player picks, 11 - x is also in 1..10
+ *              and unequal to x (since 2x != 11), so the second player can immediately pick
+ *              11 - x to reach 11 and win.
+ *
+ * Input: maxChoosableInteger = 10, desiredTotal = 0
+ * Output: true
+ * Explanation: The running total starts at 0, which already reaches desiredTotal = 0,
+ *              so the first player wins immediately before making a move.
+ *
+ * Input: maxChoosableInteger = 10, desiredTotal = 1
+ * Output: true
+ * Explanation: The first player can pick 1 (or any number in 1..10) on the first turn
+ *              to reach or exceed desiredTotal = 1 and win immediately.
+ * </pre>
  *
  * <p>Technique practised: Game-State Memoization with Bitmask DP ({@code memo[usedMask]})
  * (see {@code BitManipulationBitmask.md} - "Key Concepts: Bit Mask DP" and "Problems List").

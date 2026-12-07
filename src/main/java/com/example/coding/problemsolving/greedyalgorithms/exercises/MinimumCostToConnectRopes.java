@@ -16,8 +16,18 @@ package com.example.coding.problemsolving.greedyalgorithms.exercises;
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code ropes = [4, 3, 2, 6]} -&gt; {@code 29} (2+3=5, 4+5=9, 6+9=15; total 5+9+15 = 29)</li>
- *   <li>{@code ropes = [1, 2, 3, 4, 5]} -&gt; {@code 33}</li>
+ *   <li>
+ *       Input: {@code ropes = [4, 3, 2, 6]}<br>
+ *       Output: {@code 29}<br>
+ *       Explanation: Merge the two shortest ropes each step: 2+3=5 (pool {@code [4,5,6]}),
+ *       4+5=9 (pool {@code [6,9]}), and 6+9=15 (pool {@code [15]}). Total cost = 5 + 9 + 15 = 29.
+ *   </li>
+ *   <li>
+ *       Input: {@code ropes = [1, 2, 3, 4, 5]}<br>
+ *       Output: {@code 33}<br>
+ *       Explanation: Merge 1+2=3 (pool {@code [3,3,4,5]}), 3+3=6 (pool {@code [4,5,6]}), 4+5=9
+ *       (pool {@code [6,9]}), and 6+9=15 (pool {@code [15]}). Total cost = 3 + 6 + 9 + 15 = 33.
+ *   </li>
  * </ul>
  *
  * <p>Technique: Optimal Merge Pattern (Huffman-style Min-Heap) — "3. Encoding &amp; Compression"

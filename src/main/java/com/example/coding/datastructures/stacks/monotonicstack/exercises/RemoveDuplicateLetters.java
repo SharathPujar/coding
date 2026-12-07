@@ -19,9 +19,13 @@ import java.util.Objects;
  * <pre>
  * Input: s = "bcabc"
  * Output: "abc"
+ * Explanation: Stack builds "bc", then 'a' pops 'c' and 'b' (both appear again later) to leave ['a'];
+ *              appending the later 'b' and 'c' yields the smallest unique subsequence "abc".
  *
  * Input: s = "cbacdcbc"
  * Output: "acdb"
+ * Explanation: 'a' pops earlier 'c' and 'b' (both recur later), then 'c' and 'd' are pushed ("acd");
+ *              at the second 'b', 'd' has no later occurrence so 'd' stays, giving "acdb".
  * </pre>
  *
  * <p>Technique: Monotonic Increasing Stack + Greedy — greedily pop a larger character from the

@@ -11,8 +11,13 @@ package com.example.coding.graphs.datastructures.trees.exercises;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: root = [2, 1, 3] -&gt; Output: 1</li>
- *   <li>Input: root = [1, 2, 3, 4, null, 5, 6, null, null, 7] -&gt; Output: 7</li>
+ *   <li>Input: root = [2, 1, 3]<br>
+ *       Output: 1<br>
+ *       Explanation: The last row (depth 1) contains nodes [1, 3], and its leftmost value is 1.</li>
+ *   <li>Input: root = [1, 2, 3, 4, null, 5, 6, null, null, 7]<br>
+ *       Output: 7<br>
+ *       Explanation: Level-by-level rows are [1], [2, 3], [4, 5, 6], and [7]; the last row
+ *       (depth 3) consists of node 7 (left child of 5), so the leftmost value is 7.</li>
  * </ul>
  *
  * <p>Technique: Left Side View using Level Order BFS (last element of the left view) or

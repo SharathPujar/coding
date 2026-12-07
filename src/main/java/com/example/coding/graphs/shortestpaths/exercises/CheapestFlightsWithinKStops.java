@@ -21,8 +21,15 @@ package com.example.coding.graphs.shortestpaths.exercises;
  *
  * <p>Examples:
  * <pre>
- * n = 4, flights = [[0,1,100],[1,2,100],[2,0,100],[1,3,600],[2,3,200]], src = 0, dst = 3, k = 1 -> 700
- * n = 3, flights = [[0,1,100],[1,2,100],[0,2,500]], src = 0, dst = 2, k = 1 -> 200
+ * Input: n = 4, flights = [[0,1,100],[1,2,100],[2,0,100],[1,3,600],[2,3,200]], src = 0, dst = 3, k = 1
+ * Output: 700
+ * Explanation: With at most k = 1 stop (2 flights), route 0 -> 1 -> 3 costs 100 + 600 = 700;
+ *              cheaper route 0 -> 1 -> 2 -> 3 (cost 400) uses 2 stops, exceeding k = 1.
+ *
+ * Input: n = 3, flights = [[0,1,100],[1,2,100],[0,2,500]], src = 0, dst = 2, k = 1
+ * Output: 200
+ * Explanation: Route 0 -> 1 -> 2 uses 1 stop (within k = 1) and costs 100 + 100 = 200,
+ *              beating direct flight 0 -> 2 (cost 500).
  * </pre>
  *
  * <p>Technique: Bellman-Ford (bounded to {@code k + 1} relaxation rounds) — see

@@ -18,10 +18,16 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>{@code equations = ["a==b","b!=a"]} -&gt; {@code false}</li>
- *   <li>{@code equations = ["b==a","a==b"]} -&gt; {@code true}</li>
- * </ul>
+ * <pre>
+ * Input: equations = ["a==b","b!=a"]
+ * Output: false
+ * Explanation: "a==b" places a and b in the same equivalence class, which directly contradicts "b!=a".
+ *
+ * Input: equations = ["b==a","a==b"]
+ * Output: true
+ * Explanation: Both equations merge a and b into one class {a,b}, and there are no "!=" constraints
+ * to contradict it.
+ * </pre>
  *
  * <p>Technique: Usages &gt; Checking Equivalence Relations.
  */

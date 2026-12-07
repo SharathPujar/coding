@@ -18,10 +18,17 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: coins = [1, 2, 5], amount = 11 -&gt; Output: 3 (5 + 5 + 1)</li>
- *   <li>Input: coins = [2], amount = 3 -&gt; Output: -1</li>
- * </ul>
+ * <pre>
+ * Input: coins = [1, 2, 5], amount = 11
+ * Output: 3
+ * Explanation: Using 5 + 5 + 1 takes 3 coins (dp[6] = 2 via 5 + 1, so dp[11] = dp[6] + 1 = 3),
+ * and no 1- or 2-coin combination sums to 11.
+ *
+ * Input: coins = [2], amount = 3
+ * Output: -1
+ * Explanation: Only coin 2 is available, which can only form even amounts (dp[1] is unreachable),
+ * so amount 3 cannot be made.
+ * </pre>
  *
  * <p>Technique: Optimization problems (determining the minimum solution) — see
  * {@code DynamicProgramming.md} section "Categories -&gt; Optimization problems".

@@ -24,12 +24,17 @@ package com.example.coding.graphs.flowsandcuts.exercises;
  * Example 1:
  *   n = 4, source = 0, sink = 3
  *   edges = [[0,1,5], [0,2,3], [1,3,2], [2,3,4], [1,2,10]]
- *   Output: 6  (remove edges [1,3] and [2,3] for total weight 2 + 4 = 6)
+ *   Output: 6
+ *   Explanation: Removing [1, 3] (weight 2) and [2, 3] (weight 4) partitions {0, 1, 2} from {3}
+ *     with total weight 2 + 4 = 6, which beats cutting [0, 1] and [0, 2] (5 + 3 = 8) or
+ *     any cut crossing the heavy [1, 2] edge (weight 10).
  *
  * Example 2:
  *   n = 4, source = 0, sink = 3
  *   edges = [[0,1,7], [2,3,9]]
- *   Output: 0  (source and sink are already disconnected)
+ *   Output: 0
+ *   Explanation: Source 0 lies in component {0, 1} and sink 3 lies in component {2, 3};
+ *     because there is already no path between 0 and 3, 0 edges need to be removed.
  * </pre>
  *
  * <p>Technique: Minimum Cut / Max-Flow Min-Cut Theorem (model each undirected edge as two

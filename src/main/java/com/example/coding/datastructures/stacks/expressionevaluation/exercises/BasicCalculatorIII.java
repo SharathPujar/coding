@@ -19,8 +19,15 @@ import java.util.*;
  *
  * <p>Examples:
  * <pre>
- * Input:  "(3+(5-2)*2)"               -> Output: 9
- * Input:  "2*(5+5*2)/3+(6/2+8)"       -> Output: 21
+ * Input:  "(3+(5-2)*2)"
+ * Output: 9
+ * Explanation: Inside the outer parentheses, (5 - 2) = 3, then
+ *              3 * 2 = 6 (higher precedence than '+'), and 3 + 6 = 9.
+ *
+ * Input:  "2*(5+5*2)/3+(6/2+8)"
+ * Output: 21
+ * Explanation: (5+5*2) = 5 + 10 = 15 so 2 * 15 / 3 = 10, and
+ *              (6/2+8) = 3 + 8 = 11; finally 10 + 11 = 21.
  * </pre>
  *
  * <p>Technique: Two-stack (operands &amp; operators) or recursive evaluation with parentheses

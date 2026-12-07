@@ -19,6 +19,8 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.digitsco
  *
  * Input: low = 0, high = 999
  * Output: 13500
+ * Explanation: Padding 0..999 to 3 digits, each position takes digits 0..9 equally often
+ * (100 times each, sum 0+1+...+9 = 45), giving 3 * 100 * 45 = 13500.
  * </pre>
  *
  * <p>Technique practised: Digit DP with {@code (index, tight, sum)} state and prefix-range

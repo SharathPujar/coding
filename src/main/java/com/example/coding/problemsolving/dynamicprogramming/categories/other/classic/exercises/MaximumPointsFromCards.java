@@ -19,8 +19,12 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: cardPoints = [1, 2, 3, 4, 5, 6, 1], k = 3 -&gt; Output: 12 (take 1, 6, 5 from end)</li>
- *   <li>Input: cardPoints = [2, 2, 2], k = 2 -&gt; Output: 4</li>
+ *   <li>Input: cardPoints = [1, 2, 3, 4, 5, 6, 1], k = 3<br>
+ *       Output: 12<br>
+ *       Explanation: Checking all front/rear splits of size 3 gives 0+12=12 (0 front, [5, 6, 1] rear), 1+7=8, 3+1=4, and 6+0=6; the maximum is 12.</li>
+ *   <li>Input: cardPoints = [2, 2, 2], k = 2<br>
+ *       Output: 4<br>
+ *       Explanation: Every card is worth 2 points, so any 2 cards chosen from the front or back sum to 2 + 2 = 4.</li>
  * </ul>
  *
  * <p>Technique: Prefix &amp; Suffix Cumulative Sum

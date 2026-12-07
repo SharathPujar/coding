@@ -17,10 +17,13 @@ package com.example.coding.problemsolving.backtrackcompletesearch.exercises;
  * <pre>
  * Input: tiles = "AAB"
  * Output: 8
- * Explanation: "A", "B", "AA", "AB", "BA", "AAB", "ABA", "BAA".
+ * Explanation: With counts {A: 2, B: 1}, deduplicating per position yields 2 length-1 ("A", "B"),
+ * 3 length-2 ("AA", "AB", "BA"), and 3 length-3 ("AAB", "ABA", "BAA") sequences, totaling 8.
  *
  * Input: tiles = "AAABBC"
  * Output: 188
+ * Explanation: With counts {A: 3, B: 2, C: 1}, summing distinct arrangements across lengths 1..6
+ * gives 3 + 8 + 19 + 38 + 60 + 60 = 188 unique non-empty sequences.
  * </pre>
  *
  * <p>Technique practised: Permutation backtracking with duplicate handling across variable-length

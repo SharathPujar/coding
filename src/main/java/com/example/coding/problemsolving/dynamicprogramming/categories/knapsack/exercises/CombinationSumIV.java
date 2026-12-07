@@ -18,8 +18,13 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * nums = [1, 2, 3], target = 4 -> 7
- * nums = [1, 2, 5], target = 5 -> 9
+ * Input: nums = [1, 2, 3], target = 4
+ * Output: 7
+ * Explanation: The 7 ordered sequences summing to 4 are (1,1,1,1), (1,1,2), (1,2,1), (2,1,1), (2,2), (1,3), and (3,1).
+ *
+ * Input: nums = [1, 2, 5], target = 5
+ * Output: 9
+ * Explanation: With dp[t] = sum(dp[t - x] for x <= t), dp[0..5] = [1, 1, 2, 3, 5, 9] (8 sequences using 1s/2s plus [5]).
  * </pre>
  *
  * <p>Technique: Coin Change II loop-order contrast — amount/target outer loop and items inner

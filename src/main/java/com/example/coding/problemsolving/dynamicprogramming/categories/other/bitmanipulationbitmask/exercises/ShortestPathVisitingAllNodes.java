@@ -16,12 +16,17 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.bi
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: {@code graph = [[1, 2, 3], [0], [0], [0]]} -&gt; Output: {@code 4}
- *       (e.g. {@code 1 -> 0 -> 2 -> 0 -> 3})</li>
- *   <li>Input: {@code graph = [[1], [0, 2, 4], [1, 3, 4], [2], [1, 2]]} -&gt; Output: {@code 4}
- *       (e.g. {@code 0 -> 1 -> 4 -> 2 -> 3})</li>
- * </ul>
+ * <pre>
+ * Input: graph = [[1, 2, 3], [0], [0], [0]]
+ * Output: 4
+ * Explanation: Path 1 -> 0 -> 2 -> 0 -> 3 visits all 4 nodes in 4 edges (revisiting node 0).
+ *              Nodes 1, 2, and 3 are degree-1 leaves attached only to 0, so 3 edges cannot reach all of them.
+ *
+ * Input: graph = [[1], [0, 2, 4], [1, 3, 4], [2], [1, 2]]
+ * Output: 4
+ * Explanation: Path 0 -> 1 -> 4 -> 2 -> 3 visits every node once using 4 edges,
+ *              which is the minimum possible for 5 nodes (n - 1 = 4).
+ * </pre>
  *
  * <p>Technique practised: Bitmask State Graph Search (BFS / DP with {@code (mask, node)} state,
  * a TSP-style Bitmask DP variant)

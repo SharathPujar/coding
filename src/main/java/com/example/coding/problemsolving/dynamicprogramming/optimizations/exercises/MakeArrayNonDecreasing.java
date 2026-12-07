@@ -20,8 +20,18 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code nums = [3, 1, 2]} -&gt; {@code 2} ({@code [1, 1, 2]} or {@code [2, 2, 2]})</li>
- *   <li>{@code nums = [1, 5, 2, 6, 3]} -&gt; {@code 6} ({@code [1, 2, 2, 3, 3]})</li>
+ *   <li>
+ *     Input: {@code nums = [3, 1, 2]}<br>
+ *     Output: {@code 2}<br>
+ *     Explanation: Adjusting {@code nums} to {@code [1, 1, 2]} (or {@code [2, 2, 2]}) costs
+ *     {@code |3 - 1| + |1 - 1| + |2 - 2| = 2}; fixing the inversion {@code (3, 1)} requires at least 3 - 1 = 2.
+ *   </li>
+ *   <li>
+ *     Input: {@code nums = [1, 5, 2, 6, 3]}<br>
+ *     Output: {@code 6}<br>
+ *     Explanation: Adjusting {@code nums} to {@code [1, 2, 2, 3, 3]} gives total L1 cost
+ *     {@code |1 - 1| + |5 - 2| + |2 - 2| + |6 - 3| + |3 - 3| = 0 + 3 + 0 + 3 + 0 = 6}.
+ *   </li>
  * </ul>
  *
  * <p>Technique practised: <b>Slope Trick</b> (Optimizations.md, Section 14).

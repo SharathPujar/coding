@@ -23,8 +23,15 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * Input: n = 7, cuts = [1, 3, 4, 5]    -> Output: 16
- * Input: n = 9, cuts = [5, 6, 1, 4, 2] -> Output: 22
+ * Input: n = 7, cuts = [1, 3, 4, 5]
+ * Output: 16
+ * Explanation: Cut in order [3, 5, 1, 4]: cut [0, 7] at 3 (cost 7), [0, 3] at 1 (cost 3),
+ *   [3, 7] at 5 (cost 4), and [3, 5] at 4 (cost 2), totaling 7 + 3 + 4 + 2 = 16.
+ *
+ * Input: n = 9, cuts = [5, 6, 1, 4, 2]
+ * Output: 22
+ * Explanation: Cut in order [4, 2, 1, 6, 5]: cut [0, 9] at 4 (cost 9), [0, 4] at 2 (cost 4),
+ *   [0, 2] at 1 (cost 2), [4, 9] at 6 (cost 5), and [4, 6] at 5 (cost 2), totaling 22.
  * </pre>
  *
  * <p>Technique: Merging Intervals — Pivot {@code k} with sorted boundary endpoints {@code [0, ...cuts, n]}

@@ -20,8 +20,15 @@ import java.util.*;
  *
  * <p>Examples:
  * <pre>
- * Input:  "sin(30) + log(10) + sqrt(25)"  -> Output: 6.5
- * Input:  "sqrt(9 + 16) * 2"              -> Output: 10.0
+ * Input:  "sin(30) + log(10) + sqrt(25)"
+ * Output: 6.5
+ * Explanation: sin(30 degrees) = 0.5, base-10 log(10) = 1.0, and
+ *              sqrt(25) = 5.0; summing them gives 0.5 + 1.0 + 5.0 = 6.5.
+ *
+ * Input:  "sqrt(9 + 16) * 2"
+ * Output: 10.0
+ * Explanation: The inner argument 9 + 16 = 25 is evaluated first, giving
+ *              sqrt(25) = 5.0, and then 5.0 * 2 = 10.0.
  * </pre>
  *
  * <p>Technique: Recursive descent / recursive expression parsing with a function lookup map

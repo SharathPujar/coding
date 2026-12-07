@@ -16,9 +16,24 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.ex
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: n = 10, k = 1, maxPts = 10 -&gt; Output: 1.00000</li>
- *   <li>Input: n = 6, k = 1, maxPts = 10 -&gt; Output: 0.60000</li>
- *   <li>Input: n = 21, k = 17, maxPts = 10 -&gt; Output: 0.73278</li>
+ *   <li>
+ *     Input: n = 10, k = 1, maxPts = 10<br>
+ *     Output: 1.00000<br>
+ *     Explanation: Starting at 0 (&lt; k = 1), Alice draws once from [1, 10], stops immediately
+ *     with score &gt;= 1, and every outcome (1..10) is &lt;= n = 10, giving probability 10/10 = 1.00000.
+ *   </li>
+ *   <li>
+ *     Input: n = 6, k = 1, maxPts = 10<br>
+ *     Output: 0.60000<br>
+ *     Explanation: Starting at 0 (&lt; k = 1), Alice draws once uniformly from [1, 10] and stops;
+ *     6 of the 10 equally likely outcomes (1..6) are &lt;= n = 6, giving probability 6/10 = 0.60000.
+ *   </li>
+ *   <li>
+ *     Input: n = 21, k = 17, maxPts = 10<br>
+ *     Output: 0.73278<br>
+ *     Explanation: Terminal states have dp[17..21] = 1 and dp[22..26] = 0. Applying
+ *     dp[x] = sum(dp[x+1..x+10]) / 10 backward yields dp[16] = 0.5, dp[15] = 0.55, and dp[0] ≈ 0.73278.
+ *   </li>
  * </ul>
  *
  * <p>Technique: DP on Probabilities (Other.md: "DP on Probabilities" - sliding-window probability

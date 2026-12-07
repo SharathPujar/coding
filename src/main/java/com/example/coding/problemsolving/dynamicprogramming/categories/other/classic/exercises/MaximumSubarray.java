@@ -16,8 +16,12 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4] -&gt; Output: 6 (subarray [4, -1, 2, 1])</li>
- *   <li>Input: nums = [5, 4, -1, 7, 8] -&gt; Output: 23 (subarray [5, 4, -1, 7, 8])</li>
+ *   <li>Input: nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]<br>
+ *       Output: 6<br>
+ *       Explanation: Kadane's running max sums ending at each index are [-2, 1, -2, 4, 3, 5, 6, 1, 5], peaking at 6 for subarray [4, -1, 2, 1] (indices 3..6).</li>
+ *   <li>Input: nums = [5, 4, -1, 7, 8]<br>
+ *       Output: 23<br>
+ *       Explanation: Running max sums are [5, 9, 8, 15, 23]; because the prefix stays positive throughout, the entire array [5, 4, -1, 7, 8] gives the maximum sum 23.</li>
  * </ul>
  *
  * <p>Technique: Kadane's algorithm (Classic.md - "Kadane's algorithm").

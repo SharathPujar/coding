@@ -16,8 +16,19 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code word1 = "horse", word2 = "ros"} -&gt; {@code 3}</li>
- *   <li>{@code word1 = "intention", word2 = "execution"} -&gt; {@code 5}</li>
+ *   <li>
+ *     Input: {@code word1 = "horse", word2 = "ros"}<br>
+ *     Output: {@code 3}<br>
+ *     Explanation: Convert {@code "horse"} -&gt; {@code "rorse"} (replace 'h' with 'r') -&gt; {@code "rose"}
+ *     (delete 'r') -&gt; {@code "ros"} (delete 'e'), requiring 3 operations.
+ *   </li>
+ *   <li>
+ *     Input: {@code word1 = "intention", word2 = "execution"}<br>
+ *     Output: {@code 5}<br>
+ *     Explanation: Keep suffix {@code "tion"} and convert {@code "inten"} to {@code "execu"} in 5 operations:
+ *     {@code "intention"} -&gt; {@code "inention"} (delete 't') -&gt; {@code "enention"} ('i' -&gt; 'e')
+ *     -&gt; {@code "exention"} ('n' -&gt; 'x') -&gt; {@code "exection"} ('n' -&gt; 'c') -&gt; {@code "execution"} (insert 'u').
+ *   </li>
  * </ul>
  *
  * <p>Technique practised: <b>Space Optimization using Rolling Arrays</b> (Optimizations.md, Section 3).

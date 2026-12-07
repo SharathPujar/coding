@@ -20,8 +20,15 @@ package com.example.coding.graphs.shortestpaths.exercises;
  *
  * <p>Examples:
  * <pre>
- * times = [[2,1,1],[2,3,1],[3,4,1]], n = 4, k = 2 -> 2
- * times = [[1,2,1]], n = 2, k = 2 -> -1
+ * Input: times = [[2,1,1],[2,3,1],[3,4,1]], n = 4, k = 2
+ * Output: 2
+ * Explanation: Signal starts at node 2 (time 0), reaches nodes 1 and 3 at time 1 (2->1, 2->3),
+ *              and reaches node 4 at time 2 via 2 -> 3 -> 4. Max arrival time across all 4 nodes is 2.
+ *
+ * Input: times = [[1,2,1]], n = 2, k = 2
+ * Output: -1
+ * Explanation: Signal starts at node 2, which has no outgoing edges (the only edge is 1 -> 2).
+ *              Node 1 is unreachable, so not all nodes receive the signal (-1).
  * </pre>
  *
  * <p>Technique: Dijkstra's single-source shortest path with a priority queue — see

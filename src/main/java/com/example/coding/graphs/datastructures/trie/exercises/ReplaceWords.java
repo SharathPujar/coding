@@ -21,11 +21,17 @@ import java.util.Objects;
  *
  * <p>Examples:
  * <pre>
- * dictionary = ["cat", "bat", "rat"], sentence = "the cattle was rattled by the battery"
+ * dictionary = ["cat", "bat", "rat"]
+ * sentence   = "the cattle was rattled by the battery"
  * Output: "the cat was rat by the bat"
+ * Explanation: "cattle" -> "cat", "rattled" -> "rat", and "battery" -> "bat";
+ *   "the", "was", and "by" have no matching root in dictionary and remain unchanged.
  *
- * dictionary = ["a", "b", "c"], sentence = "aadsfasf absbs bbab cadsfafs"
+ * dictionary = ["a", "b", "c"]
+ * sentence   = "aadsfasf absbs bbab cadsfafs"
  * Output: "a a b c"
+ * Explanation: "aadsfasf" and "absbs" start with root "a", "bbab" starts with "b",
+ *   and "cadsfafs" starts with "c", so each word is replaced by its 1-letter root.
  * </pre>
  *
  * <p>Technique: Dictionary Root Lookup Stopping at First Word-End Node (Trie.md - Usages: Spell Checkers).

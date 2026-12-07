@@ -20,8 +20,15 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * Input:  nums1 = [1, 2, 3, 0, 0, 0], m = 3, nums2 = [2, 5, 6], n = 3 -> Output: [1, 2, 2, 3, 5, 6]
- * Input:  nums1 = [0], m = 0, nums2 = [1], n = 1                      -> Output: [1]
+ * Input:       nums1 = [1, 2, 3, 0, 0, 0], m = 3, nums2 = [2, 5, 6], n = 3
+ * Output:      [1, 2, 2, 3, 5, 6]
+ * Explanation: Merging [1, 2, 3] and [2, 5, 6] from the back fills placeholders from index 5 down
+ *              (6, 5, 3, 2, 2, 1), producing [1, 2, 2, 3, 5, 6] in-place in nums1.
+ *
+ * Input:       nums1 = [0], m = 0, nums2 = [1], n = 1
+ * Output:      [1]
+ * Explanation: Because m = 0, nums1 has no initialized elements (only one placeholder 0),
+ *              so the single element 1 from nums2 is placed at index 0.
  * </pre>
  *
  * <p>Technique practised: Two Arrays — Merge Two Sorted Arrays

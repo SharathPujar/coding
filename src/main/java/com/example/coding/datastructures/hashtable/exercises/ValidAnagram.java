@@ -15,8 +15,14 @@ package com.example.coding.datastructures.hashtable.exercises;
  *
  * <p>Examples:
  * <pre>
- * Input: s = "anagram", t = "nagaram" -> Output: true
- * Input: s = "rat", t = "car"         -> Output: false
+ * Input: s = "anagram", t = "nagaram"
+ * Output: true
+ * Explanation: Both strings have identical character frequencies: a:3, g:1, m:1, n:1, r:1.
+ *
+ * Input: s = "rat", t = "car"
+ * Output: false
+ * Explanation: Both have length 3, but "rat" contains 't' (count 1) and no 'c', whereas
+ * "car" contains 'c' (count 1) and no 't'.
  * </pre>
  *
  * <p>Technique: 1. Frequency Counting (HashTable.md).

@@ -16,10 +16,14 @@ package com.example.coding.datastructures.arrays.prefixsum.segmenttree.exercises
  * <p>Examples:
  * <pre>
  * Input:  nums = [4, 2, 1, 4, 3, 4, 5, 8, 15], k = 3
- * Output: 5   // Subsequence [1, 3, 4, 5, 8]
+ * Output: 5
+ * Explanation: One longest valid subsequence is [1, 3, 4, 5, 8] (indices 2, 4, 5, 6, 7), with adjacent
+ *              differences 2, 1, 1, 3 (all <= 3). 15 cannot extend it since 15 - 8 = 7 > 3.
  *
  * Input:  nums = [7, 4, 5, 1, 8, 12, 4, 7], k = 5
- * Output: 4   // Subsequence [4, 5, 8, 12]
+ * Output: 4
+ * Explanation: The longest valid subsequence is [4, 5, 8, 12] (indices 1, 2, 4, 5), with adjacent
+ *              differences 1, 3, 4 (all <= 5). Notice 1 (idx 3) cannot precede 8 since 8 - 1 = 7 > 5.
  * </pre>
  *
  * <p>Technique practised: Segment Tree — Concept (maximum range queries in O(log n)),

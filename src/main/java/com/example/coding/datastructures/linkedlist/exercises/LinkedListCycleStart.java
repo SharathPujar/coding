@@ -14,8 +14,12 @@ package com.example.coding.datastructures.linkedlist.exercises;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: head = [3, 2, 0, -4] with tail connected to index 1 -> Output: node with value 2</li>
- *   <li>Input: head = [1] with no cycle -> Output: null</li>
+ *   <li>Input: head = [3, 2, 0, -4] with tail connected to index 1<br>
+ *       Output: node with value 2<br>
+ *       Explanation: Slow and fast pointers first meet inside the cycle at -4; resetting one pointer to head (3) and advancing both 1 step at a time (3 -> 2 and -4 -> 2) meets at index 1, Node(2).</li>
+ *   <li>Input: head = [1] with no cycle<br>
+ *       Output: null<br>
+ *       Explanation: Node 1 has next == null, so the list terminates immediately with no cycle and returns null.</li>
  * </ul>
  *
  * <p>Technique practised: Cycle Detection — Floyd's Two-Phase Cycle Start Detection

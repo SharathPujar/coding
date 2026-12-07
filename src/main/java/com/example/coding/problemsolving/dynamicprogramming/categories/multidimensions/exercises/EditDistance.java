@@ -20,8 +20,16 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.multidim
  *
  * <p>Examples:
  * <pre>
- * Input: word1 = "horse", word2 = "ros"           -> Output: 3
- * Input: word1 = "intention", word2 = "execution" -> Output: 5
+ * Input: word1 = "horse", word2 = "ros"
+ * Output: 3
+ * Explanation: horse -> rorse (replace 'h' at index 0 with 'r'), rorse -> rose (delete 'r' at index 2),
+ *              rose -> ros (delete 'e' at index 4), totaling 3 operations.
+ *
+ * Input: word1 = "intention", word2 = "execution"
+ * Output: 5
+ * Explanation: intention -> inention (delete 't'), inention -> enention (replace 'i' with 'e'),
+ *              enention -> exention (replace 'n' with 'x'), exention -> exection (replace 'n' with 'c'),
+ *              exection -> execution (insert 'u' before "tion"), totaling 5 operations.
  * </pre>
  *
  * <p>Technique practised: 2D DP over pairs of string indices (MultiDimensions.md -

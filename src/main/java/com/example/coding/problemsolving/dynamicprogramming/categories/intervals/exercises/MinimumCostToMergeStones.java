@@ -22,9 +22,20 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * Input: stones = [3, 2, 4, 1], k = 2    -> Output: 20
- * Input: stones = [3, 2, 4, 1], k = 3    -> Output: -1
- * Input: stones = [3, 5, 1, 2, 6], k = 3 -> Output: 25
+ * Input: stones = [3, 2, 4, 1], k = 2
+ * Output: 20
+ * Explanation: Merge [3, 2] (cost 5) -> [5, 4, 1], merge [4, 1] (cost 5) -> [5, 5],
+ *   then merge [5, 5] (cost 10) -> [10], totaling 5 + 5 + 10 = 20.
+ *
+ * Input: stones = [3, 2, 4, 1], k = 3
+ * Output: -1
+ * Explanation: Each merge of k = 3 piles reduces the pile count by k - 1 = 2;
+ *   from 4 piles we reach 2 piles and cannot merge down to 1 ((4 - 1) % 2 != 0).
+ *
+ * Input: stones = [3, 5, 1, 2, 6], k = 3
+ * Output: 25
+ * Explanation: Merge [5, 1, 2] (cost 8) -> [3, 8, 6], then merge [3, 8, 6] (cost 17) -> [17],
+ *   totaling 8 + 17 = 25.
  * </pre>
  *
  * <p>Technique: Merging Intervals — Split Point {@code m} with step {@code k - 1} and Prefix Sums

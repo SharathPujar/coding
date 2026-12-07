@@ -20,8 +20,15 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * Input:  nums = [5, -7, 3, 5], goal = 6   -> Output: 0
- * Input:  nums = [7, -9, 15, -2], goal = -5 -> Output: 1
+ * Input:       nums = [5, -7, 3, 5], goal = 6
+ * Output:      0
+ * Explanation: Choosing the full subsequence [5, -7, 3, 5] gives sum 5 + (-7) + 3 + 5 = 6,
+ *              so Math.abs(6 - 6) = 0, which is the minimum possible difference.
+ *
+ * Input:       nums = [7, -9, 15, -2], goal = -5
+ * Output:      1
+ * Explanation: Choosing subsequence [7, -9, -2] (indices 0, 1, 3) gives sum 7 + (-9) + (-2) = -4,
+ *              so Math.abs(-4 - (-5)) = 1; no subsequence sums to -5.
  * </pre>
  *
  * <p>Technique practised: Two Arrays — Meet in the Middle - Subset Sum

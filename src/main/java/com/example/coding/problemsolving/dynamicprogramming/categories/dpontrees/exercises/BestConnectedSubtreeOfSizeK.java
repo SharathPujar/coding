@@ -19,10 +19,14 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.dpontree
  * <p>Examples:
  * <pre>
  * Input:  n = 5, values = [1, 2, 3, 4, 5], edges = [[0,1],[0,2],[1,3],[1,4]], k = 3
- * Output: 11  (connected set {1, 3, 4} -> 2 + 4 + 5)
+ * Output: 11
+ * Explanation: Picking nodes {1, 3, 4} (edges [1,3] and [1,4]) forms a connected 3-node subtree with sum 2 + 4 + 5 = 11.
+ *              Any connected 3-node set containing root 0 (e.g., {0, 1, 4} = 8 or {0, 1, 2} = 6) has a smaller sum.
  *
  * Input:  n = 4, values = [-10, 5, 6, 7], edges = [[0,1],[0,2],[0,3]], k = 2
- * Output: -3  (connected set {0, 3} -> -10 + 7)
+ * Output: -3
+ * Explanation: Leaves 1, 2, and 3 are only connected through center node 0, so any 2-node connected set must include node 0.
+ *              Pairing node 0 (-10) with the largest leaf, node 3 (7), gives the maximum sum -10 + 7 = -3.
  * </pre>
  * </p>
  *

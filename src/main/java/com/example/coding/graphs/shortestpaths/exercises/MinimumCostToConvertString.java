@@ -23,9 +23,16 @@ package com.example.coding.graphs.shortestpaths.exercises;
  *
  * <p>Examples:
  * <pre>
- * source = "abcd", target = "acbe",
- * original = ['a','b','c','c','e','d'], changed = ['b','c','b','e','b','e'], cost = [2,5,5,1,2,20] -> 28
- * source = "abcd", target = "abce", original = ['a'], changed = ['e'], cost = [10000] -> -1
+ * Input: source = "abcd", target = "acbe",
+ *        original = ['a','b','c','c','e','d'], changed = ['b','c','b','e','b','e'], cost = [2,5,5,1,2,20]
+ * Output: 28
+ * Explanation: Index 0 ('a'->'a'): 0; index 1 ('b'->'c'): 5; index 2 ('c'->'b'): 3 via 'c'->'e'->'b'
+ *              (1 + 2 = 3, cheaper than direct 5); index 3 ('d'->'e'): 20. Total = 0 + 5 + 3 + 20 = 28.
+ *
+ * Input: source = "abcd", target = "abce", original = ['a'], changed = ['e'], cost = [10000]
+ * Output: -1
+ * Explanation: Indices 0..2 already match, but index 3 requires 'd' -> 'e' and no path from 'd'
+ *              to 'e' exists using the single rule 'a' -> 'e', so conversion is impossible (-1).
  * </pre>
  *
  * <p>Technique: Floyd-Warshall all-pairs shortest paths on a 26-letter alphabet graph — see

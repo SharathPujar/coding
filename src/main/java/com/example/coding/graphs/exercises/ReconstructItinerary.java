@@ -21,12 +21,17 @@ import java.util.List;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: tickets = [["MUC","LHR"],["JFK","MUC"],["SFO","SJC"],["LHR","SFO"]]
- *       -&gt; Output: ["JFK","MUC","LHR","SFO","SJC"]</li>
- *   <li>Input: tickets = [["JFK","KUL"],["JFK","NRT"],["NRT","JFK"]]
- *       -&gt; Output: ["JFK","NRT","JFK","KUL"]</li>
- * </ul>
+ * <pre>
+ * Input: tickets = [["MUC","LHR"],["JFK","MUC"],["SFO","SJC"],["LHR","SFO"]]
+ * Output: ["JFK","MUC","LHR","SFO","SJC"]
+ * Explanation: Starting at "JFK", each airport has a single outgoing ticket, forming the
+ * unique chain JFK -> MUC -> LHR -> SFO -> SJC.
+ *
+ * Input: tickets = [["JFK","KUL"],["JFK","NRT"],["NRT","JFK"]]
+ * Output: ["JFK","NRT","JFK","KUL"]
+ * Explanation: From "JFK", taking "KUL" first strands the remaining tickets because "KUL"
+ * has no outgoing flights. Visiting JFK -> NRT -> JFK first and then JFK -> KUL uses all tickets.
+ * </pre>
  *
  * <p>Technique: Eulerian Path in a directed multigraph (Hierholzer's algorithm with min-heap).
  * (Graphs.md: "# Paths and Circuits")

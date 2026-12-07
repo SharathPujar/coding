@@ -20,8 +20,12 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: envelopes = [[5, 4], [6, 4], [6, 7], [2, 3]] -&gt; Output: 3 ([2, 3] -&gt; [5, 4] -&gt; [6, 7])</li>
- *   <li>Input: envelopes = [[1, 1], [1, 1], [1, 1]] -&gt; Output: 1</li>
+ *   <li>Input: envelopes = [[5, 4], [6, 4], [6, 7], [2, 3]]<br>
+ *       Output: 3<br>
+ *       Explanation: Sorting by width asc and height desc gives [2, 3], [5, 4], [6, 7], [6, 4]; the LIS on heights [3, 4, 7, 4] has length 3 ([2, 3] -&gt; [5, 4] -&gt; [6, 7]).</li>
+ *   <li>Input: envelopes = [[1, 1], [1, 1], [1, 1]]<br>
+ *       Output: 1<br>
+ *       Explanation: All envelopes have the same size [1, 1], and nesting requires strictly greater width and height, so only 1 envelope can be chosen.</li>
  * </ul>
  *
  * <p>Technique: Sort + Longest Increasing Subsequence

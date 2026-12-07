@@ -16,8 +16,12 @@ package com.example.coding.datastructures.linkedlist.exercises;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: listA = [4, 1, 8, 4, 5], listB = [5, 6, 1, 8, 4, 5] sharing [8, 4, 5] -> Output: Node(8)</li>
- *   <li>Input: listA = [2, 6, 4], listB = [1, 5] (disjoint) -> Output: null</li>
+ *   <li>Input: listA = [4, 1, 8, 4, 5], listB = [5, 6, 1, 8, 4, 5] sharing [8, 4, 5]<br>
+ *       Output: Node(8)<br>
+ *       Explanation: The nodes with value 1 in listA (index 1) and listB (index 2) are distinct node objects; the first shared reference is Node(8), reached after 2 steps in A and 3 steps in B.</li>
+ *   <li>Input: listA = [2, 6, 4], listB = [1, 5] (disjoint)<br>
+ *       Output: null<br>
+ *       Explanation: List A (2 -> 6 -> 4) and list B (1 -> 5) share no node references, so traversal reaches the end of both lists and returns null.</li>
  * </ul>
  *
  * <p>Technique practised: Finding Intersection — HashSet Reference Lookup or Two-Pointer Switching

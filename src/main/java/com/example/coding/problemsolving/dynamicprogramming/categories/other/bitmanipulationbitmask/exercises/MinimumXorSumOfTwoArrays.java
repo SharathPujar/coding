@@ -17,12 +17,17 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: {@code nums1 = [1, 2], nums2 = [2, 3]} -&gt; Output: {@code 2}
- *       (rearrange {@code nums2} to {@code [3, 2]}: {@code (1 ^ 3) + (2 ^ 2) = 2 + 0 = 2})</li>
- *   <li>Input: {@code nums1 = [1, 0, 3], nums2 = [5, 3, 4]} -&gt; Output: {@code 8}
- *       (rearrange {@code nums2} to {@code [5, 4, 3]}: {@code (1 ^ 5) + (0 ^ 4) + (3 ^ 3) = 8})</li>
- * </ul>
+ * <pre>
+ * Input: nums1 = [1, 2], nums2 = [2, 3]
+ * Output: 2
+ * Explanation: Rearranging nums2 to [3, 2] gives (1 ^ 3) + (2 ^ 2) = 2 + 0 = 2,
+ *              which beats keeping [2, 3] ((1 ^ 2) + (2 ^ 3) = 3 + 1 = 4).
+ *
+ * Input: nums1 = [1, 0, 3], nums2 = [5, 3, 4]
+ * Output: 8
+ * Explanation: Rearranging nums2 to [5, 4, 3] pairs 1 with 5, 0 with 4, and 3 with 3,
+ *              yielding the minimum XOR sum (1 ^ 5) + (0 ^ 4) + (3 ^ 3) = 4 + 4 + 0 = 8.
+ * </pre>
  *
  * <p>Technique practised: Assignment / Permutation Bitmask DP using {@code Integer.bitCount(mask)}
  * (see {@code BitManipulationBitmask.md} - "Minimum XOR Sum of Two Arrays - Bitmask DP").

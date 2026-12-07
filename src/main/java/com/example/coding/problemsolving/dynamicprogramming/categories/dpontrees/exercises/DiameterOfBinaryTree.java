@@ -20,10 +20,13 @@ import java.util.Queue;
  * <p>Examples:
  * <pre>
  * Input:  root = [1, 2, 3, 4, 5]
- * Output: 3  (longest path is [4, 2, 1, 3] or [5, 2, 1, 3])
+ * Output: 3
+ * Explanation: The longest path is [4, 2, 1, 3] (or [5, 2, 1, 3]), spanning 3 edges:
+ *              2 edges in root 1's left subtree plus 1 edge in its right subtree.
  *
  * Input:  root = [1, 2]
  * Output: 1
+ * Explanation: The tree has two nodes connected by a single edge [2, 1], so the diameter is 1 edge.
  * </pre>
  * </p>
  *

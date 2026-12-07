@@ -15,10 +15,14 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
  * <p>Examples:
  * <pre>
  *   Input:  s = "abc"
- *   Output: 7  ("a", "b", "c", "ab", "ac", "bc", "abc")
+ *   Output: 7
+ *   Explanation: All 3 characters are distinct, giving 2^3 - 1 = 7 non-empty subsequences:
+ *     "a", "b", "c", "ab", "ac", "bc", and "abc".
  *
  *   Input:  s = "aba"
- *   Output: 6  ("a", "b", "ab", "ba", "aa", "aba")
+ *   Output: 6
+ *   Explanation: Prefix "ab" gives 3 subsequences ("a", "b", "ab"); the trailing 'a' forms
+ *     "a", "aa", "ba", "aba", where duplicate "a" is subtracted, leaving 6 unique results.
  * </pre>
  *
  * <p>Technique: Template 4 — Ending-character table {@code dp[26]}

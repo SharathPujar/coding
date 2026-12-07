@@ -20,8 +20,12 @@ import java.util.Objects;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: head = [1, 2, 3, 4] -> Output: [1, 4, 2, 3]</li>
- *   <li>Input: head = [1, 2, 3, 4, 5] -> Output: [1, 5, 2, 4, 3]</li>
+ *   <li>Input: head = [1, 2, 3, 4]<br>
+ *       Output: [1, 4, 2, 3]<br>
+ *       Explanation: Split into [1, 2] and [3, 4], reverse the second half to [4, 3], and interleave alternately (1 -> 4 -> 2 -> 3).</li>
+ *   <li>Input: head = [1, 2, 3, 4, 5]<br>
+ *       Output: [1, 5, 2, 4, 3]<br>
+ *       Explanation: Split at middle node 3 into [1, 2, 3] and [4, 5], reverse the second half to [5, 4], and interleave (1 -> 5 -> 2 -> 4 -> 3).</li>
  * </ul>
  *
  * <p>Technique practised: Reordering Linked Lists — Find Middle + Reverse Second Half + Alternating Merge

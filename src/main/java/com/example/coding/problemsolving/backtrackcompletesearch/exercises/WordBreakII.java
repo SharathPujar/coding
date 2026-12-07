@@ -22,9 +22,13 @@ import java.util.List;
  * <pre>
  * Input: s = "catsanddog", wordDict = ["cat", "cats", "and", "sand", "dog"]
  * Output: ["cat sand dog", "cats and dog"]
+ * Explanation: From index 0, "cat" (0..2) leaves "sanddog" -> "sand" (3..6) + "dog" (7..9),
+ * while "cats" (0..3) leaves "anddog" -> "and" (4..6) + "dog" (7..9).
  *
  * Input: s = "catsandog", wordDict = ["cats", "dog", "sand", "and", "cat"]
  * Output: []
+ * Explanation: Matching "cat" + "sand" or "cats" + "and" both end at index 7 leaving "og",
+ * which is not in wordDict (the 'd' cannot be reused by "dog").
  * </pre>
  *
  * <p>Technique practised: String partitioning backtracking using prefix dictionary checks

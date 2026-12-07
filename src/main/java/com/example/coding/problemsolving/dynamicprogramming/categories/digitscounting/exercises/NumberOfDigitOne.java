@@ -19,6 +19,7 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.digitsco
  *
  * Input: n = 0
  * Output: 0
+ * Explanation: The only non-negative integer <= 0 is 0, which contains no digit 1.
  * </pre>
  *
  * <p>Technique practised: Digit DP tracking accumulated digit occurrences

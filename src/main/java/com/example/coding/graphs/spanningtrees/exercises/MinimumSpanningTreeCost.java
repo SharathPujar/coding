@@ -20,11 +20,13 @@ package com.example.coding.graphs.spanningtrees.exercises;
  * <pre>
  * Input: n = 4, edges = [[0,1,10],[0,2,6],[0,3,5],[1,3,15],[2,3,4]]
  * Output: 19
- * Explanation: MST edges are (2,3,4), (0,3,5), and (0,1,10), giving total weight 19.
+ * Explanation: Pick (2,3) weight 4 and (0,3) weight 5 to connect {0,2,3} (skipping (0,2)
+ *              weight 6), then (0,1) weight 10 over (1,3) weight 15; total = 4 + 5 + 10 = 19.
  *
  * Input: n = 3, edges = [[0,1,5],[1,2,3],[0,2,1]]
  * Output: 4
- * Explanation: MST edges are (0,2,1) and (1,2,3).
+ * Explanation: Pick the two cheapest edges (0,2) weight 1 and (1,2) weight 3 to span vertices
+ *              {0,1,2} (skipping (0,1) weight 5), giving total weight 1 + 3 = 4.
  * </pre>
  *
  * <p>Technique: Prim's Algorithm using adjacency lists, {@code weight[]}, {@code visited[]}, and a

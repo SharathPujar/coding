@@ -17,9 +17,11 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises;
  * <pre>
  * Input: nums = [1, 1, 1], k = 2
  * Output: 2
+ * Explanation: The two contiguous subarrays summing to 2 are [1, 1] at indices 0..1 and [1, 1] at indices 1..2.
  *
  * Input: nums = [1, 2, 3], k = 3
  * Output: 2
+ * Explanation: The two contiguous subarrays summing to 3 are [1, 2] (indices 0..1) and [3] (index 2).
  * </pre>
  *
  * <p>Technique: Prefix Sum + HashMap (frequency counting)

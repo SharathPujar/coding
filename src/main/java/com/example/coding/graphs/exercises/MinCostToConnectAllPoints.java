@@ -18,10 +18,17 @@ package com.example.coding.graphs.exercises;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: points = [[0,0],[2,2],[3,10],[5,2],[7,0]] -&gt; Output: 20</li>
- *   <li>Input: points = [[3,12],[-2,5],[-4,1]] -&gt; Output: 18</li>
- * </ul>
+ * <pre>
+ * Input: points = [[0,0],[2,2],[3,10],[5,2],[7,0]]
+ * Output: 20
+ * Explanation: Connect [0,0]-[2,2] (cost 4), [2,2]-[5,2] (cost 3), [5,2]-[7,0] (cost 4),
+ * and [2,2]-[3,10] (cost 9) to form an MST of total cost 4 + 3 + 4 + 9 = 20.
+ *
+ * Input: points = [[3,12],[-2,5],[-4,1]]
+ * Output: 18
+ * Explanation: Manhattan distances are [3,12]-[-2,5] = 12, [-2,5]-[-4,1] = 6, and
+ * [3,12]-[-4,1] = 18; the MST picks the two smallest edges for cost 12 + 6 = 18.
+ * </pre>
  *
  * <p>Technique: Minimum Spanning Tree (Prim's or Kruskal's algorithm).
  * (Graphs.md: "# Spanning Trees")

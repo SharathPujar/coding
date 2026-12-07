@@ -16,8 +16,15 @@ package com.example.coding.problemsolving.divideandconquer.exercises;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: {@code points = [[0, 0], [3, 4]]} -> Output: {@code 5.0}</li>
- *   <li>Input: {@code points = [[0, 0], [1, 1], [0, 1], [10, 10]]} -> Output: {@code 1.0}</li>
+ *   <li>Input: {@code points = [[0, 0], [3, 4]]}<br>
+ *       Output: {@code 5.0}<br>
+ *       Explanation: Only two points exist ({@code points[0] = [0, 0]} and {@code points[1] = [3, 4]}),
+ *       with Euclidean distance {@code sqrt((3 - 0)^2 + (4 - 0)^2) = sqrt(9 + 16) = 5.0}.</li>
+ *   <li>Input: {@code points = [[0, 0], [1, 1], [0, 1], [10, 10]]}<br>
+ *       Output: {@code 1.0}<br>
+ *       Explanation: Nearby pairs have distances {@code d([0, 0], [1, 1]) = sqrt(2) ≈ 1.414} and
+ *       {@code d([0, 0], [0, 1]) = d([1, 1], [0, 1]) = 1.0} (while {@code [10, 10]} is over {@code 12}
+ *       units away), so the minimum distance is {@code 1.0}.</li>
  * </ul>
  *
  * <p>Technique practised: Closest Pair Divide and Conquer — sort points by x-coordinate,

@@ -16,8 +16,14 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.multidim
  *
  * <p>Examples:
  * <pre>
- * Input: text1 = "abcde", text2 = "ace" -> Output: 3 ("ace")
- * Input: text1 = "abc", text2 = "def"   -> Output: 0
+ * Input: text1 = "abcde", text2 = "ace"
+ * Output: 3
+ * Explanation: The longest common subsequence is "ace", matching text1 indices 0 ('a'), 2 ('c'),
+ *              and 4 ('e') with text2 indices 0, 1, and 2 in order (length 3).
+ *
+ * Input: text1 = "abc", text2 = "def"
+ * Output: 0
+ * Explanation: text1 and text2 share no common characters, so no non-empty common subsequence exists.
  * </pre>
  *
  * <p>Technique practised: 2D DP over pairs of string indices (MultiDimensions.md -

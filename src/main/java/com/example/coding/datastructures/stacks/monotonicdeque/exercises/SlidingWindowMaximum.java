@@ -21,9 +21,13 @@ import java.util.Arrays;
  * <pre>
  * Input:  nums = [1, 3, -1, -3, 5, 3, 6, 7], k = 3
  * Output: [3, 3, 5, 5, 6, 7]
+ * Explanation: The 6 windows of size 3 have maxima: [1, 3, -1] -> 3, [3, -1, -3] -> 3,
+ *              [-1, -3, 5] -> 5, [-3, 5, 3] -> 5, [5, 3, 6] -> 6, and [3, 6, 7] -> 7.
  *
  * Input:  nums = [1], k = 1
  * Output: [1]
+ * Explanation: With window size k = 1 on a 1-element array, the sole window [1] has
+ *              maximum 1.
  * </pre>
  *
  * <p>Technique: Monotonic Deque — "Sliding Window Maximum" section of {@code MonotonicDeque.md}

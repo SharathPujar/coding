@@ -17,9 +17,12 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.dpontree
  * <pre>
  * Input:  n = 3
  * Output: 5
+ * Explanation: Choosing each value in [1..3] as root: root 1 gives G(0)*G(2) = 2, root 2 gives G(1)*G(1) = 1,
+ *              and root 3 gives G(2)*G(0) = 2, for a total of 2 + 1 + 2 = 5 structurally unique BSTs.
  *
  * Input:  n = 1
  * Output: 1
+ * Explanation: With a single node (value 1), there is only 1 possible BST structure (just the root).
  * </pre>
  * </p>
  *

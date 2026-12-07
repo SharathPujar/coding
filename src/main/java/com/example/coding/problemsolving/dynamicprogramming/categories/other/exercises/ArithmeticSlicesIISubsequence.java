@@ -17,8 +17,19 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: nums = [2, 4, 6, 8, 10] -&gt; Output: 7</li>
- *   <li>Input: nums = [7, 7, 7, 7, 7] -&gt; Output: 16</li>
+ *   <li>
+ *     Input: nums = [2, 4, 6, 8, 10]<br>
+ *     Output: 7<br>
+ *     Explanation: Valid arithmetic subsequences of length &gt;= 3 are [2, 4, 6], [4, 6, 8],
+ *     [6, 8, 10], [2, 4, 6, 8], [4, 6, 8, 10], [2, 4, 6, 8, 10] (diff 2) and [2, 6, 10] (diff 4),
+ *     totaling 7.
+ *   </li>
+ *   <li>
+ *     Input: nums = [7, 7, 7, 7, 7]<br>
+ *     Output: 16<br>
+ *     Explanation: All elements are equal (diff 0), so every subsequence of length &gt;= 3 is
+ *     arithmetic: C(5, 3) + C(5, 4) + C(5, 5) = 10 + 5 + 1 = 16.
+ *   </li>
  * </ul>
  *
  * <p>Technique: DP with data structures and tricks (Other.md: "DP with data structures and tricks" -

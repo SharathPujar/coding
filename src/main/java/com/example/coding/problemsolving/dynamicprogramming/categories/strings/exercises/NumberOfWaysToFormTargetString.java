@@ -21,9 +21,13 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
  * <pre>
  *   Input:  words = ["acca", "bbbb", "caca"], target = "aba"
  *   Output: 6
+ *   Explanation: Valid column triples (c0 < c1 < c2) for "aba" are (0,1,3), (0,2,3), and
+ *     (1,2,3). Each has 1 'a' at c0, 1 'b' at c1, and 2 'a's at c2 (words 0, 2): 2 + 2 + 2 = 6.
  *
  *   Input:  words = ["abba", "baab"], target = "bab"
  *   Output: 4
+ *   Explanation: Every column 0..3 contains one 'a' and one 'b', so each of the 4 strictly
+ *     increasing triples (0,1,2), (0,1,3), (0,2,3), and (1,2,3) gives 1 * 1 * 1 = 1 way.
  * </pre>
  *
  * <p>Technique: Template 6 — Column-wise counting

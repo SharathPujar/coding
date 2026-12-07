@@ -17,8 +17,18 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: {@code [10, 9, 2, 5, 3, 7, 101, 18]} -> Output: {@code 4} ({@code [2, 3, 7, 101]})</li>
- *   <li>Input: {@code [0, 1, 0, 3, 2, 3]} -> Output: {@code 4} ({@code [0, 1, 2, 3]})</li>
+ *   <li>
+ *     Input: {@code nums = [10, 9, 2, 5, 3, 7, 101, 18]}<br>
+ *     Output: {@code 4}<br>
+ *     Explanation: Indices 2, 4, 5, and 6 form the strictly increasing subsequence {@code [2, 3, 7, 101]}
+ *     (or {@code [2, 3, 7, 18]}); LIS lengths ending at each index are {@code dp = [1, 1, 1, 2, 2, 3, 4, 4]}.
+ *   </li>
+ *   <li>
+ *     Input: {@code nums = [0, 1, 0, 3, 2, 3]}<br>
+ *     Output: {@code 4}<br>
+ *     Explanation: Skipping index 2 ({@code 0}) and index 3 ({@code 3}), indices 0, 1, 4, and 5 form
+ *     {@code [0, 1, 2, 3]} of length 4; LIS lengths ending at each index are {@code dp = [1, 2, 1, 3, 3, 4]}.
+ *   </li>
  * </ul>
  *
  * <p>Technique: Longest Increasing Subsequence (LIS) prefix-scanning linear DP

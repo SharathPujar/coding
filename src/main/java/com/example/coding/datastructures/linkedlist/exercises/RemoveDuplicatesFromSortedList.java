@@ -19,8 +19,12 @@ import java.util.Objects;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: head = [1, 1, 2] -> Output: [1, 2]</li>
- *   <li>Input: head = [1, 1, 2, 3, 3] -> Output: [1, 2, 3]</li>
+ *   <li>Input: head = [1, 1, 2]<br>
+ *       Output: [1, 2]<br>
+ *       Explanation: At the first 1, the next node also has value 1, so the duplicate is unlinked (1 -> 2), leaving [1, 2].</li>
+ *   <li>Input: head = [1, 1, 2, 3, 3]<br>
+ *       Output: [1, 2, 3]<br>
+ *       Explanation: Consecutive duplicates are skipped in place—the second 1 (index 1) and the second 3 (index 4)—leaving unique sorted values [1, 2, 3].</li>
  * </ul>
  *
  * <p>Technique practised: Basic Operations — Sequential Traversal and In-Place Node Deletion

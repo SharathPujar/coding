@@ -23,12 +23,16 @@ import java.util.Arrays;
  * <pre>
  * Input:  numCourses = 2, prerequisites = [[1, 0]]
  * Output: [0, 1]
+ * Explanation: Edge 0 -> 1 requires taking course 0 before course 1, yielding [0, 1].
  *
  * Input:  numCourses = 4, prerequisites = [[1, 0], [2, 0], [3, 1], [3, 2]]
  * Output: [0, 1, 2, 3] (or [0, 2, 1, 3])
+ * Explanation: Course 0 has no prerequisites and unlocks courses 1 and 2 (taken in either order),
+ *              and course 3 requires both 1 and 2 to be completed first.
  *
  * Input:  numCourses = 2, prerequisites = [[1, 0], [0, 1]]
  * Output: []
+ * Explanation: Courses 0 and 1 form a cycle (0 -> 1 -> 0), so no valid ordering exists.
  * </pre>
  *
  * <p>Technique: Topological Sort (DFS post-order stack or Kahn's BFS with cycle check) — see

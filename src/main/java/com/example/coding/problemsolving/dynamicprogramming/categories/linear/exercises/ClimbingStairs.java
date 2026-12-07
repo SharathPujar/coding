@@ -14,8 +14,18 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.linear.e
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: {@code n = 2} -> Output: {@code 2} ({@code 1+1}, {@code 2})</li>
- *   <li>Input: {@code n = 3} -> Output: {@code 3} ({@code 1+1+1}, {@code 1+2}, {@code 2+1})</li>
+ *   <li>
+ *     Input: {@code n = 2}<br>
+ *     Output: {@code 2}<br>
+ *     Explanation: From step 0 you can reach step 2 in two ways: {@code 1 + 1} (two 1-step climbs)
+ *     or {@code 2} (one 2-step climb), giving {@code dp[2] = dp[1] + dp[0] = 1 + 1 = 2}.
+ *   </li>
+ *   <li>
+ *     Input: {@code n = 3}<br>
+ *     Output: {@code 3}<br>
+ *     Explanation: You can reach step 3 from step 2 ({@code 1+1+1}, {@code 2+1}) or from step 1
+ *     ({@code 1+2}), giving 3 distinct ways and {@code dp[3] = dp[2] + dp[1] = 2 + 1 = 3}.
+ *   </li>
  * </ul>
  *
  * <p>Technique: Linear Recurrence Relation / Fibonacci Sequence

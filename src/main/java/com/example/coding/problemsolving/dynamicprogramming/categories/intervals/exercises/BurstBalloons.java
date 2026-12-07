@@ -21,8 +21,15 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * Input: nums = [3, 1, 5, 8] -> Output: 167
- * Input: nums = [1, 5]       -> Output: 10
+ * Input: nums = [3, 1, 5, 8]
+ * Output: 167
+ * Explanation: Bursting in order 1 -> 5 -> 3 -> 8 yields:
+ *   3*1*5 + 3*5*8 + 1*3*8 + 1*8*1 = 15 + 120 + 24 + 8 = 167 coins.
+ *
+ * Input: nums = [1, 5]
+ * Output: 10
+ * Explanation: Burst 1 first (1*1*5 = 5, leaving [5]), then burst 5 (1*5*1 = 5),
+ *   for a total of 5 + 5 = 10 coins.
  * </pre>
  *
  * <p>Technique: Merging Intervals — Pivot {@code k} as Last Balloon Burst with boundary padding

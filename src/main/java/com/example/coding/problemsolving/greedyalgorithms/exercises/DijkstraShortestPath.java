@@ -20,9 +20,19 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code n = 5, edges = [[0,1,10],[0,2,3],[1,3,2],[2,1,4],[2,3,8],[2,4,2],[3,4,5]], src = 0}
- *       -&gt; {@code [0, 7, 3, 9, 5]}</li>
- *   <li>{@code n = 4, edges = [[0,1,5],[1,2,2]], src = 0} -&gt; {@code [0, 5, 7, -1]}</li>
+ *   <li>
+ *       Input: {@code n = 5, edges = [[0,1,10],[0,2,3],[1,3,2],[2,1,4],[2,3,8],[2,4,2],[3,4,5]], src = 0}<br>
+ *       Output: {@code [0, 7, 3, 9, 5]}<br>
+ *       Explanation: From 0, settle 2 at dist 3, which relaxes 1 to 3+4=7 (better than 10),
+ *       3 to 3+8=11, and 4 to 3+2=5. Settling 4 leaves distances unchanged, then settling 1 at
+ *       dist 7 relaxes 3 to 7+2=9.
+ *   </li>
+ *   <li>
+ *       Input: {@code n = 4, edges = [[0,1,5],[1,2,2]], src = 0}<br>
+ *       Output: {@code [0, 5, 7, -1]}<br>
+ *       Explanation: From 0, reach 1 via {@code 0->1} (dist 5) and 2 via {@code 0->1->2}
+ *       (5+2=7). Vertex 3 has no path from 0, so its distance remains {@code -1}.
+ *   </li>
  * </ul>
  *
  * <p>Technique: Dijkstra's Greedy Shortest Path — "2. Graph Algorithms (Minimum Spanning Trees

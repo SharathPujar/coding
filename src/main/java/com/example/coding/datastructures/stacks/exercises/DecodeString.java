@@ -21,9 +21,11 @@ import java.util.Objects;
  * <pre>
  * Input:  s = "3[a]2[bc]"
  * Output: "aaabcbc"
+ * Explanation: "3[a]" expands to "aaa" and "2[bc]" expands to "bcbc"; concatenating them gives "aaabcbc".
  *
  * Input:  s = "3[a2[c]]"
  * Output: "accaccacc"
+ * Explanation: Inner "2[c]" expands to "cc", so "a2[c]" becomes "acc"; repeating "acc" 3 times gives "accaccacc".
  * </pre>
  *
  * <p>Technique: Expression evaluation (Stacks.md -> Patterns -> Expression evaluation).

@@ -22,8 +22,13 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * stones = [2, 7, 4, 1, 8, 1] -> 1
- * stones = [31, 26, 33, 21, 40] -> 5
+ * Input: stones = [2, 7, 4, 1, 8, 1]
+ * Output: 1
+ * Explanation: Total sum is 23; partitioning into [7, 4] (sum 11) and [2, 1, 8, 1] (sum 12) gives minimum difference 12 - 11 = 1.
+ *
+ * Input: stones = [31, 26, 33, 21, 40]
+ * Output: 5
+ * Explanation: Total sum is 151; the closest subset sum <= 75 is 73 ([33, 40]), leaving [31, 26, 21] (sum 78) and difference 78 - 73 = 5.
  * </pre>
  *
  * <p>Technique: Partition Equal Subset Sum / Minimum Subset Sum Difference (see

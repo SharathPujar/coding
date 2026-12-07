@@ -26,9 +26,14 @@ import java.util.Objects;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: root = [1, null, 2, 3, 4] -&gt; Output: [1, 3, 4, 2]</li>
- *   <li>Input: root = [1, 2, 3, 4, 5, 6, null, null, null, 7, 8, 9, 10] -&gt;
- *       Output: [1, 2, 4, 7, 8, 9, 10, 6, 3]</li>
+ *   <li>Input: root = [1, null, 2, 3, 4]<br>
+ *       Output: [1, 3, 4, 2]<br>
+ *       Explanation: Root is 1; left boundary is empty since root.left is null; leaves
+ *       left-to-right are [3, 4]; bottom-up right boundary (excluding leaf 4) is [2].</li>
+ *   <li>Input: root = [1, 2, 3, 4, 5, 6, null, null, null, 7, 8, 9, 10]<br>
+ *       Output: [1, 2, 4, 7, 8, 9, 10, 6, 3]<br>
+ *       Explanation: Root is 1, left boundary (excluding leaf 4) is [2], leaves left-to-right
+ *       are [4, 7, 8, 9, 10], and bottom-up right boundary (3 -&gt; 6, excluding leaf 10) is [6, 3].</li>
  * </ul>
  *
  * <p>Technique: Boundary Traversal Anticlockwise (root + left boundary + leaves + reverse right

@@ -17,12 +17,17 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: {@code graph = [[0, 10, 15], [10, 0, 35], [15, 35, 0]]} -&gt; Output: {@code 60}
- *       (tour {@code 0 -> 1 -> 2 -> 0})</li>
- *   <li>Input: {@code graph = [[0, 10, 15, 20], [10, 0, 35, 25], [15, 35, 0, 30], [20, 25, 30, 0]]}
- *       -&gt; Output: {@code 80} (tour {@code 0 -> 1 -> 3 -> 2 -> 0})</li>
- * </ul>
+ * <pre>
+ * Input: graph = [[0, 10, 15], [10, 0, 35], [15, 35, 0]]
+ * Output: 60
+ * Explanation: Tour 0 -> 1 -> 2 -> 0 costs graph[0][1] + graph[1][2] + graph[2][0] = 10 + 35 + 15 = 60
+ *              (its reverse 0 -> 2 -> 1 -> 0 also costs 60).
+ *
+ * Input: graph = [[0, 10, 15, 20], [10, 0, 35, 25], [15, 35, 0, 30], [20, 25, 30, 0]]
+ * Output: 80
+ * Explanation: Optimal tour 0 -> 1 -> 3 -> 2 -> 0 costs 10 + 25 + 30 + 15 = 80
+ *              (compared to 95 for 0 -> 1 -> 2 -> 3 -> 0 or 0 -> 2 -> 1 -> 3 -> 0).
+ * </pre>
  *
  * <p>Technique practised: Bitmask DP over subset and last visited node ({@code dp[mask][i]})
  * (see {@code BitManipulationBitmask.md} - "Traveling Salesman Problem (TSP) - Bit Mask DP").

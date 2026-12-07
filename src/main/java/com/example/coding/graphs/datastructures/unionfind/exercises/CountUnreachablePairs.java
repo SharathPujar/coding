@@ -18,11 +18,16 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>{@code n = 3, edges = [[0,1],[0,2],[1,2]]} -&gt; {@code 0} (all nodes are mutually reachable)</li>
- *   <li>{@code n = 7, edges = [[0,2],[0,5],[2,4],[1,6],[5,4]]} -&gt; {@code 14}
- *       (components of sizes 4, 2, 1 yield 4*2 + 4*1 + 2*1 = 14 unreachable pairs)</li>
- * </ul>
+ * <pre>
+ * Input: n = 3, edges = [[0,1],[0,2],[1,2]]
+ * Output: 0
+ * Explanation: All 3 nodes belong to a single connected component {0,1,2}, so every pair is reachable.
+ *
+ * Input: n = 7, edges = [[0,2],[0,5],[2,4],[1,6],[5,4]]
+ * Output: 14
+ * Explanation: The graph splits into components {0,2,4,5} (size 4), {1,6} (size 2), and {3} (size 1),
+ * yielding 4*2 + 4*1 + 2*1 = 14 unreachable pairs.
+ * </pre>
  *
  * <p>Technique: Concept — Disjoint Set initialization, path compression ({@code findRep}),
  * and {@code unionBySize} to track component sizes.

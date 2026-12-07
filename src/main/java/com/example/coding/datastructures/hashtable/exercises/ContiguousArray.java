@@ -14,8 +14,15 @@ package com.example.coding.datastructures.hashtable.exercises;
  *
  * <p>Examples:
  * <pre>
- * Input: nums = [0, 1]    -> Output: 2
- * Input: nums = [0, 1, 0] -> Output: 2
+ * Input: nums = [0, 1]
+ * Output: 2
+ * Explanation: The whole array [0, 1] contains one 0 and one 1 (prefix sum with 0 as -1
+ * returns to 0 at index 1), giving length 2.
+ *
+ * Input: nums = [0, 1, 0]
+ * Output: 2
+ * Explanation: Both [0, 1] (indices 0..1) and [1, 0] (indices 1..2) have one 0 and one 1
+ * for length 2, while the full array is unbalanced (two 0s, one 1).
  * </pre>
  *
  * <p>Technique: 3. Prefix Sum + HashMap (HashTable.md).

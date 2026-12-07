@@ -22,8 +22,15 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.me
  *
  * <p>Examples:
  * <pre>
- * Input: n = 10 -> Output: 4
- * Input: n = 6  -> Output: 3
+ * Input: n = 10
+ * Output: 4
+ * Explanation: Day 1: eat 1 orange (9 left); Day 2: eat 2*(9/3)=6 (3 left);
+ *              Day 3: eat 2*(3/3)=2 (1 left); Day 4: eat 1 (0 left).
+ *
+ * Input: n = 6
+ * Output: 3
+ * Explanation: Day 1: eat 2*(6/3)=4 oranges (2 left); Day 2: eat 2/2=1 (1 left);
+ *              Day 3: eat 1 (0 left).
  * </pre>
  *
  * <p>Technique: Sparse-state Top-down Memoization using a Map (branching on {@code n / 2} and

@@ -16,9 +16,19 @@ package com.example.coding.problemsolving.greedyalgorithms.exercises;
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code weights = [10, 20, 30], values = [60, 100, 120], capacity = 50} -&gt; {@code 240.0}
- *       (take all of item 0 and 1, and 20/30 of item 2: 60 + 100 + 80 = 240.0)</li>
- *   <li>{@code weights = [10], values = [25], capacity = 4} -&gt; {@code 10.0}</li>
+ *   <li>
+ *       Input: {@code weights = [10, 20, 30]}, {@code values = [60, 100, 120]}, {@code capacity = 50}<br>
+ *       Output: {@code 240.0}<br>
+ *       Explanation: Value/weight ratios are 6.0 (item 0), 5.0 (item 1), and 4.0 (item 2). Take
+ *       all of item 0 (wt 10, val 60) and item 1 (wt 20, val 100), leaving capacity 20 for 20/30
+ *       of item 2 (val 80), totaling 60 + 100 + 80 = 240.0.
+ *   </li>
+ *   <li>
+ *       Input: {@code weights = [10]}, {@code values = [25]}, {@code capacity = 4}<br>
+ *       Output: {@code 10.0}<br>
+ *       Explanation: Only item 0 is available (ratio 2.5); since capacity is 4 &lt; 10, take
+ *       4/10 of item 0 for a value of {@code 25 * (4.0 / 10) = 10.0}.
+ *   </li>
  * </ul>
  *
  * <p>Technique: Greedy by Value-to-Weight Ratio — "4. Resource Allocation (Knapsack Variations)"

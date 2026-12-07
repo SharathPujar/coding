@@ -18,11 +18,13 @@ package com.example.coding.problemsolving.backtrackcompletesearch.exercises;
  * <pre>
  * Input: n = 2
  * Output: 2
- * Explanation: [1, 2] and [2, 1] are both beautiful arrangements.
+ * Explanation: Both [1, 2] (i=1: 1%1=0, i=2: 2%2=0) and [2, 1] (i=1: 2%1=0, i=2: 2%1=0)
+ * satisfy the divisibility condition at every 1-based index.
  *
  * Input: n = 3
  * Output: 3
- * Explanation: [1, 2, 3], [2, 1, 3], and [3, 2, 1].
+ * Explanation: Only [1, 2, 3], [2, 1, 3], and [3, 2, 1] satisfy divisibility at every 1-based index;
+ * the other 3 permutations place 2 at index 3 or 3 at index 2 (neither divides the other).
  * </pre>
  *
  * <p>Technique practised: Permutation backtracking with visited tracking and constraint pruning

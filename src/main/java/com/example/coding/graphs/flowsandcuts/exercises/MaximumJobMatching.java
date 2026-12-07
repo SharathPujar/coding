@@ -26,12 +26,17 @@ package com.example.coding.graphs.flowsandcuts.exercises;
  *     [true, false, false],
  *     [false, true, true]
  *   ]
- *   Output: 3  (worker 1 -> job 0, worker 0 -> job 1, worker 2 -> job 2)
+ *   Output: 3
+ *   Explanation: Worker 1 is only qualified for job 0, so assign worker 1 -> job 0.
+ *     That forces worker 0 -> job 1 (its other option) and leaves job 2 for worker 2
+ *     (worker 2 -> job 2), matching all 3 workers to distinct jobs.
  *
  * Example 2:
  *   numWorkers = 3, numJobs = 1
  *   qualified = [[true], [true], [true]]
  *   Output: 1
+ *   Explanation: All three workers (0, 1, 2) are qualified for job 0, which is the only
+ *     available job. Because each job can take at most one worker, only 1 job can be assigned.
  * </pre>
  *
  * <p>Technique: Bipartite Matching via Maximum Flow (unit-capacity edges from source to workers,

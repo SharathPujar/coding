@@ -33,6 +33,8 @@ import java.util.List;
  *
  * Input:  graph = [[1, 2, 3, 4], [1, 2], [3, 4], [0, 4], []]
  * Output: [4]
+ * Explanation: Only node 4 is terminal. Node 1 has self-loop 1 -> 1, while nodes 0, 2, and 3
+ *              can reach the cycle 0 -> 2 -> 3 -> 0 (or 0 -> 3 -> 0), leaving only [4] safe.
  * </pre>
  *
  * <p>Technique: Cycle Detection in Directed Graphs (3-state DFS / {@code visited} + {@code inStack}

@@ -19,8 +19,13 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- *   Input: nums = [1, 2, 3, 1]           ->  Output: 2
- *   Input: nums = [1, 2, 1, 3, 5, 6, 4]  ->  Output: 1 or 5
+ *   Input: nums = [1, 2, 3, 1]
+ *   Output: 2
+ *   Explanation: nums[2] = 3 is strictly greater than both neighbors (nums[1] = 2 and nums[3] = 1).
+ *
+ *   Input: nums = [1, 2, 1, 3, 5, 6, 4]
+ *   Output: 1 or 5
+ *   Explanation: Both index 1 (nums[1] = 2 > 1, 1) and index 5 (nums[5] = 6 > 5, 4) are strictly greater than their neighbors.
  * </pre>
  *
  * <p>Technique: Lower Bound Binary Search on Local Slope Predicate ({@code nums[i] > nums[i + 1]})

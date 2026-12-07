@@ -22,10 +22,13 @@ import java.util.Queue;
  * <p>Examples:
  * <pre>
  * Input:  root = [1, 2, 3]
- * Output: 6  (path 2 -> 1 -> 3)
+ * Output: 6
+ * Explanation: The optimal path goes from left child 2 through root 1 to right child 3 (2 -> 1 -> 3), giving 2 + 1 + 3 = 6.
  *
  * Input:  root = [-10, 9, 20, null, null, 15, 7]
- * Output: 42  (path 15 -> 20 -> 7)
+ * Output: 42
+ * Explanation: The optimal path is 15 -> 20 -> 7 with sum 15 + 20 + 7 = 42.
+ *              Extending upward through root -10 to reach 9 adds -10 + 9 = -1, lowering the sum to 34.
  * </pre>
  * </p>
  *

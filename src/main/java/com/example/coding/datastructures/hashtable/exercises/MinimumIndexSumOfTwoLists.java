@@ -19,10 +19,14 @@ import java.util.Arrays;
  * <pre>
  * Input: list1 = ["Shogun", "Tapioca Express", "Burger King", "KFC"],
  *        list2 = ["KFC", "Shogun", "Burger King"]
- * Output: ["Shogun"]  (index sum 0 + 1 = 1)
+ * Output: ["Shogun"]
+ * Explanation: Common strings have index sums "Shogun" = 0 + 1 = 1, "KFC" = 3 + 0 = 3, and
+ * "Burger King" = 2 + 2 = 4; the smallest sum is 1 for "Shogun".
  *
  * Input: list1 = ["happy", "sad", "good"], list2 = ["sad", "happy", "good"]
- * Output: ["sad", "happy"]  (both have index sum 1)
+ * Output: ["sad", "happy"]
+ * Explanation: Index sums are "sad" = 1 + 0 = 1, "happy" = 0 + 1 = 1, and "good" = 2 + 2 = 4;
+ * both "sad" and "happy" tie for the minimum sum 1.
  * </pre>
  *
  * <p>Technique: 6. Index Mapping (HashTable.md).

@@ -21,9 +21,12 @@ import java.util.Objects;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: 1-2-3-4-5-6 with child 7-8-9-10 on 3, and child 11-12 on 8
- *       -> Output: [1, 2, 3, 7, 8, 11, 12, 9, 10, 4, 5, 6]</li>
- *   <li>Input: null -> Output: []</li>
+ *   <li>Input: 1-2-3-4-5-6 with child 7-8-9-10 on 3, and child 11-12 on 8<br>
+ *       Output: [1, 2, 3, 7, 8, 11, 12, 9, 10, 4, 5, 6]<br>
+ *       Explanation: Following 1 -> 2 -> 3, splice 3's child (7 -> 8 -> ...) before 4; at 8, splice its child (11 -> 12) before 9 -> 10, then continue after 10 to 4 -> 5 -> 6 with all child pointers set to null.</li>
+ *   <li>Input: null<br>
+ *       Output: []<br>
+ *       Explanation: An empty list has no nodes to traverse or splice, so flattening returns null ([]).</li>
  * </ul>
  *
  * <p>Technique practised: Flattening Linked Lists — Depth-First Stack / Recursive Splicing

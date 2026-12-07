@@ -18,10 +18,17 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>{@code n = 5, edges = [[0,1],[0,2],[0,3],[1,4]]} -&gt; {@code true}</li>
- *   <li>{@code n = 5, edges = [[0,1],[1,2],[2,3],[1,3],[1,4]]} -&gt; {@code false}</li>
- * </ul>
+ * <pre>
+ * Input: n = 5, edges = [[0,1],[0,2],[0,3],[1,4]]
+ * Output: true
+ * Explanation: There are n - 1 = 4 edges and each union merges distinct components, leaving 1 connected
+ * component {0,1,2,3,4} with no cycles.
+ *
+ * Input: n = 5, edges = [[0,1],[1,2],[2,3],[1,3],[1,4]]
+ * Output: false
+ * Explanation: After [0,1], [1,2], and [2,3], nodes 1 and 3 are already in the same component,
+ * so edge [1,3] closes a cycle 1-2-3-1 (and 5 edges exceed n - 1 = 4).
+ * </pre>
  *
  * <p>Technique: Usages &gt; Cycle Detection in Graphs.
  */

@@ -17,10 +17,13 @@ package com.example.coding.datastructures.arrays.slidingwindow.exercises;
  * <pre>
  * Input: s1 = "ab", s2 = "eidbaooo"
  * Output: true
- * Explanation: s2 contains one permutation of s1 ("ba").
+ * Explanation: Sliding a length-2 window across s2 reaches "ba" at indices 3..4,
+ * whose character counts ({a:1, b:1}) match s1 ("ab").
  *
  * Input: s1 = "ab", s2 = "eidboaoo"
  * Output: false
+ * Explanation: None of the length-2 windows ("ei", "id", "db", "bo", "oa", "ao", "oo")
+ * match s1's counts; 'b' (index 3) and 'a' (index 5) are separated by 'o'.
  * </pre>
  *
  * <p>Technique: Fixed Size Sliding Window with character frequency tracking

@@ -21,8 +21,15 @@ import java.util.*;
  *
  * <p>Examples:
  * <pre>
- * Input:  "a + b * c", variables = {a=2, b=3, c=4}    -> Output: 14
- * Input:  "(a + b) * c", variables = {a=2, b=3, c=4}  -> Output: 20
+ * Input:  "a + b * c", variables = {a=2, b=3, c=4}
+ * Output: 14
+ * Explanation: Substituting variables gives 2 + 3 * 4; '*' binds tighter
+ *              than '+', so 3 * 4 = 12 runs first, then 2 + 12 = 14.
+ *
+ * Input:  "(a + b) * c", variables = {a=2, b=3, c=4}
+ * Output: 20
+ * Explanation: Substituting variables gives (2 + 3) * 4; parentheses force
+ *              2 + 3 = 5 first, then 5 * 4 = 20.
  * </pre>
  *
  * <p>Technique: Tokenization + HashMap variable resolution + Infix-to-Postfix (or stack) evaluation

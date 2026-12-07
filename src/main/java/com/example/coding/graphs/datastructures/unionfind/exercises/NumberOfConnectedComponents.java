@@ -17,10 +17,16 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>{@code n = 5, edges = [[0,1],[1,2],[3,4]]} -&gt; {@code 2}</li>
- *   <li>{@code n = 5, edges = [[0,1],[1,2],[2,3],[3,4]]} -&gt; {@code 1}</li>
- * </ul>
+ * <pre>
+ * Input: n = 5, edges = [[0,1],[1,2],[3,4]]
+ * Output: 2
+ * Explanation: Starting from 5 isolated nodes, [0,1] and [1,2] form component {0,1,2} and [3,4]
+ * forms {3,4}, leaving 2 connected components.
+ *
+ * Input: n = 5, edges = [[0,1],[1,2],[2,3],[3,4]]
+ * Output: 1
+ * Explanation: Each edge links consecutive nodes 0-1-2-3-4, merging all 5 nodes into 1 component.
+ * </pre>
  *
  * <p>Technique: Usages &gt; Connected Components in a Graph.
  */

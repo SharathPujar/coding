@@ -17,10 +17,17 @@ package com.example.coding.graphs.exercises;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: numCourses = 2, prerequisites = [[1,0]] -&gt; Output: true</li>
- *   <li>Input: numCourses = 2, prerequisites = [[1,0],[0,1]] -&gt; Output: false</li>
- * </ul>
+ * <pre>
+ * Input: numCourses = 2, prerequisites = [[1,0]]
+ * Output: true
+ * Explanation: Course 0 has no prerequisites, and course 1 requires course 0 first (edge 0 -> 1).
+ * Taking course 0 then course 1 finishes both with no cycle.
+ *
+ * Input: numCourses = 2, prerequisites = [[1,0],[0,1]]
+ * Output: false
+ * Explanation: Course 1 requires course 0 and course 0 requires course 1, forming a directed cycle
+ * (0 -> 1 -> 0) so neither can be taken first.
+ * </pre>
  *
  * <p>Technique: Directed Graph Cycle Detection (3-color DFS or Kahn's Topological Sort).
  * (Graphs.md: "# Directed Graphs")

@@ -19,8 +19,12 @@ import java.util.Objects;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: head = [1, 2, 6, 3, 4, 5, 6], val = 6 -> Output: [1, 2, 3, 4, 5]</li>
- *   <li>Input: head = [7, 7, 7, 7], val = 7 -> Output: []</li>
+ *   <li>Input: head = [1, 2, 6, 3, 4, 5, 6], val = 6<br>
+ *       Output: [1, 2, 3, 4, 5]<br>
+ *       Explanation: Nodes with value 6 at indices 2 and 6 are bypassed (2 -> 3 and 5 -> null), leaving [1, 2, 3, 4, 5].</li>
+ *   <li>Input: head = [7, 7, 7, 7], val = 7<br>
+ *       Output: []<br>
+ *       Explanation: All four nodes match val = 7 and are skipped starting from the dummy head, returning an empty list ([]).</li>
  * </ul>
  *
  * <p>Technique practised: Basic Operations — Traversal and Deletion with a Dummy Head

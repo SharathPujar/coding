@@ -17,8 +17,14 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * Input:  nums = [0, 1, 0, 3, 12] -> Output: [1, 3, 12, 0, 0]
- * Input:  nums = [0]              -> Output: [0]
+ * Input:       nums = [0, 1, 0, 3, 12]
+ * Output:      [1, 3, 12, 0, 0]
+ * Explanation: Non-zero elements 1 (idx 1), 3 (idx 3), and 12 (idx 4) compact to indices 0..2
+ *              in their original order, while the two 0s move to indices 3 and 4.
+ *
+ * Input:       nums = [0]
+ * Output:      [0]
+ * Explanation: There is only one element and it is 0, so the array stays [0].
  * </pre>
  *
  * <p>Technique practised: Slow &amp; Fast Pointers — In-place array compaction

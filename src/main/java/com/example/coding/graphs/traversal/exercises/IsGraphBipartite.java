@@ -24,11 +24,13 @@ package com.example.coding.graphs.traversal.exercises;
  * <pre>
  * Input: graph = [[1,3],[0,2],[1,3],[0,2]]
  * Output: true
- * Explanation: Partition into {0, 2} and {1, 3}.
+ * Explanation: Coloring node 0 as A forces neighbors 1 and 3 to B, and their neighbor 2 to A;
+ * every edge (0-1, 0-3, 1-2, 2-3) connects {0, 2} and {1, 3} with no conflict.
  *
  * Input: graph = [[1,2,3],[0,2],[0,1,3],[0,2]]
  * Output: false
- * Explanation: There is no way to partition the nodes into two independent sets.
+ * Explanation: Nodes 0, 1, and 2 form an odd cycle (edges 0-1, 1-2, 0-2): coloring 0 as A
+ * forces 1 and 2 to B, creating a conflict on edge 1-2.
  * </pre>
  *
  * <p>Technique: Depth First Search (Traversal.md - "Depth First Search" / "Applications: Bipartiteness check").

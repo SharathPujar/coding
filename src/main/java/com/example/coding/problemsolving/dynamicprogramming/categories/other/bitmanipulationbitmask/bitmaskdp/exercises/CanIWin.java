@@ -18,9 +18,22 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.bi
  *
  * <p>Examples:
  * <pre>
- * Input: maxChoosableInteger = 10, desiredTotal = 11 -> Output: false
- * Input: maxChoosableInteger = 10, desiredTotal = 0  -> Output: true
- * Input: maxChoosableInteger = 10, desiredTotal = 12 -> Output: true
+ * Input: maxChoosableInteger = 10, desiredTotal = 11
+ * Output: false
+ * Explanation: Regardless of which number x in 1..10 the first player picks, x < 11
+ *   and 11 - x is a different unused number in 1..10 (since 2x != 11). The second
+ *   player can always pick 11 - x on the next turn to reach 11 and win.
+ *
+ * Input: maxChoosableInteger = 10, desiredTotal = 0
+ * Output: true
+ * Explanation: The running total starts at 0, which already meets desiredTotal = 0
+ *   (and any first pick >= 1 exceeds it), so the first player wins immediately.
+ *
+ * Input: maxChoosableInteger = 10, desiredTotal = 12
+ * Output: true
+ * Explanation: Player 1 picks 1 (total = 1). Whatever y in 2..10 Player 2 picks next
+ *   gives total 1 + y <= 11; Player 1 can then win immediately by picking 11 - y
+ *   (still unused in 2..9 since 2y != 11), or any remaining number >= 2 if y = 10.
  * </pre>
  *
  * <p>Technique: Bitmask DP basics and bit operations (BitmaskDP.md — Sections 1 &amp; 2: What bitmask

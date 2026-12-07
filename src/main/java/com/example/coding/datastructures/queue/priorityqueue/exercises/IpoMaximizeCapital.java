@@ -21,8 +21,15 @@ import java.util.PriorityQueue;
  *
  * <p>Examples:
  * <pre>
- * Input: k = 2, w = 0, profits = [1, 2, 3], capital = [0, 1, 1] -> Output: 4
- * Input: k = 3, w = 0, profits = [1, 2, 3], capital = [0, 1, 2] -> Output: 6
+ * Input: k = 2, w = 0, profits = [1, 2, 3], capital = [0, 1, 1]
+ * Output: 4
+ * Explanation: Start with w=0 and pick project 0 (capital 0, profit 1) to reach w=1; projects
+ * 1 and 2 are then affordable, so pick project 2 (profit 3) for final capital 1+3=4.
+ *
+ * Input: k = 3, w = 0, profits = [1, 2, 3], capital = [0, 1, 2]
+ * Output: 6
+ * Explanation: With w=0, pick project 0 (profit 1) to reach w=1, then project 1 (profit 2) to
+ * reach w=3, and finally project 2 (capital 2, profit 3) for 3+3=6.
  * </pre>
  *
  * <p>Technique: Two Heaps (PriorityQueue.md &rarr; Patterns &rarr; Two Heaps) using a min-heap by

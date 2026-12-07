@@ -22,8 +22,14 @@ import java.util.List;
  *
  * <p>Examples:
  * <pre>
- * Input:  nums = [-1, 0, 1, 2, -1, -4] -> Output: [[-1, -1, 2], [-1, 0, 1]]
- * Input:  nums = [0, 1, 1]             -> Output: []
+ * Input:       nums = [-1, 0, 1, 2, -1, -4]
+ * Output:      [[-1, -1, 2], [-1, 0, 1]]
+ * Explanation: Sorting gives [-4, -1, -1, 0, 1, 2]. Fixing -1 yields pairs (-1, 2) and (0, 1)
+ *              summing to 1; duplicate -1 at index 2 is skipped so no duplicate triplets appear.
+ *
+ * Input:       nums = [0, 1, 1]
+ * Output:      []
+ * Explanation: The only triplet is [0, 1, 1], whose sum is 0 + 1 + 1 = 2 (not 0), so none exist.
  * </pre>
  *
  * <p>Technique practised: Running from both ends of an array — Pair/Triplet Sum Problems

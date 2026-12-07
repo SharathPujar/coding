@@ -19,9 +19,13 @@ package com.example.coding.graphs.strongconnectivity.exercises;
  * <pre>
  * Input:  n = 3, edges = [[0, 1], [1, 2]]
  * Output: 1  (adding [2, 0] makes the graph a single cycle)
+ * Explanation: The condensation DAG is {0} -> {1} -> {2} with 1 source SCC ({0}) and
+ *              1 sink SCC ({2}); adding max(1, 1) = 1 edge ([2, 0]) closes the cycle.
  *
  * Input:  n = 4, edges = [[0, 1], [0, 2], [0, 3]]
  * Output: 3  (adding [1, 0], [2, 0], [3, 0] connects all sinks back to the source)
+ * Explanation: All 4 nodes are singleton SCCs with 1 source ({0}) and 3 sinks ({1},
+ *              {2}, {3}); max(1, 3) = 3 edges are needed so each sink can reach 0.
  * </pre></p>
  *
  * <p>Technique: Kosaraju's Algorithm + condensation DAG analysis for network connectivity

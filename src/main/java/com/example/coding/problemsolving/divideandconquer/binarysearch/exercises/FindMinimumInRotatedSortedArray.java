@@ -16,8 +16,13 @@ package com.example.coding.problemsolving.divideandconquer.binarysearch.exercise
  *
  * <p>Examples:
  * <pre>
- *   Input: nums = [3, 4, 5, 1, 2]        ->  Output: 1
- *   Input: nums = [4, 5, 6, 7, 0, 1, 2]  ->  Output: 0
+ *   Input: nums = [3, 4, 5, 1, 2]
+ *   Output: 1
+ *   Explanation: [1, 2, 3, 4, 5] was rotated 3 times; the drop from nums[2] = 5 to nums[3] = 1 marks the minimum 1.
+ *
+ *   Input: nums = [4, 5, 6, 7, 0, 1, 2]
+ *   Output: 0
+ *   Explanation: [0, 1, 2, 4, 5, 6, 7] was rotated 4 times; the drop from nums[3] = 7 to nums[4] = 0 marks the minimum 0.
  * </pre>
  *
  * <p>Technique: Binary Search on a Rotated Sorted Array

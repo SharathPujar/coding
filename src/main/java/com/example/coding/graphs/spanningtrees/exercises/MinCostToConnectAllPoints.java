@@ -22,10 +22,13 @@ package com.example.coding.graphs.spanningtrees.exercises;
  * <pre>
  * Input: points = [[0,0],[2,2],[3,10],[5,2],[7,0]]
  * Output: 20
- * Explanation: Connect [0,0]-[2,2] (4), [2,2]-[5,2] (3), [5,2]-[7,0] (4), and [2,2]-[3,10] (9).
+ * Explanation: Connect [0,0]-[2,2] (|0-2|+|0-2|=4), [2,2]-[5,2] (3), [5,2]-[7,0] (4), and
+ *              [2,2]-[3,10] (9), giving a total MST cost of 4 + 3 + 4 + 9 = 20.
  *
  * Input: points = [[3,12],[-2,5],[-4,1]]
  * Output: 18
+ * Explanation: Pairwise Manhattan distances are [3,12]-[-2,5] = 12, [-2,5]-[-4,1] = 6, and
+ *              [3,12]-[-4,1] = 18; picking the two cheapest edges gives 12 + 6 = 18.
  * </pre>
  *
  * <p>Technique: Prim's Algorithm on a dense implicit graph (see {@code SpanningTrees.md} ->

@@ -23,9 +23,11 @@ import java.util.Queue;
  * <pre>
  * Input:  head = [4, 2, 8], root = [1, 4, 4, null, 2, 2, null, 1, null, 6, 8, null, null, null, null, 1, 3]
  * Output: true
+ * Explanation: Starting at root.right (4), the downward path 4 -> 2 (left) -> 8 (right) matches [4, 2, 8].
  *
  * Input:  head = [1, 4, 2, 6, 8], root = [1, 4, 4, null, 2, 2, null, 1, null, 6, 8, null, null, null, null, 1, 3]
  * Output: false
+ * Explanation: On the right branch (1 -> 4 -> 2), nodes 6 and 8 are sibling children of 2, so no single downward path visits both 6 and 8.
  * </pre>
  * </p>
  *

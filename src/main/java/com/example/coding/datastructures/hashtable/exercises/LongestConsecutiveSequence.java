@@ -14,8 +14,15 @@ package com.example.coding.datastructures.hashtable.exercises;
  *
  * <p>Examples:
  * <pre>
- * Input: nums = [100, 4, 200, 1, 3, 2]           -> Output: 4  (sequence: 1, 2, 3, 4)
- * Input: nums = [0, 3, 7, 2, 5, 8, 4, 6, 0, 1] -> Output: 9  (sequence: 0..8)
+ * Input: nums = [100, 4, 200, 1, 3, 2]
+ * Output: 4
+ * Explanation: The longest consecutive sequence is [1, 2, 3, 4] (starting at 1) of length 4;
+ * 100 and 200 are isolated values.
+ *
+ * Input: nums = [0, 3, 7, 2, 5, 8, 4, 6, 0, 1]
+ * Output: 9
+ * Explanation: Ignoring the duplicate 0, the distinct values 0 through 8 form a consecutive
+ * sequence of length 9.
  * </pre>
  *
  * <p>Technique: 5. Existence Check (HashSet) (HashTable.md).

@@ -18,10 +18,15 @@ package com.example.coding.datastructures.stacks.monotonicdeque.exercises;
  * <p>Examples:
  * <pre>
  * Input:  nums = [1, -1, -2, 4, -7, 3], k = 2
- * Output: 7  (path 0 -> 1 -> 3 -> 5: 1 + (-1) + 4 + 3 = 7)
+ * Output: 7
+ * Explanation: Jump 0 -> 1 -> 3 -> 5 (steps +1, +2, +2, all <= 2), giving running scores
+ *              dp = [1, 0, -1, 4, -3, 7] and total 1 + (-1) + 4 + 3 = 7
+ *              (beating 0 -> 2 -> 3 -> 5 which totals 6).
  *
  * Input:  nums = [10, -5, -2, 4, 0, 3], k = 3
- * Output: 17  (path 0 -> 3 -> 5: 10 + 4 + 3 = 17)
+ * Output: 17
+ * Explanation: Jump +3 from index 0 to index 3 (skipping -5 and -2, score 10 + 4 = 14),
+ *              then +2 to index 5 (14 + 3 = 17); path 0 -> 3 -> 4 -> 5 also totals 17.
  * </pre>
  *
  * <p>Technique: Monotonic Deque with Dynamic Programming — "with Dynamic Programming" section of

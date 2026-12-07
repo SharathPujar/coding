@@ -12,10 +12,17 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.ma
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>n = 10 -&gt; 12 (sequence: 1, 2, 3, 4, 5, 6, 8, 9, 10, 12)</li>
- *   <li>n = 1 -&gt; 1</li>
- * </ul>
+ * <pre>
+ * Input: n = 10
+ * Output: 12
+ * Explanation: The first 10 ugly numbers (prime factors only in {2, 3, 5}) in order are
+ * 1, 2, 3, 4, 5, 6, 8, 9, 10, 12 (skipping 7 and 11), so the 10th value is 12 = 2^2 * 3.
+ *
+ * Input: n = 1
+ * Output: 1
+ * Explanation: 1 has no prime factors outside {2, 3, 5}, so by convention it is the
+ * 1st ugly number in the sequence.
+ * </pre>
  *
  * <p>Technique: Multi-pointer Dynamic Programming / Prime-factor sequence generation
  * (see Math.md, section "### Medium" - Ugly Number II).

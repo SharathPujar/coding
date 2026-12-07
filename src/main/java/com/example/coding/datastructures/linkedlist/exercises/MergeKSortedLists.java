@@ -19,8 +19,12 @@ import java.util.Objects;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: lists = [[1, 4, 5], [1, 3, 4], [2, 6]] -> Output: [1, 1, 2, 3, 4, 4, 5, 6]</li>
- *   <li>Input: lists = [] -> Output: []</li>
+ *   <li>Input: lists = [[1, 4, 5], [1, 3, 4], [2, 6]]<br>
+ *       Output: [1, 1, 2, 3, 4, 4, 5, 6]<br>
+ *       Explanation: Repeatedly pop the smallest active list head: from {1, 1, 2} take 1, then {4, 1, 2} take 1, then {4, 3, 2} take 2, followed by 3, 4, 4, 5, and 6.</li>
+ *   <li>Input: lists = []<br>
+ *       Output: []<br>
+ *       Explanation: With k = 0 input lists, there are no nodes to merge, so the result is empty ([]).</li>
  * </ul>
  *
  * <p>Technique practised: Merging and Splitting — Min-Heap (PriorityQueue) Multi-Way Merge

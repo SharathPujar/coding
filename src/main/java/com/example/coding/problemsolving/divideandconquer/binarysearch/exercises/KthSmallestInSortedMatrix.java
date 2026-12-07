@@ -17,8 +17,13 @@ package com.example.coding.problemsolving.divideandconquer.binarysearch.exercise
  *
  * <p>Examples:
  * <pre>
- *   Input: matrix = [[1, 5, 9], [10, 11, 13], [12, 13, 15]], k = 8  ->  Output: 13
- *   Input: matrix = [[-5]], k = 1                                    ->  Output: -5
+ *   Input: matrix = [[1, 5, 9], [10, 11, 13], [12, 13, 15]], k = 8
+ *   Output: 13
+ *   Explanation: Sorted elements are [1, 5, 9, 10, 11, 12, 13, 13, 15]; counting duplicates, the 8th element is 13.
+ *
+ *   Input: matrix = [[-5]], k = 1
+ *   Output: -5
+ *   Explanation: The 1x1 matrix contains a single element -5, so the 1st smallest element is -5.
  * </pre>
  *
  * <p>Technique: Binary Search on Value Range with Counting Predicate

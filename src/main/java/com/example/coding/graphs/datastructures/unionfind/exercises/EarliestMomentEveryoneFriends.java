@@ -19,10 +19,17 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>{@code logs = [[9,0,3],[0,2,0],[3,1,2]], n = 4} -&gt; {@code 9}</li>
- *   <li>{@code logs = [[1,0,1],[2,2,3]], n = 4} -&gt; {@code -1}</li>
- * </ul>
+ * <pre>
+ * Input: logs = [[9,0,3],[0,2,0],[3,1,2]], n = 4
+ * Output: 9
+ * Explanation: Sorted by time: t=0 unions (2,0) (3 groups), t=3 unions (1,2) (2 groups),
+ * and t=9 unions (0,3) into 1 group {0,1,2,3}, so everyone is connected at t = 9.
+ *
+ * Input: logs = [[1,0,1],[2,2,3]], n = 4
+ * Output: -1
+ * Explanation: After t=1 and t=2, two separate groups {0,1} and {2,3} remain, so not everyone
+ * becomes acquainted.
+ * </pre>
  *
  * <p>Technique: Usages &gt; Dynamic Connectivity.
  */

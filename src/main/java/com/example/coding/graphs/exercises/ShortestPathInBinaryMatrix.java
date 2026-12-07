@@ -20,10 +20,17 @@ package com.example.coding.graphs.exercises;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: grid = [[0,1],[1,0]] -&gt; Output: 2</li>
- *   <li>Input: grid = [[0,0,0],[1,1,0],[1,1,0]] -&gt; Output: 4</li>
- * </ul>
+ * <pre>
+ * Input: grid = [[0,1],[1,0]]
+ * Output: 2
+ * Explanation: Move diagonally from (0,0) directly to (1,1), which are 8-directionally
+ * adjacent and both 0, visiting 2 cells.
+ *
+ * Input: grid = [[0,0,0],[1,1,0],[1,1,0]]
+ * Output: 4
+ * Explanation: The shortest 8-directional path is (0,0) -> (0,1) -> (1,2) -> (2,2)
+ * (using a diagonal step from (0,1) to (1,2)), visiting 4 clear cells.
+ * </pre>
  *
  * <p>Technique: Unweighted Shortest Path using Breadth-First Search (BFS).
  * (Graphs.md: "# Shortest Paths")

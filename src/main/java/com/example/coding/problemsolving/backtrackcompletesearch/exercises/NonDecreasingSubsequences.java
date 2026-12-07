@@ -22,9 +22,13 @@ import java.util.List;
  * <pre>
  * Input: nums = [4, 6, 7, 7]
  * Output: [[4, 6], [4, 6, 7], [4, 6, 7, 7], [4, 7], [4, 7, 7], [6, 7], [6, 7, 7], [7, 7]]
+ * Explanation: Keeping elements in index order with >= 2 non-decreasing values gives 8 unique
+ * subsequences; picking either 7 (index 2 or 3) for the same prefix (e.g., [4, 7]) is deduplicated.
  *
  * Input: nums = [4, 4, 3, 2, 1]
  * Output: [[4, 4]]
+ * Explanation: Only indices 0 and 1 form a non-decreasing pair [4, 4]; every later element
+ * (3, 2, 1) is strictly smaller than all preceding elements.
  * </pre>
  *
  * <p>Technique practised: Backtracking subset/subsequence generation with per-level duplicate

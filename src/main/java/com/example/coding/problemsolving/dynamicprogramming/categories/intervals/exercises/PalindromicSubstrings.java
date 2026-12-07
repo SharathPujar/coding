@@ -15,8 +15,15 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.interval
  *
  * <p>Examples:
  * <pre>
- * Input: s = "abc" -> Output: 3  ("a", "b", "c")
- * Input: s = "aaa" -> Output: 6  ("a", "a", "a", "aa", "aa", "aaa")
+ * Input: s = "abc"
+ * Output: 3
+ * Explanation: The 3 single-character substrings ("a", "b", "c") are palindromes;
+ *   no longer substring ("ab", "bc", "abc") reads the same backward.
+ *
+ * Input: s = "aaa"
+ * Output: 6
+ * Explanation: All 6 contiguous substrings are palindromes: three length-1 ("a", "a", "a"),
+ *   two length-2 ("aa", "aa"), and one length-3 ("aaa").
  * </pre>
  *
  * <p>Technique: Non-Merging Intervals — Shrink the Ends (boolean DP table over {@code [i, j]}

@@ -19,8 +19,15 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.multidim
  *
  * <p>Examples:
  * <pre>
- * Input: jobDifficulty = [6, 5, 4, 3, 2, 1], d = 2 -> Output: 7
- * Input: jobDifficulty = [9, 9, 9], d = 4          -> Output: -1
+ * Input: jobDifficulty = [6, 5, 4, 3, 2, 1], d = 2
+ * Output: 7
+ * Explanation: Schedule jobs [6, 5, 4, 3, 2] on day 1 (max = 6) and job [1] on day 2 (max = 1),
+ *              giving minimum total difficulty 6 + 1 = 7 (any earlier split leaves >= 2 on day 2).
+ *
+ * Input: jobDifficulty = [9, 9, 9], d = 4
+ * Output: -1
+ * Explanation: There are only 3 jobs for d = 4 days, so it is impossible to finish at least
+ *              one job every day.
  * </pre>
  *
  * <p>Technique practised: 2D DP partitioning a sequence into {@code d} contiguous segments

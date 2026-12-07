@@ -19,9 +19,13 @@ import java.util.Objects;
  * <pre>
  * Input: num = "1432219", k = 3
  * Output: "1219"
+ * Explanation: Scan left to right popping larger preceding digits while k > 0:
+ *              '3' pops '4' (k=2), '2' pops '3' (k=1), and '1' pops one '2' (k=0), leaving "1219".
  *
  * Input: num = "10200", k = 1
  * Output: "200"
+ * Explanation: '0' at index 1 pops the larger leading '1' (using k = 1), leaving "0200";
+ *              stripping the leading zero produces "200".
  * </pre>
  *
  * <p>Technique: Monotonic Increasing Stack + Greedy — greedily pop larger preceding digits

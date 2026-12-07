@@ -18,9 +18,14 @@ package com.example.coding.graphs.pathsandcircuits.exercises;
  * <pre>
  * Input:  n = 4, edges = [[0, 1], [1, 2], [2, 3], [0, 2]]
  * Output: true  (e.g., path 0 -> 1 -> 2 -> 3 visits all 4 vertices once)
+ * Explanation: Using edges [0,1], [1,2], and [2,3], the simple path 0 -> 1 -> 2 -> 3
+ *              visits all 4 vertices {0, 1, 2, 3} exactly once (1 -> 0 -> 2 -> 3 also works).
  *
  * Input:  n = 4, edges = [[0, 1], [0, 2], [0, 3]]
  * Output: false (star graph with 3 leaves cannot be traversed without revisiting vertex 0)
+ * Explanation: Leaves 1, 2, and 3 only connect to center vertex 0 (deg=1 each). A path
+ *              can enter 0 from at most one leaf and exit to at most one other leaf, so
+ *              at least one of {1, 2, 3} cannot be visited without revisiting 0.
  * </pre>
  *
  * <p>Technique practised: Hamiltonian Path detection via backtracking / bitmask DP

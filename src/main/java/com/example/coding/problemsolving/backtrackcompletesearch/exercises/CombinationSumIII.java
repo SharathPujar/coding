@@ -25,9 +25,13 @@ import java.util.List;
  * <pre>
  * Input: k = 3, n = 7
  * Output: [[1, 2, 4]]
+ * Explanation: 1 + 2 + 4 = 7 uses 3 distinct digits from 1..9; all other 3-digit
+ * combinations sum to 6 (1+2+3) or at least 8 (e.g., 1+3+4 = 8).
  *
  * Input: k = 3, n = 9
  * Output: [[1, 2, 6], [1, 3, 5], [2, 3, 4]]
+ * Explanation: The only sets of 3 distinct digits from 1..9 summing to 9 are 1+2+6 = 9,
+ * 1+3+5 = 9, and 2+3+4 = 9 (any combination starting at >= 3 sums to at least 3+4+5 = 12).
  * </pre>
  *
  * <p>Technique practised: Target-sum backtracking without element reuse

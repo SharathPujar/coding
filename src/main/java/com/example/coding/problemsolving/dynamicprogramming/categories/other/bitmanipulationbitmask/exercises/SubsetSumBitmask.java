@@ -16,11 +16,16 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: {@code nums = [3, 34, 4, 12, 5, 2], target = 9} -&gt; Output: {@code true}
- *       (subset {@code [4, 5]} sums to {@code 9})</li>
- *   <li>Input: {@code nums = [3, 34, 4, 12, 5, 2], target = 30} -&gt; Output: {@code false}</li>
- * </ul>
+ * <pre>
+ * Input: nums = [3, 34, 4, 12, 5, 2], target = 9
+ * Output: true
+ * Explanation: Subset [4, 5] (indices 2 and 4, bitmask 010100) sums to 4 + 5 = 9.
+ *
+ * Input: nums = [3, 34, 4, 12, 5, 2], target = 30
+ * Output: false
+ * Explanation: All elements are positive; excluding 34 leaves {3, 4, 12, 5, 2} with
+ *              total sum 26 (below 30), while including 34 exceeds 30.
+ * </pre>
  *
  * <p>Technique practised: Subset Enumeration with Bitmask
  * (see {@code BitManipulationBitmask.md} - "Subset Sum Problem with Bitmask").

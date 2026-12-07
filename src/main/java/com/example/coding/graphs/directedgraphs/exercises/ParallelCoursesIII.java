@@ -33,6 +33,8 @@ import java.util.Arrays;
  *
  * Input:  n = 5, relations = [[1, 5], [2, 5], [3, 5], [3, 4], [4, 5]], time = [1, 2, 3, 4, 5]
  * Output: 12
+ * Explanation: Courses 1, 2, 3 finish at months 1, 2, 3; course 4 waits for 3 and finishes at 3 + 4 = 7.
+ *              Course 5 waits for max(1, 2, 3, 7) = 7 and finishes at 7 + 5 = 12.
  * </pre>
  *
  * <p>Technique: Dynamic Programming on a DAG (Longest Weighted Path over Topological Order) — see

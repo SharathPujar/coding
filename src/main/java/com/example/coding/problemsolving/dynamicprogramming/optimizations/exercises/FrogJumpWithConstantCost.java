@@ -20,8 +20,18 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code heights = [1, 2, 3, 4, 5], c = 6} -&gt; {@code 20} (0 -&gt; 2 -&gt; 4)</li>
- *   <li>{@code heights = [1, 3, 4, 5, 10], c = 5} -&gt; {@code 48} (0 -&gt; 1 -&gt; 3 -&gt; 4)</li>
+ *   <li>
+ *     Input: {@code heights = [1, 2, 3, 4, 5], c = 6}<br>
+ *     Output: {@code 20}<br>
+ *     Explanation: Jump {@code 0 -> 2 -> 4}: {@code 0 -> 2} (height 1 to 3) costs {@code (3 - 1)^2 + 6 = 10},
+ *     and {@code 2 -> 4} (height 3 to 5) costs {@code (5 - 3)^2 + 6 = 10}, totaling 10 + 10 = 20.
+ *   </li>
+ *   <li>
+ *     Input: {@code heights = [1, 3, 4, 5, 10], c = 5}<br>
+ *     Output: {@code 48}<br>
+ *     Explanation: Jump {@code 0 -> 1 -> 3 -> 4}: costs are {@code (3 - 1)^2 + 5 = 9},
+ *     {@code (5 - 3)^2 + 5 = 9}, and {@code (10 - 5)^2 + 5 = 30}, for a total of 9 + 9 + 30 = 48.
+ *   </li>
  * </ul>
  *
  * <p>Technique practised: <b>Convex Hull Trick</b> (Optimizations.md, Section 7).

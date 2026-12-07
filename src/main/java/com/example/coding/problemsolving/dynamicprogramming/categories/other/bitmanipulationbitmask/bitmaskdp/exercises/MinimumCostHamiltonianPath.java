@@ -20,10 +20,14 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.bi
  * <p>Examples:
  * <pre>
  * Input: dist = [[0,10,15,20],[10,0,35,25],[15,35,0,30],[20,25,30,0]]
- * Output: 65  (path 0 -> 1 -> 3 -> 2: 10 + 25 + 30)
+ * Output: 65
+ * Explanation: Path 0 -> 1 -> 3 -> 2 visits all cities 0..3 once with minimum cost
+ *   dist[0][1] + dist[1][3] + dist[3][2] = 10 + 25 + 30 = 65 (next best is 70).
  *
  * Input: dist = [[0, 1, -1], [-1, 0, -1], [1, 1, 0]]
- * Output: -1  (city 2 is unreachable from 0 and 1)
+ * Output: -1
+ * Explanation: Both dist[0][2] and dist[1][2] are -1, so city 2 has no incoming road
+ *   from city 0 or city 1 and cannot be reached starting from city 0.
  * </pre>
  *
  * <p>Technique: Pattern B — Subsets plus last element / TSP path style (BitmaskDP.md — Section 4:

@@ -14,8 +14,15 @@ package com.example.coding.datastructures.hashtable.exercises;
  *
  * <p>Examples:
  * <pre>
- * Input: s = "abcabcbb" -> Output: 3  ("abc")
- * Input: s = "pwwkew"   -> Output: 3  ("wke")
+ * Input: s = "abcabcbb"
+ * Output: 3
+ * Explanation: The longest substrings without repeating characters are "abc" (indices 0..2),
+ * "bca" (1..3), and "cab" (2..4), each with length 3.
+ *
+ * Input: s = "pwwkew"
+ * Output: 3
+ * Explanation: Repeating 'w' at indices 1..2 forces a restart, leaving "wke" (indices 2..4)
+ * and "kew" (3..5) as the longest unique substrings of length 3 ("pwke" is not contiguous).
  * </pre>
  *
  * <p>Technique: 7. Sliding Window + HashMap (HashTable.md).

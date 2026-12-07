@@ -20,9 +20,11 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises;
  * <pre>
  * Input: arr = [1, 2], k = 3
  * Output: 9
+ * Explanation: Concatenating gives [1, 2, 1, 2, 1, 2]; since all elements are positive, the entire array sums to 3 * (1 + 2) = 9.
  *
  * Input: arr = [1, -2, 1], k = 5
  * Output: 2
+ * Explanation: Total array sum is 0, so the best subarray [1, 1] spans the end of one copy and start of the next for sum 1 + 1 = 2.
  * </pre>
  *
  * <p>Technique: Kadane's Algorithm + Prefix/Suffix Sums across k copies

@@ -20,9 +20,12 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
  * <pre>
  *   Input:  s1 = "acb", n1 = 4, s2 = "ab", n2 = 2
  *   Output: 2
+ *   Explanation: str1 = "acbacbacbacb" yields 4 copies of s2 = "ab" (dropping each 'c').
+ *     Since [s2, 2] = "abab" uses 2 copies of "ab", at most 4 / 2 = 2 repetitions fit.
  *
  *   Input:  s1 = "acb", n1 = 1, s2 = "acb", n2 = 1
  *   Output: 1
+ *   Explanation: str1 = "acb" matches [s2, 1] = "acb" exactly once, so m = 1.
  * </pre>
  *
  * <p>Technique: Template 7 — Simulation with cycle detection

@@ -15,10 +15,16 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: {@code n = 2} -&gt; Output: {@code [0, 1, 1]}</li>
- *   <li>Input: {@code n = 5} -&gt; Output: {@code [0, 1, 1, 2, 1, 2]}</li>
- * </ul>
+ * <pre>
+ * Input: n = 2
+ * Output: [0, 1, 1]
+ * Explanation: Binary representations for 0..2 are 0 (0 ones), 1 (1 one), and 10 (1 one).
+ *
+ * Input: n = 5
+ * Output: [0, 1, 1, 2, 1, 2]
+ * Explanation: Binary representations for 0..5 are 0 (0), 1 (1), 10 (1), 11 (2),
+ *              100 (1), and 101 (2).
+ * </pre>
  *
  * <p>Technique practised: Bit Manipulation with right shift and bitwise AND
  * ({@code (i >> 1)} and {@code (i & 1)}, or Kernighan's {@code i & (i - 1)})

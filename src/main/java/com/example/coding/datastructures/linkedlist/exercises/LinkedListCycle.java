@@ -15,8 +15,12 @@ package com.example.coding.datastructures.linkedlist.exercises;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: head = [3, 2, 0, -4] with tail connected to index 1 -> Output: true</li>
- *   <li>Input: head = [1, 2] with no cycle -> Output: false</li>
+ *   <li>Input: head = [3, 2, 0, -4] with tail connected to index 1<br>
+ *       Output: true<br>
+ *       Explanation: Node -4 (index 3) links back to node 2 (index 1), forming the cycle 2 -> 0 -> -4 -> 2; slow (1 step) and fast (2 steps) pointers meet at -4 after 3 steps.</li>
+ *   <li>Input: head = [1, 2] with no cycle<br>
+ *       Output: false<br>
+ *       Explanation: Following next goes 1 -> 2 -> null; the fast pointer reaches null without looping back, so no cycle exists.</li>
  * </ul>
  *
  * <p>Technique practised: Cycle Detection — Floyd's Tortoise and Hare (Fast &amp; Slow Pointers)

@@ -22,8 +22,12 @@ import java.util.Objects;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: head = [4, 5, 1, 9], node = Node(5) -> Output: [4, 1, 9]</li>
- *   <li>Input: head = [4, 5, 1, 9], node = Node(1) -> Output: [4, 5, 9]</li>
+ *   <li>Input: head = [4, 5, 1, 9], node = Node(5)<br>
+ *       Output: [4, 1, 9]<br>
+ *       Explanation: Copy the next node's value (1) into Node(5) and link past the old Node(1) to Node(9), leaving [4, 1, 9].</li>
+ *   <li>Input: head = [4, 5, 1, 9], node = Node(1)<br>
+ *       Output: [4, 5, 9]<br>
+ *       Explanation: Copy the next node's value (9) into Node(1) and set its next pointer to null (skipping the old tail), leaving [4, 5, 9].</li>
  * </ul>
  *
  * <p>Technique practised: Deletion Problems — Overwrite-and-Bypass Deletion Without Head Access

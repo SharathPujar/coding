@@ -17,8 +17,18 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code nums = [5, -7, 3, 5], goal = 6} -&gt; {@code 0} (subsequence {@code [5, -7, 3, 5]} sums to 6)</li>
- *   <li>{@code nums = [7, -9, 15, -2], goal = -5} -&gt; {@code 1} (subsequence {@code [7, -9, -2]} sums to -4)</li>
+ *   <li>
+ *     Input: {@code nums = [5, -7, 3, 5], goal = 6}<br>
+ *     Output: {@code 0}<br>
+ *     Explanation: Choosing the subsequence {@code [5, -7, 3, 5]} gives sum 5 + (-7) + 3 + 5 = 6,
+ *     matching {@code goal = 6} with difference {@code |6 - 6| = 0}.
+ *   </li>
+ *   <li>
+ *     Input: {@code nums = [7, -9, 15, -2], goal = -5}<br>
+ *     Output: {@code 1}<br>
+ *     Explanation: Choosing the subsequence {@code [7, -9, -2]} yields sum 7 + (-9) + (-2) = -4;
+ *     no subsequence sums to -5, so the minimum difference is {@code |-4 - (-5)| = 1}.
+ *   </li>
  * </ul>
  *
  * <p>Technique practised: <b>Meet-in-the-Middle</b> (Optimizations.md, Section 10).

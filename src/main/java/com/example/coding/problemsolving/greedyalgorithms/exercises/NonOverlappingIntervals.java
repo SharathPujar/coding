@@ -19,8 +19,19 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code [[1,2], [2,3], [3,4], [1,3]]} -&gt; {@code 1} (remove {@code [1,3]})</li>
- *   <li>{@code [[1,2], [1,2], [1,2]]} -&gt; {@code 2} (keep one {@code [1,2]})</li>
+ *   <li>
+ *       Input: {@code intervals = [[1,2], [2,3], [3,4], [1,3]]}<br>
+ *       Output: {@code 1}<br>
+ *       Explanation: Sort by end time: {@code [1,2], [2,3], [1,3], [3,4]}. Keep {@code [1,2]}
+ *       (end=2) and {@code [2,3]} (end=3), skip {@code [1,3]} (1 &lt; 3), and keep {@code [3,4]}
+ *       (3 &gt;= 3). Keeping 3 of 4 intervals leaves 1 removal ({@code [1,3]}).
+ *   </li>
+ *   <li>
+ *       Input: {@code intervals = [[1,2], [1,2], [1,2]]}<br>
+ *       Output: {@code 2}<br>
+ *       Explanation: Keep the first {@code [1,2]} (end=2); both remaining {@code [1,2]} intervals
+ *       start at 1 &lt; 2 and overlap it, so 3 - 1 = 2 intervals must be removed.
+ *   </li>
  * </ul>
  *
  * <p>Technique: Interval Scheduling / Earliest Finish Time — "1. Selection &amp; Scheduling

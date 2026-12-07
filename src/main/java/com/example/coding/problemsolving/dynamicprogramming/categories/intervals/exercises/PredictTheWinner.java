@@ -24,8 +24,15 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * Input: nums = [1, 5, 2]       -> Output: false
- * Input: nums = [1, 5, 233, 7]  -> Output: true
+ * Input: nums = [1, 5, 2]
+ * Output: false
+ * Explanation: Whether Player 1 picks 1 (leaving [5, 2]) or 2 (leaving [1, 5]),
+ *   Player 2 takes 5 and leaves the remaining number, scoring 5 against Player 1's max of 3.
+ *
+ * Input: nums = [1, 5, 233, 7]
+ * Output: true
+ * Explanation: Player 1 picks 1 (leaving [5, 233, 7]); whichever end (5 or 7) Player 2 takes,
+ *   Player 1 takes 233 next, finishing with 1 + 233 = 234 vs. Player 2's 5 + 7 = 12.
  * </pre>
  *
  * <p>Technique: Non-Merging Intervals — Shrink the Ends (Interval DP minimax over {@code [i, j]},

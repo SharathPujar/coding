@@ -20,8 +20,17 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code n = 3, k = 0} -&gt; {@code 1} ({@code [1, 2, 3]})</li>
- *   <li>{@code n = 3, k = 1} -&gt; {@code 2} ({@code [1, 3, 2]}, {@code [2, 1, 3]})</li>
+ *   <li>
+ *     Input: {@code n = 3, k = 0}<br>
+ *     Output: {@code 1}<br>
+ *     Explanation: Only the strictly increasing permutation {@code [1, 2, 3]} has 0 inverse pairs.
+ *   </li>
+ *   <li>
+ *     Input: {@code n = 3, k = 1}<br>
+ *     Output: {@code 2}<br>
+ *     Explanation: Among all 6 permutations of {@code {1, 2, 3}}, only {@code [1, 3, 2]} (pair (3, 2))
+ *     and {@code [2, 1, 3]} (pair (2, 1)) have exactly 1 inverse pair.
+ *   </li>
  * </ul>
  *
  * <p>Technique practised: <b>Dynamic Programming with Suffix/Prefix Optimization</b> (Optimizations.md, Section 12).

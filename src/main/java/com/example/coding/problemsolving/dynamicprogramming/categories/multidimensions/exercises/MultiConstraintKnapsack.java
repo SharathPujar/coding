@@ -19,9 +19,13 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.multidim
  * <pre>
  * Input: weights = [2, 3, 4], volumes = [3, 2, 4], values = [3, 4, 5], maxWeight = 5, maxVolume = 5
  * Output: 7 (pick items 0 and 1)
+ * Explanation: Items 0 and 1 have total weight 2 + 3 = 5 <= 5, total volume 3 + 2 = 5 <= 5, and value 3 + 4 = 7.
+ *              Item 2 (weight 4, volume 4, value 5) leaves only (1, 1) capacity, so no other item fits with it.
  *
  * Input: weights = [1, 2, 3], volumes = [3, 2, 1], values = [10, 15, 20], maxWeight = 3, maxVolume = 3
  * Output: 20 (pick item 2)
+ * Explanation: Items 0 and 1 together fit weight (1 + 2 = 3) but exceed maxVolume (3 + 2 = 5 > 3),
+ *              and item 2 already uses weight 3; picking item 2 alone gives the highest value (20).
  * </pre>
  *
  * <p>Technique practised: 3D DP with item index and multiple capacity constraints

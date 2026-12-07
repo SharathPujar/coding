@@ -16,9 +16,13 @@ package com.example.coding.datastructures.stacks.monotonicstack.exercises;
  * <pre>
  * Input: heights = [2, 1, 5, 6, 2, 3]
  * Output: 10
+ * Explanation: Bars at indices 2 and 3 (heights 5 and 6) form the largest rectangle
+ *              with height min(5, 6) = 5 and width 2 (indices 2..3), giving area 5 * 2 = 10.
  *
  * Input: heights = [2, 4]
  * Output: 4
+ * Explanation: Either bar 0 spanning [0..1] (height 2 * width 2 = 4) or bar 1 alone
+ *              at [1..1] (height 4 * width 1 = 4) yields the maximum area of 4.
  * </pre>
  *
  * <p>Technique: Monotonic Increasing Stack — finding Previous and Next Smaller Elements

@@ -19,8 +19,12 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: nums = [23, 2, 4, 6, 7], k = 6 -&gt; Output: true ([2, 4] sums to 6)</li>
- *   <li>Input: nums = [23, 2, 6, 4, 7], k = 13 -&gt; Output: false</li>
+ *   <li>Input: nums = [23, 2, 4, 6, 7], k = 6<br>
+ *       Output: true<br>
+ *       Explanation: Subarray [2, 4] (indices 1..2, length 2) sums to 6 (1 * 6); prefix sums mod 6 are 5 at index 0 and 5 again at index 2 (distance 2 &gt;= 2).</li>
+ *   <li>Input: nums = [23, 2, 6, 4, 7], k = 13<br>
+ *       Output: false<br>
+ *       Explanation: Prefix sums mod 13 are [10, 12, 5, 9, 3], all non-zero and distinct, so no contiguous subarray of length at least 2 sums to a multiple of 13.</li>
  * </ul>
  *
  * <p>Technique: Prefix Sum modulo k + HashMap storing earliest index

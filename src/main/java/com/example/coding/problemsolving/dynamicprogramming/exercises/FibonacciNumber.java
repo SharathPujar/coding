@@ -17,10 +17,16 @@ package com.example.coding.problemsolving.dynamicprogramming.exercises;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: n = 2 -&gt; Output: 1</li>
- *   <li>Input: n = 4 -&gt; Output: 3</li>
- * </ul>
+ * <pre>
+ * Input: n = 2
+ * Output: 1
+ * Explanation: Given dp[0] = 0 and dp[1] = 1, dp[2] = dp[1] + dp[0] = 1 + 0 = 1.
+ *
+ * Input: n = 4
+ * Output: 3
+ * Explanation: Computing forward from dp[0] = 0, dp[1] = 1 gives dp[2] = 1, dp[3] = 2,
+ * and dp[4] = dp[3] + dp[2] = 2 + 1 = 3.
+ * </pre>
  *
  * <p>Technique: DP array sizing {@code n + 1} (base case handling &amp; indexing alignment) — see
  * {@code DynamicProgramming.md} section "Observations -&gt; 1. DP size - why n+1?".

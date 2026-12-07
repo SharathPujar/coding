@@ -19,8 +19,15 @@ import java.util.PriorityQueue;
  *
  * <p>Examples:
  * <pre>
- * Input: nums = [1, 3, -1, -3, 5, 3, 6, 7], k = 3 -> Output: [1.0, -1.0, -1.0, 3.0, 5.0, 6.0]
- * Input: nums = [1, 2, 3, 4, 2, 3, 1, 4, 2], k = 4 -> Output: [2.5, 2.5, 3.0, 2.5, 2.5, 2.5]
+ * Input: nums = [1, 3, -1, -3, 5, 3, 6, 7], k = 3
+ * Output: [1.0, -1.0, -1.0, 3.0, 5.0, 6.0]
+ * Explanation: Sorted 3-element windows and medians: [-1, 1, 3]->1.0, [-3, -1, 3]->-1.0,
+ * [-3, -1, 5]->-1.0, [-3, 3, 5]->3.0, [3, 5, 6]->5.0, [3, 6, 7]->6.0.
+ *
+ * Input: nums = [1, 2, 3, 4, 2, 3, 1, 4, 2], k = 4
+ * Output: [2.5, 2.5, 3.0, 2.5, 2.5, 2.5]
+ * Explanation: Each 4-element window's median averages its two middle sorted values:
+ * [1,2,3,4]->2.5, [2,2,3,4]->2.5, [2,3,3,4]->3.0, and the last three sort to [1,2,3,4]->2.5.
  * </pre>
  *
  * <p>Technique: Two Heaps (PriorityQueue.md &rarr; Patterns &rarr; Two Heaps) using a max-heap for

@@ -28,9 +28,15 @@ import java.util.Objects;
  *          ['i','f','l','v']]
  * words = ["oath", "pea", "eat", "rain"]
  * Output: ["eat", "oath"]
+ * Explanation: "oath" traces (0,0)'o'->(0,1)'a'->(1,1)'t'->(2,1)'h' and "eat" traces
+ *   (1,3)'e'->(1,2)'a'->(1,1)'t'; "pea" (no 'p') and "rain" ('r' has no adjacent 'a') are absent.
  *
- * board = [['a','b'], ['c','d']], words = ["abcb"]
+ * board = [['a','b'],
+ *          ['c','d']]
+ * words = ["abcb"]
  * Output: []
+ * Explanation: Starting at (0,0)'a'->(0,1)'b', cell (0,1)'b' has no adjacent 'c' (only 'a' and 'd'),
+ *   and cells cannot be reused, so "abcb" cannot be formed.
  * </pre>
  *
  * <p>Technique: Trie-Guided DFS Backtracking on 2D Grid (Trie.md - Usages: Word Search in Grids).

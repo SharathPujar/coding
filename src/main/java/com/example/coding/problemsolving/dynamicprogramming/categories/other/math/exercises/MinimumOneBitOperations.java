@@ -18,10 +18,18 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.ma
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>n = 3 -&gt; 2 (11 -&gt; 01 -&gt; 00)</li>
- *   <li>n = 6 -&gt; 4 (110 -&gt; 010 -&gt; 011 -&gt; 001 -&gt; 000)</li>
- * </ul>
+ * <pre>
+ * Input: n = 3
+ * Output: 2
+ * Explanation: In binary, 3 is "11". Since bit 0 is 1, operation 2 flips bit 1 (11 -> 01),
+ * then operation 1 flips bit 0 (01 -> 00), taking 2 operations.
+ *
+ * Input: n = 6
+ * Output: 4
+ * Explanation: In binary, 6 is "110". Using op 2 then op 1 alternately:
+ * 110 (op 2 on bit 2) -> 010 (op 1) -> 011 (op 2 on bit 1) -> 001 (op 1) -> 000,
+ * taking 4 operations total.
+ * </pre>
  *
  * <p>Technique: Bit-manipulation Dynamic Programming / Gray code inversion recurrence
  * (see Math.md, section "### Hard" - Minimum One Bit Operations to Make Integers Zero).

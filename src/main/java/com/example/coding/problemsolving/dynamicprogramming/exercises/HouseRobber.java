@@ -17,10 +17,17 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: nums = [1, 2, 3, 1] -&gt; Output: 4 (rob house 0 and house 2)</li>
- *   <li>Input: nums = [2, 7, 9, 3, 1] -&gt; Output: 12 (2 + 9 + 1)</li>
- * </ul>
+ * <pre>
+ * Input: nums = [1, 2, 3, 1]
+ * Output: 4
+ * Explanation: Evaluating right-to-left gives dp[3] = 1, dp[2] = 3, dp[1] = 3, and
+ * dp[0] = max(1 + 3, 3) = 4, achieved by robbing indices 0 and 2 (1 + 3 = 4).
+ *
+ * Input: nums = [2, 7, 9, 3, 1]
+ * Output: 12
+ * Explanation: Evaluating right-to-left gives dp[4] = 1, dp[3] = 3, dp[2] = 10, dp[1] = 10,
+ * and dp[0] = max(2 + 10, 10) = 12 by robbing indices 0, 2, and 4 (2 + 9 + 1 = 12).
+ * </pre>
  *
  * <p>Technique: Right-to-left looping with backward dependencies ({@code dp[i]} depends on
  * future states {@code dp[i+1]} and {@code dp[i+2]}) — see {@code DynamicProgramming.md} section

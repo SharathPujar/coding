@@ -14,8 +14,13 @@ package com.example.coding.datastructures.hashtable.exercises;
  *
  * <p>Examples:
  * <pre>
- * Input: nums = [1, 2, 3, 1] -> Output: true
- * Input: nums = [1, 2, 3, 4] -> Output: false
+ * Input: nums = [1, 2, 3, 1]
+ * Output: true
+ * Explanation: The value 1 appears twice, at indices 0 and 3.
+ *
+ * Input: nums = [1, 2, 3, 4]
+ * Output: false
+ * Explanation: All four elements (1, 2, 3, 4) are distinct, so no value repeats.
  * </pre>
  *
  * <p>Technique: 5. Existence Check (HashSet) (HashTable.md).

@@ -18,8 +18,13 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- *   Input: nums = [5, 7, 7, 8, 8, 10], target = 8  ->  Output: [3, 4]
- *   Input: nums = [5, 7, 7, 8, 8, 10], target = 6  ->  Output: [-1, -1]
+ *   Input: nums = [5, 7, 7, 8, 8, 10], target = 8
+ *   Output: [3, 4]
+ *   Explanation: 8 first appears at index 3 (nums[3] = 8) and last appears at index 4 (nums[4] = 8).
+ *
+ *   Input: nums = [5, 7, 7, 8, 8, 10], target = 6
+ *   Output: [-1, -1]
+ *   Explanation: 6 does not exist in nums (falls between nums[0] = 5 and nums[1] = 7), so [-1, -1] is returned.
  * </pre>
  *
  * <p>Technique: Lower Bound and Upper Bound Binary Search on Sorted Arrays

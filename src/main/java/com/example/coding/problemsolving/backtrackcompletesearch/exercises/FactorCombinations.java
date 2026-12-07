@@ -21,9 +21,12 @@ import java.util.List;
  * <pre>
  * Input: n = 12
  * Output: [[2, 6], [2, 2, 3], [3, 4]]
+ * Explanation: Splitting 12 into non-decreasing factors in [2, 11] gives 2*6; factoring 6
+ * further gives 2*2*3, and starting at 3 gives 3*4 (stopping at sqrt(12) avoids 4*3 duplicates).
  *
  * Input: n = 37
  * Output: []
+ * Explanation: 37 is prime, so it has no factors in [2, 36] and no multi-factor product equals 37.
  * </pre>
  *
  * <p>Technique practised: Backtracking with element reuse and non-decreasing start bound

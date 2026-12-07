@@ -22,10 +22,14 @@ import java.util.Queue;
  * <p>Examples:
  * <pre>
  * Input:  root = [1, 2, 3, 4, 5, 6]
- * Output: 110  (remove edge above 2: sums 11 and 10 -> 110)
+ * Output: 110
+ * Explanation: Total tree sum is 21. Removing the edge above node 2 splits into [2, 4, 5] (sum 11) and [1, 3, 6] (sum 10),
+ *              giving maximum product 11 * 10 = 110 (cutting above 3 gives 9 * 12 = 108).
  *
  * Input:  root = [1, null, 2, 3, 4, null, null, 5, 6]
- * Output: 90   (remove edge above 4: sums 15 and 6 -> 90)
+ * Output: 90
+ * Explanation: Total tree sum is 21. Removing the edge above node 4 splits into [4, 5, 6] (sum 15) and [1, 2, 3] (sum 6),
+ *              producing 15 * 6 = 90 (cutting above leaf 6 also gives 6 * 15 = 90).
  * </pre>
  * </p>
  *

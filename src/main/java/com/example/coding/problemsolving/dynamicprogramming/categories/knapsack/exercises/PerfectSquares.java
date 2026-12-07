@@ -14,8 +14,13 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.knapsack
  *
  * <p>Examples:
  * <pre>
- * n = 12 -> 3  (4 + 4 + 4)
- * n = 13 -> 2  (4 + 9)
+ * Input: n = 12
+ * Output: 3
+ * Explanation: 12 = 4 + 4 + 4 uses 3 perfect squares (fewer than greedy 9 + 1 + 1 + 1 = 4, and no 2 squares sum to 12).
+ *
+ * Input: n = 13
+ * Output: 2
+ * Explanation: 13 is not a perfect square itself, and 4 + 9 = 13 uses 2 squares.
  * </pre>
  *
  * <p>Technique: Coin Change (Minimum Coins) where squares {@code k * k} act as coin denominations

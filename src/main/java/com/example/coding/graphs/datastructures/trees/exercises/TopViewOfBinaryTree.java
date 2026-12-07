@@ -19,8 +19,13 @@ import java.util.Objects;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: root = [1, 2, 3, 4, 5, 6, 7] -&gt; Output: [4, 2, 1, 3, 7]</li>
- *   <li>Input: root = [1] -&gt; Output: [1]</li>
+ *   <li>Input: root = [1, 2, 3, 4, 5, 6, 7]<br>
+ *       Output: [4, 2, 1, 3, 7]<br>
+ *       Explanation: Topmost nodes by horizontal distance are hd=-2 (4), hd=-1 (2), hd=0 (1,
+ *       hiding 5 and 6 below it), hd=1 (3), and hd=2 (7), yielding [4, 2, 1, 3, 7].</li>
+ *   <li>Input: root = [1]<br>
+ *       Output: [1]<br>
+ *       Explanation: Only root node 1 exists at hd=0, so the top view is [1].</li>
  * </ul>
  *
  * <p>Technique: Horizontal Distance (HD) with Level Order BFS / Depth-Tracked DFS and

@@ -20,10 +20,14 @@ import java.util.Queue;
  * <p>Examples:
  * <pre>
  * Input:  root = [0, 0, null, 0, 0]
- * Output: 1  (install one camera on the left child of root)
+ * Output: 1
+ * Explanation: The tree has 4 nodes: root, root.left, and root.left's two leaf children.
+ *              Placing 1 camera on root.left monitors itself, its parent (root), and both children, covering all nodes.
  *
  * Input:  root = [0, 0, null, 0, null, 0, null, null, 0]
  * Output: 2
+ * Explanation: This is a 5-node chain (root -> left -> left -> left -> right); one camera on a path covers at most 3 nodes.
+ *              Placing cameras at the 2nd node (covering nodes 1-3) and 4th node (covering nodes 3-5) monitors all 5 nodes.
  * </pre>
  * </p>
  *

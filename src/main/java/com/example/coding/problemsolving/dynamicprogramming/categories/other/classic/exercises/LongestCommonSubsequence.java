@@ -16,8 +16,12 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.cl
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: text1 = "abcde", text2 = "ace" -&gt; Output: 3 ("ace")</li>
- *   <li>Input: text1 = "abc", text2 = "def" -&gt; Output: 0</li>
+ *   <li>Input: text1 = "abcde", text2 = "ace"<br>
+ *       Output: 3<br>
+ *       Explanation: Matching characters at indices (0, 0) 'a', (2, 1) 'c', and (4, 2) 'e' form the longest common subsequence "ace" of length 3.</li>
+ *   <li>Input: text1 = "abc", text2 = "def"<br>
+ *       Output: 0<br>
+ *       Explanation: The strings share no common characters, so the longest common subsequence has length 0.</li>
  * </ul>
  *
  * <p>Technique: 2D Dynamic Programming on two strings

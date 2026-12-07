@@ -14,8 +14,14 @@ package com.example.coding.datastructures.hashtable.exercises;
  *
  * <p>Examples:
  * <pre>
- * Input: n = 2 -> Output: 2  (1+1, 2)
- * Input: n = 3 -> Output: 3  (1+1+1, 1+2, 2+1)
+ * Input: n = 2
+ * Output: 2
+ * Explanation: There are 2 ways to climb 2 steps: (1 + 1) and (2).
+ *
+ * Input: n = 3
+ * Output: 3
+ * Explanation: There are 3 ways to climb 3 steps: (1 + 1 + 1), (1 + 2), and (2 + 1),
+ * matching ways(2) + ways(1) = 2 + 1 = 3.
  * </pre>
  *
  * <p>Technique: 9. HashMap as Cache (HashTable.md).

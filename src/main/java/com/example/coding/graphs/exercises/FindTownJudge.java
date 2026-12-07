@@ -23,10 +23,17 @@ package com.example.coding.graphs.exercises;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: n = 2, trust = [[1,2]] -&gt; Output: 2</li>
- *   <li>Input: n = 3, trust = [[1,3],[2,3],[3,1]] -&gt; Output: -1</li>
- * </ul>
+ * <pre>
+ * Input: n = 2, trust = [[1,2]]
+ * Output: 2
+ * Explanation: Person 2 trusts nobody (out-degree 0) and is trusted by everyone else
+ * (person 1, in-degree 1 = n - 1), so person 2 is the judge.
+ *
+ * Input: n = 3, trust = [[1,3],[2,3],[3,1]]
+ * Output: -1
+ * Explanation: Person 3 is trusted by both 1 and 2, but trusts person 1 ([3,1], out-degree 1),
+ * while 1 and 2 each trust 3, so nobody satisfies both conditions.
+ * </pre>
  *
  * <p>Technique: Edge List representation and in-degree / out-degree counting in a directed graph.
  * (Graphs.md: "# Representation")

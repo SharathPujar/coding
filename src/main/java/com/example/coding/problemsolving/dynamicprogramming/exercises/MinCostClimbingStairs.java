@@ -18,10 +18,17 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: cost = [10, 15, 20] -&gt; Output: 15</li>
- *   <li>Input: cost = [1, 100, 1, 1, 1, 100, 1, 1, 100, 1] -&gt; Output: 6</li>
- * </ul>
+ * <pre>
+ * Input: cost = [10, 15, 20]
+ * Output: 15
+ * Explanation: Starting at index 1 (cost 15) and jumping 2 steps directly reaches the top
+ * (index 3) for total cost 15, beating starting at index 0 (10 + 15 = 25 or 10 + 20 = 30).
+ *
+ * Input: cost = [1, 100, 1, 1, 1, 100, 1, 1, 100, 1]
+ * Output: 6
+ * Explanation: Stepping on indices 0 -> 2 -> 4 -> 6 -> 7 -> 9 -> top skips every 100-cost
+ * step with jumps of 1 or 2, paying 1 + 1 + 1 + 1 + 1 + 1 = 6.
+ * </pre>
  *
  * <p>Technique: Optimization problems (determining the minimum solution) — see
  * {@code DynamicProgramming.md} section "Categories -&gt; Optimization problems".

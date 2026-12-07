@@ -21,6 +21,7 @@ import java.util.Arrays;
  * <pre>
  * Input: matrix = [[1, 2], [3, 4]], queries = [[0, 0, 0, 0], [0, 0, 1, 1], [1, 0, 1, 1]]
  * Output: [1, 10, 7]
+ * Explanation: Submatrix sums are matrix[0][0] = 1 for [0,0,0,0], all 4 cells (1+2+3+4) = 10 for [0,0,1,1], and bottom row (3+4) = 7 for [1,0,1,1].
  * </pre>
  *
  * <p>Technique: 2D Prefix Sum with inclusion-exclusion

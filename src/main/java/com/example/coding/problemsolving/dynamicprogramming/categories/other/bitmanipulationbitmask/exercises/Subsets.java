@@ -21,11 +21,16 @@ import java.util.List;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: {@code nums = [1, 2, 3]} -&gt; Output:
- *       {@code [[], [1], [2], [1, 2], [3], [1, 3], [2, 3], [1, 2, 3]]}</li>
- *   <li>Input: {@code nums = [0]} -&gt; Output: {@code [[], [0]]}</li>
- * </ul>
+ * <pre>
+ * Input: nums = [1, 2, 3]
+ * Output: [[], [1], [2], [1, 2], [3], [1, 3], [2, 3], [1, 2, 3]]
+ * Explanation: Bitmasks 000 (0) through 111 (7) enumerate all 2^3 = 8 subsets by
+ *              including nums[i] when bit i is set (e.g., 000 -> [], 011 -> [1, 2], 111 -> [1, 2, 3]).
+ *
+ * Input: nums = [0]
+ * Output: [[], [0]]
+ * Explanation: Bitmasks 0 (bit 0 unset -> []) and 1 (bit 0 set -> [0]) enumerate all 2^1 = 2 subsets.
+ * </pre>
  *
  * <p>Technique practised: Representing and enumerating subsets using a binary Bit Mask
  * from {@code 0} to {@code (1 << n) - 1}

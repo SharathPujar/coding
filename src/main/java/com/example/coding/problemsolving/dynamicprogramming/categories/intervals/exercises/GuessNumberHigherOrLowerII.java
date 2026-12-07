@@ -18,8 +18,15 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.interval
  *
  * <p>Examples:
  * <pre>
- * Input: n = 10 -> Output: 16
- * Input: n = 1  -> Output: 0
+ * Input: n = 10
+ * Output: 16
+ * Explanation: Start by guessing 7 ($7). If lower ([1..6]), guess 3 ($3) then 5 ($5) at worst;
+ *   if higher ([8..10]), guess 9 ($9), which identifies 8 or 10. Worst-case cost is
+ *   7 + max(3 + 5, 9) = 7 + 9 = $16.
+ *
+ * Input: n = 1
+ * Output: 0
+ * Explanation: Only 1 is possible, so guessing 1 wins immediately with $0 paid.
  * </pre>
  *
  * <p>Technique: Non-Merging Intervals — Pivot Minimax (trying every guess {@code k} in

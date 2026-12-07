@@ -17,9 +17,14 @@ package com.example.coding.graphs.datastructures.trees.exercises;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: root = [3, 4, 5, 1, 2], subRoot = [4, 1, 2] -&gt; Output: true</li>
- *   <li>Input: root = [3, 4, 5, 1, 2, null, null, null, null, 0], subRoot = [4, 1, 2] -&gt;
- *       Output: false</li>
+ *   <li>Input: root = [3, 4, 5, 1, 2], subRoot = [4, 1, 2]<br>
+ *       Output: true<br>
+ *       Explanation: The subtree rooted at node 4 in root has children 1 and 2 (both leaves),
+ *       matching subRoot [4, 1, 2] identically in values and structure.</li>
+ *   <li>Input: root = [3, 4, 5, 1, 2, null, null, null, null, 0], subRoot = [4, 1, 2]<br>
+ *       Output: false<br>
+ *       Explanation: Node 4 in root has descendant 0 under node 2, whereas node 2 in subRoot is a
+ *       leaf; since a subtree must include all descendants, no exact match exists.</li>
  * </ul>
  *
  * <p>Technique: Structural Tree Comparison Recursion (extending Same Tree check across candidate

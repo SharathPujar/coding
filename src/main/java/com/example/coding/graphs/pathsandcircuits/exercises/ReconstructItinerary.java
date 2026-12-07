@@ -27,9 +27,14 @@ import java.util.List;
  * <pre>
  * Input:  tickets = [["MUC","LHR"],["JFK","MUC"],["SFO","SJC"],["LHR","SFO"]]
  * Output: ["JFK","MUC","LHR","SFO","SJC"]
+ * Explanation: Starting at "JFK", each airport has at most one outgoing ticket, forcing
+ *              the unique chain "JFK" -> "MUC" -> "LHR" -> "SFO" -> "SJC" using all 4 tickets.
  *
  * Input:  tickets = [["JFK","SFO"],["JFK","ATL"],["SFO","ATL"],["ATL","JFK"],["ATL","SFO"]]
  * Output: ["JFK","ATL","JFK","SFO","ATL","SFO"]
+ * Explanation: Valid 5-ticket routes include ["JFK","ATL","JFK","SFO","ATL","SFO"],
+ *              ["JFK","ATL","SFO","ATL","JFK","SFO"], and ["JFK","SFO","ATL","JFK","ATL","SFO"].
+ *              Choosing "ATL" over "SFO" at JFK and then "JFK" over "SFO" at ATL gives the lexically smallest one.
  * </pre>
  *
  * <p>Technique practised: Directed Eulerian Path using Hierholzer's algorithm with a min-heap /

@@ -21,8 +21,19 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code a = [[true, false], [false, true]], b = [[false, true], [true, false]]} -&gt; {@code [[false, true], [true, false]]}</li>
- *   <li>{@code a = [[true, true], [false, false]], b = [[true, false], [false, true]]} -&gt; {@code [[true, true], [false, false]]}</li>
+ *   <li>
+ *     Input: {@code a = [[true, false], [false, true]], b = [[false, true], [true, false]]}<br>
+ *     Output: {@code [[false, true], [true, false]]}<br>
+ *     Explanation: {@code a} is the 2x2 identity matrix, so row 0 selects row 0 of {@code b}
+ *     ({@code [false, true]}) and row 1 selects row 1 of {@code b} ({@code [true, false]}).
+ *   </li>
+ *   <li>
+ *     Input: {@code a = [[true, true], [false, false]], b = [[true, false], [false, true]]}<br>
+ *     Output: {@code [[true, true], [false, false]]}<br>
+ *     Explanation: Row 0 of {@code a} ({@code [true, true]}) ORs rows 0 and 1 of {@code b}
+ *     ({@code [true, false] | [false, true] = [true, true]}), while row 1 ({@code [false, false]})
+ *     selects no rows of {@code b}, producing {@code [false, false]}.
+ *   </li>
  * </ul>
  *
  * <p>Technique practised: <b>Four Russians Method</b> (Optimizations.md, Section 11).

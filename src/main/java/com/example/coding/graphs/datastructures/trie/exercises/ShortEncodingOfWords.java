@@ -20,10 +20,13 @@ package com.example.coding.graphs.datastructures.trie.exercises;
  * <p>Examples:
  * <pre>
  * words = ["time", "me", "bell"]
- * Output: 10  (encoded as "time#bell#", since "me" is a suffix of "time")
+ * Output: 10
+ * Explanation: "me" is a suffix of "time", so "time#bell#" (length 10) encodes all three words
+ *   using indices [0, 2, 5].
  *
  * words = ["t"]
- * Output: 2   (encoded as "t#")
+ * Output: 2
+ * Explanation: Only one word exists, so the shortest encoding is "t#" (length 2, indices = [0]).
  * </pre>
  *
  * <p>Technique: Reversed-Word Trie Leaf Compression (Trie.md - Usages: Data Compression).

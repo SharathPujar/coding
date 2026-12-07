@@ -17,10 +17,15 @@ package com.example.coding.datastructures.stacks.monotonicdeque.exercises;
  * <p>Examples:
  * <pre>
  * Input:  nums = [10, 2, -10, 5, 20], k = 2
- * Output: 37  (subsequence [10, 2, 5, 20])
+ * Output: 37
+ * Explanation: Pick indices [0, 1, 3, 4] ([10, 2, 5, 20]), skipping -10 at index 2 since
+ *              3 - 1 = 2 <= k. Consecutive index gaps are 1, 2, 1 (all <= 2), giving
+ *              dp = [10, 12, 2, 17, 37] and sum 10 + 2 + 5 + 20 = 37.
  *
  * Input:  nums = [-1, -2, -3], k = 1
- * Output: -1  (subsequence [-1])
+ * Output: -1
+ * Explanation: The subsequence must be non-empty and every element is negative, so adding
+ *              any other element lowers the sum. Picking only index 0 ([-1]) gives -1.
  * </pre>
  *
  * <p>Technique: Monotonic Deque with Dynamic Programming — "with Dynamic Programming" section of

@@ -20,9 +20,14 @@ import java.util.Arrays;
  * <pre>
  * Input: temperatures = [73, 74, 75, 71, 69, 72, 76, 73]
  * Output: [1, 1, 4, 2, 1, 1, 0, 0]
+ * Explanation: Next warmer days by index: 0(73)->1(74) = 1, 1(74)->2(75) = 1,
+ *              2(75)->6(76) = 4, 3(71)->5(72) = 2, 4(69)->5(72) = 1, 5(72)->6(76) = 1;
+ *              indices 6(76) and 7(73) have no warmer future day, so 0.
  *
  * Input: temperatures = [30, 40, 50, 60]
  * Output: [1, 1, 1, 0]
+ * Explanation: Each day at indices 0, 1, 2 is immediately followed by a warmer day (wait 1);
+ *              index 3 (60) has no future day, so 0.
  * </pre>
  *
  * <p>Technique: Monotonic Decreasing Stack — finding the Next Greater Element

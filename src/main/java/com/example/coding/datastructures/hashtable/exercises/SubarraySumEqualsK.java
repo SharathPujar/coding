@@ -15,8 +15,15 @@ package com.example.coding.datastructures.hashtable.exercises;
  *
  * <p>Examples:
  * <pre>
- * Input: nums = [1, 1, 1], k = 2 -> Output: 2
- * Input: nums = [1, 2, 3], k = 3 -> Output: 2
+ * Input: nums = [1, 1, 1], k = 2
+ * Output: 2
+ * Explanation: Two contiguous subarrays sum to 2: [1, 1] at indices 0..1 and [1, 1] at
+ * indices 1..2 (prefix sums: 0, 1, 2, 3).
+ *
+ * Input: nums = [1, 2, 3], k = 3
+ * Output: 2
+ * Explanation: Two contiguous subarrays sum to 3: [1, 2] (indices 0..1) and [3] (index 2)
+ * (prefix sums: 0, 1, 3, 6).
  * </pre>
  *
  * <p>Technique: 3. Prefix Sum + HashMap (HashTable.md).

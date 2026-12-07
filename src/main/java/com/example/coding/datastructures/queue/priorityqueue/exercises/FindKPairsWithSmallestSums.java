@@ -22,8 +22,15 @@ import java.util.PriorityQueue;
  *
  * <p>Examples:
  * <pre>
- * Input: nums1 = [1, 7, 11], nums2 = [2, 4, 6], k = 3 -> Output: [[1, 2], [1, 4], [1, 6]]
- * Input: nums1 = [1, 1, 2], nums2 = [1, 2, 3], k = 2 -> Output: [[1, 1], [1, 1]]
+ * Input: nums1 = [1, 7, 11], nums2 = [2, 4, 6], k = 3
+ * Output: [[1, 2], [1, 4], [1, 6]]
+ * Explanation: Pair sums starting from the smallest are 1+2=3, 1+4=5, 1+6=7, while the next
+ * smallest is 7+2=9, so the first 3 pairs are [1, 2], [1, 4], [1, 6].
+ *
+ * Input: nums1 = [1, 1, 2], nums2 = [1, 2, 3], k = 2
+ * Output: [[1, 1], [1, 1]]
+ * Explanation: Both nums1[0]=1 and nums1[1]=1 pair with nums2[0]=1 for the minimum sum
+ * 1+1=2 (next smallest sums are 3), yielding [[1, 1], [1, 1]].
  * </pre>
  *
  * <p>Technique: Merge K sorted (PriorityQueue.md &rarr; Patterns &rarr; Merge K sorted) using a

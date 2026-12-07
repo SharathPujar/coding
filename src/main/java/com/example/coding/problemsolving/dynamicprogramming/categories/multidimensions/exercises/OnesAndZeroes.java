@@ -18,9 +18,13 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.multidim
  * <pre>
  * Input: strs = ["10", "0001", "111001", "1", "0"], m = 5, n = 3
  * Output: 4 (subset {"10", "0001", "1", "0"})
+ * Explanation: Counts (zeros, ones) are "10": (1,1), "0001": (3,1), "111001": (2,4), "1": (0,1), "0": (1,0).
+ *              "111001" exceeds n = 3 ones, while the remaining 4 strings use 5 <= 5 zeros and 3 <= 3 ones.
  *
  * Input: strs = ["10", "0", "1"], m = 1, n = 1
  * Output: 2 (subset {"0", "1"})
+ * Explanation: Picking "0" (1, 0) and "1" (0, 1) uses 1 zero and 1 one for 2 strings,
+ *              whereas "10" (1, 1) uses the entire budget for only 1 string.
  * </pre>
  *
  * <p>Technique practised: 3D DP / Multi-Constraint 0/1 Knapsack (MultiDimensions.md -

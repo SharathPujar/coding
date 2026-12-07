@@ -26,11 +26,16 @@ package com.example.coding.graphs.flowsandcuts.exercises;
  *   edges = [[0,1,16], [0,2,13], [1,2,10], [1,3,12], [2,1,4],
  *            [2,4,14], [3,2,9], [3,5,20], [4,3,7], [4,5,4]]
  *   Output: 23
+ *   Explanation: Route 12 units along 0 -> 1 -> 3 -> 5, 4 units along 0 -> 2 -> 4 -> 5,
+ *     and 7 units along 0 -> 2 -> 4 -> 3 -> 5 for 12 + 4 + 7 = 23 total flow. This saturates
+ *     the s-t cut ({0, 1, 2, 4}, {3, 5}) with edges [1, 3] (12), [4, 3] (7), and [4, 5] (4).
  *
  * Example 2:
  *   n = 3, source = 0, sink = 2
  *   edges = [[0,1,5], [0,1,3], [1,2,7]]
  *   Output: 7
+ *   Explanation: The two parallel edges from 0 to 1 combine to a capacity of 5 + 3 = 8,
+ *     but the single outgoing link [1, 2] has capacity 7, bottlenecking max flow at min(8, 7) = 7.
  * </pre>
  *
  * <p>Technique: Ford-Fulkerson Algorithm (Edmonds-Karp BFS augmenting paths and residual graph)

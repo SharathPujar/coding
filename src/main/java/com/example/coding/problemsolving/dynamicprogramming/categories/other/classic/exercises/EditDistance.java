@@ -15,8 +15,12 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.cl
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: word1 = "horse", word2 = "ros" -&gt; Output: 3</li>
- *   <li>Input: word1 = "intention", word2 = "execution" -&gt; Output: 5</li>
+ *   <li>Input: word1 = "horse", word2 = "ros"<br>
+ *       Output: 3<br>
+ *       Explanation: Replace 'h' with 'r' ("horse" -&gt; "rorse"), delete 'r' ("rorse" -&gt; "rose"), and delete 'e' ("rose" -&gt; "ros") in 3 operations.</li>
+ *   <li>Input: word1 = "intention", word2 = "execution"<br>
+ *       Output: 5<br>
+ *       Explanation: Keep the trailing "tion" and convert "inten" to "execu" in 5 operations: delete 't' ("inention"), replace 'i'-&gt;'e', 'n'-&gt;'x', 'n'-&gt;'c' ("exection"), and insert 'u' ("execution").</li>
  * </ul>
  *
  * <p>Technique: Two-string alignment DP

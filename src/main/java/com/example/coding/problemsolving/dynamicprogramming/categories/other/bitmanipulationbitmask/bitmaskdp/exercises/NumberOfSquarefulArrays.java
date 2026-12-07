@@ -16,8 +16,15 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.bi
  *
  * <p>Examples:
  * <pre>
- * Input: nums = [1, 17, 8] -> Output: 2  ([1, 8, 17] and [17, 8, 1])
- * Input: nums = [2, 2, 2]  -> Output: 1  ([2, 2, 2])
+ * Input: nums = [1, 17, 8]
+ * Output: 2
+ * Explanation: Pair sums are 1 + 8 = 9 (3^2), 8 + 17 = 25 (5^2), and 1 + 17 = 18
+ *   (not a square), so 8 must be in the middle: [1, 8, 17] and [17, 8, 1].
+ *
+ * Input: nums = [2, 2, 2]
+ * Output: 1
+ * Explanation: Only 1 distinct permutation exists, [2, 2, 2], and both adjacent
+ *   pairs sum to 2 + 2 = 4 (2^2), so it is squareful.
  * </pre>
  *
  * <p>Technique: Pattern B — Subsets plus last element (BitmaskDP.md — Section 4:

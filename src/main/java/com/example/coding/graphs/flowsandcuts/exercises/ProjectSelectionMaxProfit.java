@@ -23,12 +23,16 @@ package com.example.coding.graphs.flowsandcuts.exercises;
  * Example 1:
  *   profits = [10, -4, -3]
  *   dependencies = [[0, 1], [0, 2]]
- *   Output: 3  (select projects {0, 1, 2} for 10 - 4 - 3 = 3)
+ *   Output: 3
+ *   Explanation: Selecting project 0 (+10) requires selecting both prerequisites 1 (-4) and
+ *     2 (-3); picking {0, 1, 2} yields 10 - 4 - 3 = 3, beating the empty set (0).
  *
  * Example 2:
  *   profits = [5, -8, 2]
  *   dependencies = [[0, 1], [2, 1]]
- *   Output: 0  (selecting either 0 or 2 forces selecting 1, making any non-empty valid set negative)
+ *   Output: 0
+ *   Explanation: Both project 0 (+5) and project 2 (+2) require project 1 (-8), so any non-empty
+ *     valid subset loses money ({0, 1}: -3; {2, 1}: -6; {0, 1, 2}: 5 - 8 + 2 = -1). Choosing {} gives 0.
  * </pre>
  *
  * <p>Technique: Minimum Cut reduction (s-t cut closure problem: connect source to profitable

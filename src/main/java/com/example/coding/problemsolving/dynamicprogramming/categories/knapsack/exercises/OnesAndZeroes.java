@@ -18,8 +18,13 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * strs = ["10", "0001", "111001", "1", "0"], m = 5, n = 3 -> 4
- * strs = ["10", "0", "1"], m = 1, n = 1 -> 2
+ * Input: strs = ["10", "0001", "111001", "1", "0"], m = 5, n = 3
+ * Output: 4
+ * Explanation: Subset {"10", "0001", "1", "0"} has size 4 using 5 zeros and 3 ones; "111001" needs 4 ones (> n = 3).
+ *
+ * Input: strs = ["10", "0", "1"], m = 1, n = 1
+ * Output: 2
+ * Explanation: Choosing {"0", "1"} gives 2 strings using 1 zero and 1 one, whereas taking "10" alone leaves no budget for others.
  * </pre>
  *
  * <p>Technique: 0/1 Knapsack with 2D capacity constraints (see {@code Knapsack.md} section

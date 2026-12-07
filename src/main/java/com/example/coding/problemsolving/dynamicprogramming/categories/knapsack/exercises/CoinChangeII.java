@@ -18,8 +18,13 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * amount = 5, coins = [1, 2, 5] -> 4
- * amount = 3, coins = [2] -> 0
+ * Input: amount = 5, coins = [1, 2, 5]
+ * Output: 4
+ * Explanation: The 4 unordered combinations summing to 5 are [5], [2, 2, 1], [2, 1, 1, 1], and [1, 1, 1, 1, 1].
+ *
+ * Input: amount = 3, coins = [2]
+ * Output: 0
+ * Explanation: Only multiples of 2 can be formed using coin 2, so there are 0 ways to make 3.
  * </pre>
  *
  * <p>Technique: Coin Change II (Number of Ways) with coins as the outer loop and ascending

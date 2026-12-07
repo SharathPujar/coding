@@ -21,12 +21,18 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
  * <pre>
  *   Input:  s = "aa", p = "a"
  *   Output: false
+ *   Explanation: Pattern "a" has no '*' and matches only a single 'a' (length 1), so it
+ *     cannot match the entire 2-character string "aa".
  *
  *   Input:  s = "aa", p = "a*"
  *   Output: true
+ *   Explanation: '*' matches zero or more of the preceding 'a'; choosing 2 repetitions of
+ *     'a' covers "aa".
  *
  *   Input:  s = "ab", p = ".*"
  *   Output: true
+ *   Explanation: ".*" matches zero or more of '.' (any character); two occurrences match
+ *     'a' followed by 'b'.
  * </pre>
  *
  * <p>Technique: Template 2 — Two-string prefix DP

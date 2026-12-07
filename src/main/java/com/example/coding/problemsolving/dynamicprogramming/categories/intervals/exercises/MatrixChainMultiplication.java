@@ -18,8 +18,16 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * Input: dimensions = [40, 20, 30, 10, 30] -> Output: 26000
- * Input: dimensions = [10, 30, 5, 60]      -> Output: 4500
+ * Input: dimensions = [40, 20, 30, 10, 30]
+ * Output: 26000
+ * Explanation: With matrices A(40x20), B(20x30), C(30x10), D(10x30), parenthesize as
+ *   (A(BC))D: B*C = 20*30*10 = 6000, A*(BC) = 40*20*10 = 8000, (A(BC))*D = 40*10*30 = 12000,
+ *   totaling 6000 + 8000 + 12000 = 26000.
+ *
+ * Input: dimensions = [10, 30, 5, 60]
+ * Output: 4500
+ * Explanation: With matrices A(10x30), B(30x5), C(5x60), parenthesize as (AB)C:
+ *   A*B = 10*30*5 = 1500, (AB)*C = 10*5*60 = 3000, totaling 1500 + 3000 = 4500.
  * </pre>
  *
  * <p>Technique: Merging Intervals — Split Point {@code k} (partitioning {@code [i..j]} into

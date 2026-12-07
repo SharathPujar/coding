@@ -16,8 +16,14 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * Input: nums = [1, 1, 1, 2, 2, 3], k = 2 -> Output: [1, 2]
- * Input: nums = [1], k = 1                -> Output: [1]
+ * Input: nums = [1, 1, 1, 2, 2, 3], k = 2
+ * Output: [1, 2]
+ * Explanation: Frequencies are 1 -> 3, 2 -> 2, and 3 -> 1; the 2 most frequent elements
+ * are 1 and 2.
+ *
+ * Input: nums = [1], k = 1
+ * Output: [1]
+ * Explanation: Only element 1 is present (frequency 1), so the top 1 element is [1].
  * </pre>
  *
  * <p>Technique: 8. Map + Heap Pattern (HashTable.md).

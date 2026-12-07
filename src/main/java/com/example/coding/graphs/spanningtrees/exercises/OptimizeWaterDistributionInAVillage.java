@@ -26,11 +26,13 @@ package com.example.coding.graphs.spanningtrees.exercises;
  * <pre>
  * Input: n = 3, wells = [1,2,2], pipes = [[1,2,1],[2,3,1]]
  * Output: 3
- * Explanation: Build a well in house 1 (cost 1) and connect houses 1-2 (cost 1) and 2-3 (cost 1).
+ * Explanation: Build a well in house 1 (cost 1) and lay pipes 1-2 (cost 1) and 2-3 (cost 1)
+ *              instead of wells at houses 2 and 3 (cost 2 each), giving total cost 1 + 1 + 1 = 3.
  *
  * Input: n = 2, wells = [1,1], pipes = [[1,2,1],[1,2,2]]
  * Output: 2
- * Explanation: Either build two wells (1+1=2) or one well and one pipe (1+1=2).
+ * Explanation: With virtual node 0, the cheapest edges all have cost 1: either two wells
+ *              (0,1)+(0,2) = 1 + 1 = 2, or one well and pipe [1,2,1] = 1 + 1 = 2 (pipe [1,2,2] costs more).
  * </pre>
  *
  * <p>Technique: Kruskal's Algorithm with a virtual source node (see {@code SpanningTrees.md} ->

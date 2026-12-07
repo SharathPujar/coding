@@ -21,8 +21,12 @@ import java.util.Objects;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: head = [1, 2, 3, 4, 5], k = 2 -> Output: [2, 1, 4, 3, 5]</li>
- *   <li>Input: head = [1, 2, 3, 4, 5], k = 3 -> Output: [3, 2, 1, 4, 5]</li>
+ *   <li>Input: head = [1, 2, 3, 4, 5], k = 2<br>
+ *       Output: [2, 1, 4, 3, 5]<br>
+ *       Explanation: Reverse each full 2-node group ([1, 2] -> [2, 1] and [3, 4] -> [4, 3]); the trailing [5] has fewer than 2 nodes, so it stays unchanged.</li>
+ *   <li>Input: head = [1, 2, 3, 4, 5], k = 3<br>
+ *       Output: [3, 2, 1, 4, 5]<br>
+ *       Explanation: Reverse the first 3-node group [1, 2, 3] -> [3, 2, 1]; the remaining [4, 5] has only 2 nodes (less than k = 3), so it stays in original order.</li>
  * </ul>
  *
  * <p>Technique practised: Reversal Problems — Group-Wise Sublist Reversal with Dummy Node

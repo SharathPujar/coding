@@ -19,9 +19,11 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises;
  * <pre>
  * Input: nums = [1, 7, 3, 6, 5, 6]
  * Output: 3
+ * Explanation: At index 3 (value 6), left sum is 1 + 7 + 3 = 11 and right sum is 5 + 6 = 11; earlier indices do not balance.
  *
  * Input: nums = [1, 2, 3]
  * Output: -1
+ * Explanation: Left/right sum pairs are (0, 5) at index 0, (1, 3) at index 1, and (3, 0) at index 2; none are equal.
  * </pre>
  *
  * <p>Technique: Equilibrium Index via total sum and running left prefix sum

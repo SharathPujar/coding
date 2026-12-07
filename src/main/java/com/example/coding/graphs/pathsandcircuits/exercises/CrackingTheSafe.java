@@ -25,9 +25,15 @@ import java.util.Set;
  * <pre>
  * Input:  n = 1, k = 2
  * Output: "10"  (or "01"; minimum length is 2)
+ * Explanation: With n = 1 and k = 2, the 2^1 = 2 passwords are "0" and "1".
+ *              "10" has length 2 (the minimum k^n + n - 1) and its 1-digit substrings
+ *              at indices 0 and 1 are "1" and "0", covering every password.
  *
  * Input:  n = 2, k = 2
  * Output: "01100"  (contains "01", "11", "10", "00"; minimum length is 5)
+ * Explanation: There are 2^2 = 4 possible 2-digit passwords: "00", "01", "10", "11".
+ *              Starting from "0" and appending "1", "1", "0", "0" forms 4 overlapping
+ *              2-digit windows ("01", "11", "10", "00") in 5 characters (minimum k^n + n - 1).
  * </pre>
  *
  * <p>Technique practised: De Bruijn graph construction and Eulerian Circuit via Hierholzer's

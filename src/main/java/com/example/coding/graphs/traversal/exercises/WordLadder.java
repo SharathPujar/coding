@@ -31,11 +31,13 @@ import java.util.List;
  * <pre>
  * Input: beginWord = "hit", endWord = "cog", wordList = ["hot","dot","dog","lot","log","cog"]
  * Output: 5
- * Explanation: "hit" -> "hot" -> "dot" -> "dog" -> "cog" is 5 words long.
+ * Explanation: Changing one letter per step using wordList gives "hit" -> "hot" -> "dot" ->
+ * "dog" -> "cog" (or via "lot" -> "log"), so the shortest sequence has 5 words.
  *
  * Input: beginWord = "hit", endWord = "cog", wordList = ["hot","dot","dog","lot","log"]
  * Output: 0
- * Explanation: "cog" is not in wordList, so no valid transformation sequence exists.
+ * Explanation: Every word after beginWord (including endWord) must be in wordList; since "cog"
+ * is not in wordList, no valid transformation sequence exists.
  * </pre>
  *
  * <p>Technique: Breadth First Search (Traversal.md - "Breadth First Search" / "Applications: shortest path in graphs with unweighted edges").

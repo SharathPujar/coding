@@ -19,9 +19,14 @@ import java.util.Queue;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: preorder = [3, 9, 20, 15, 7], inorder = [9, 3, 15, 20, 7] -&gt;
- *       Output: [3, 9, 20, null, null, 15, 7]</li>
- *   <li>Input: preorder = [-1], inorder = [-1] -&gt; Output: [-1]</li>
+ *   <li>Input: preorder = [3, 9, 20, 15, 7], inorder = [9, 3, 15, 20, 7]<br>
+ *       Output: [3, 9, 20, null, null, 15, 7]<br>
+ *       Explanation: preorder[0] = 3 is the root and splits inorder at index 1 into left [9] and
+ *       right [15, 20, 7]; recursively, 20 splits [15, 20, 7] into left leaf 15 and right leaf 7.</li>
+ *   <li>Input: preorder = [-1], inorder = [-1]<br>
+ *       Output: [-1]<br>
+ *       Explanation: preorder[0] = -1 is the root with empty left and right partitions in inorder,
+ *       producing a single-node tree [-1].</li>
  * </ul>
  *
  * <p>Technique: Preorder and Inorder DFS Traversal (using preorder roots to partition inorder

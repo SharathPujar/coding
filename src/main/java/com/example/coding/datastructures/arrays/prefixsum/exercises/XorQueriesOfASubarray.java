@@ -21,9 +21,11 @@ import java.util.Arrays;
  * <pre>
  * Input: arr = [1, 3, 4, 8], queries = [[0, 1], [1, 2], [0, 3], [3, 3]]
  * Output: [2, 7, 14, 8]
+ * Explanation: Query XORs are 1^3 = 2 for [0, 1], 3^4 = 7 for [1, 2], 1^3^4^8 = 14 for [0, 3], and 8 for [3, 3].
  *
  * Input: arr = [4, 8, 2, 10], queries = [[2, 3], [1, 3], [0, 0], [0, 3]]
  * Output: [8, 0, 4, 4]
+ * Explanation: Query XORs are 2^10 = 8 for [2, 3], 8^2^10 = 0 for [1, 3], 4 for [0, 0], and 4^8^2^10 = 4 for [0, 3].
  * </pre>
  *
  * <p>Technique: Prefix XOR Array — Range XOR Queries

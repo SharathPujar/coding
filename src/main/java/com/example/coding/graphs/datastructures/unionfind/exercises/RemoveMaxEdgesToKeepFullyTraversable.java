@@ -23,10 +23,17 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>{@code n = 4, edges = [[3,1,2],[3,2,3],[1,1,3],[1,2,4],[1,1,2],[2,3,4]]} -&gt; {@code 2}</li>
- *   <li>{@code n = 4, edges = [[3,2,3],[1,1,2],[2,3,4]]} -&gt; {@code -1}</li>
- * </ul>
+ * <pre>
+ * Input: n = 4, edges = [[3,1,2],[3,2,3],[1,1,3],[1,2,4],[1,1,2],[2,3,4]]
+ * Output: 2
+ * Explanation: Keep shared edges [3,1,2] and [3,2,3] (connecting {1,2,3} for both), plus [1,2,4]
+ * for Alice and [2,3,4] for Bob; the remaining 2 edges [1,1,3] and [1,1,2] are redundant.
+ *
+ * Input: n = 4, edges = [[3,2,3],[1,1,2],[2,3,4]]
+ * Output: -1
+ * Explanation: Alice cannot reach node 4 (only {1,2,3} is connected) and Bob cannot reach node 1
+ * (only {2,3,4} is connected), so full traversal by both is impossible.
+ * </pre>
  *
  * <p>Technique: Usages &gt; Network Connectivity Problems.
  */

@@ -16,8 +16,12 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.cl
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: m = 3, n = 7 -&gt; Output: 28</li>
- *   <li>Input: m = 3, n = 2 -&gt; Output: 3</li>
+ *   <li>Input: m = 3, n = 7<br>
+ *       Output: 28<br>
+ *       Explanation: Reaching (2, 6) from (0, 0) takes m - 1 = 2 down moves and n - 1 = 6 right moves (8 steps total), giving C(8, 2) = 28 unique paths.</li>
+ *   <li>Input: m = 3, n = 2<br>
+ *       Output: 3<br>
+ *       Explanation: Reaching (2, 1) requires 2 down moves and 1 right move (C(3, 1) = 3 paths): Right-&gt;Down-&gt;Down, Down-&gt;Right-&gt;Down, and Down-&gt;Down-&gt;Right.</li>
  * </ul>
  *
  * <p>Technique: 2D Grid DP / Traversal

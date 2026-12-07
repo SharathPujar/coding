@@ -26,9 +26,11 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises;
  * <pre>
  * Input: customers = "YYNY"
  * Output: 2
+ * Explanation: Penalties for j = 0..4 are [3, 2, 1, 2, 1] (at j=2: 0 'N's before hour 2 plus 1 'Y' at/after hour 2 = 1); earliest minimum is j = 2.
  *
  * Input: customers = "NNNNN"
  * Output: 0
+ * Explanation: With no 'Y' visits, closing at j = 0 incurs 0 penalty, while each later hour adds 1 'N' penalty.
  * </pre>
  *
  * <p>Technique: Prefix/Suffix Penalty Balance + Greedy Minimum Tracking

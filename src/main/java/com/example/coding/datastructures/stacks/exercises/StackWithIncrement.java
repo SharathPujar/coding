@@ -32,11 +32,16 @@ import java.util.Arrays;
  *         operations = ["push", "push", "pop", "push", "push", "push", "increment", "increment", "pop", "pop", "pop", "pop"],
  *         args = [[1], [2], [], [2], [3], [4], [5, 100], [2, 100], [], [], [], []]
  * Output: [2, 103, 202, 201, -1]
+ * Explanation: push(1), push(2) -> [1, 2]; pop() -> 2 ([1]); push(2), push(3) -> [1, 2, 3]; push(4) is ignored (maxSize=3);
+ *              increment(5, 100) updates all 3 -> [101, 102, 103]; increment(2, 100) updates bottom 2 -> [201, 202, 103];
+ *              four pops return 103, 202, 201, and -1 (empty).
  *
  * Input:  maxSize = 4,
  *         operations = ["push", "push", "increment", "increment", "push", "pop", "pop", "pop"],
  *         args = [[5], [10], [0, 50], [1, 7], [20], [], [], []]
  * Output: [20, 10, 12]
+ * Explanation: push(5), push(10) -> [5, 10]; increment(0, 50) affects 0 elements; increment(1, 7) adds 7 to bottom element
+ *              -> [12, 10]; push(20) -> [12, 10, 20]; three pops return 20, 10, and 12.
  * </pre>
  *
  * <p>Technique: Stack design / O(1) auxiliary state tracking (Stacks.md -> Patterns -> Design).

@@ -18,8 +18,18 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: nums = [10, 2, -10, 5, 20], k = 2 -&gt; Output: 37</li>
- *   <li>Input: nums = [-1, -2, -3], k = 1 -&gt; Output: -1</li>
+ *   <li>
+ *     Input: nums = [10, 2, -10, 5, 20], k = 2<br>
+ *     Output: 37<br>
+ *     Explanation: The optimal subsequence is [10, 2, 5, 20] at indices [0, 1, 3, 4] (consecutive
+ *     index gaps are 1, 2, 1, all &lt;= 2), yielding 10 + 2 + 5 + 20 = 37.
+ *   </li>
+ *   <li>
+ *     Input: nums = [-1, -2, -3], k = 1<br>
+ *     Output: -1<br>
+ *     Explanation: All elements are negative and the subsequence must be non-empty, so picking the
+ *     single largest element [-1] at index 0 gives the maximum sum -1.
+ *   </li>
  * </ul>
  *
  * <p>Technique: DP with data structures and tricks (Other.md: "DP with data structures and tricks" -

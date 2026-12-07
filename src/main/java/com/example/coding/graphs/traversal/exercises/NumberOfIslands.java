@@ -23,6 +23,8 @@ package com.example.coding.graphs.traversal.exercises;
  *   ['0','0','0','0','0']
  * ]
  * Output: 1
+ * Explanation: All nine '1' cells across rows 0-2, cols 0-3 connect horizontally or vertically
+ * (e.g., (1,3) connects up to (0,3) and left along row 0 to cols 0-1), forming 1 island.
  *
  * Input: grid = [
  *   ['1','1','0','0','0'],
@@ -31,6 +33,8 @@ package com.example.coding.graphs.traversal.exercises;
  *   ['0','0','0','1','1']
  * ]
  * Output: 3
+ * Explanation: There are 3 separate 4-connected components: the 2x2 block at (0,0)-(1,1),
+ * the single cell at (2,2) (diagonals do not connect), and the pair at (3,3)-(3,4).
  * </pre>
  *
  * <p>Technique: Depth First Search (Traversal.md - "Depth First Search" / "Applications: Connectivity check").

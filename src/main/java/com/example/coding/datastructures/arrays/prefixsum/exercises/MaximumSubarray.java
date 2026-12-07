@@ -17,9 +17,11 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises;
  * <pre>
  * Input: nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]
  * Output: 6
+ * Explanation: Subarray [4, -1, 2, 1] (indices 3..6) achieves the largest sum: 4 - 1 + 2 + 1 = 6.
  *
  * Input: nums = [5, 4, -1, 7, 8]
  * Output: 23
+ * Explanation: Taking the whole array [5, 4, -1, 7, 8] yields 5 + 4 - 1 + 7 + 8 = 23, since keeping -1 connects [5, 4] and [7, 8] for a higher total.
  * </pre>
  *
  * <p>Technique: Kadane's Algorithm (Prefix Sum / Dynamic Programming)

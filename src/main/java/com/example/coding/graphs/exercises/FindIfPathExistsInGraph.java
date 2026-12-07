@@ -18,10 +18,17 @@ package com.example.coding.graphs.exercises;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: n = 3, edges = [[0,1],[1,2],[2,0]], source = 0, destination = 2 -&gt; Output: true</li>
- *   <li>Input: n = 6, edges = [[0,1],[0,2],[3,5],[5,4],[4,3]], source = 0, destination = 5 -&gt; Output: false</li>
- * </ul>
+ * <pre>
+ * Input: n = 3, edges = [[0,1],[1,2],[2,0]], source = 0, destination = 2
+ * Output: true
+ * Explanation: Vertex 0 connects directly to 2 via edge [2,0] (and also via 0 -> 1 -> 2),
+ * so a valid path exists.
+ *
+ * Input: n = 6, edges = [[0,1],[0,2],[3,5],[5,4],[4,3]], source = 0, destination = 5
+ * Output: false
+ * Explanation: The edges form two disconnected components: {0, 1, 2} and {3, 4, 5}.
+ * Since 0 and 5 lie in different components, no path connects them.
+ * </pre>
  *
  * <p>Technique: Undirected Adjacency List representation (adding both (u, v) and (v, u) edges)
  * combined with graph reachability. (Graphs.md: "# Representation")

@@ -27,10 +27,14 @@ import java.util.Objects;
  * operations = ["addWord", "addWord", "addWord", "search", "search", "search", "search"]
  * args       = ["bad",     "dad",     "mad",     "pad",    "bad",    ".ad",    "b.."]
  * Output: [false, true, true, true]
+ * Explanation: After adding "bad", "dad", and "mad", "pad" has no match (false), "bad" matches
+ *   exactly (true), ".ad" matches "bad"/"dad"/"mad" (true), and "b.." matches "bad" (true).
  *
  * operations = ["addWord", "addWord", "search", "search", "search"]
  * args       = ["a",       "ab",      ".",      "..",     "..."]
  * Output: [true, true, false]
+ * Explanation: "." matches the 1-letter word "a" (true), ".." matches the 2-letter word "ab" (true),
+ *   and "..." matches nothing because no 3-letter word was added (false).
  * </pre>
  *
  * <p>Technique: Trie Insertion and Backtracking Search over Edges (Trie.md - Implementation: Node, Insert, Search).

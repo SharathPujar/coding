@@ -19,10 +19,17 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>{@code edges = [[1,2],[1,3],[2,3]]} -&gt; {@code [2,3]}</li>
- *   <li>{@code edges = [[1,2],[2,3],[3,4],[1,4],[1,5]]} -&gt; {@code [1,4]}</li>
- * </ul>
+ * <pre>
+ * Input: edges = [[1,2],[1,3],[2,3]]
+ * Output: [2,3]
+ * Explanation: Edges [1,2] and [1,3] connect {1,2,3}; when [2,3] is processed, 2 and 3 already
+ * share a component, so [2,3] is the redundant edge closing the cycle.
+ *
+ * Input: edges = [[1,2],[2,3],[3,4],[1,4],[1,5]]
+ * Output: [1,4]
+ * Explanation: Edges [1,2], [2,3], and [3,4] connect {1,2,3,4}; [1,4] finds 1 and 4 already
+ * connected (forming cycle 1-2-3-4-1), so [1,4] is returned.
+ * </pre>
  *
  * <p>Technique: Usages &gt; Cycle Detection in Graphs.
  */

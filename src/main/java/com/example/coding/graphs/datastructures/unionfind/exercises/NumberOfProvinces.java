@@ -18,10 +18,16 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>{@code isConnected = [[1,1,0],[1,1,0],[0,0,1]]} -&gt; {@code 2}</li>
- *   <li>{@code isConnected = [[1,0,0],[0,1,0],[0,0,1]]} -&gt; {@code 3}</li>
- * </ul>
+ * <pre>
+ * Input: isConnected = [[1,1,0],[1,1,0],[0,0,1]]
+ * Output: 2
+ * Explanation: isConnected[0][1] = 1 merges cities 0 and 1 into province {0,1}, while city 2 has no
+ * edges to others and forms province {2}, giving 2 provinces.
+ *
+ * Input: isConnected = [[1,0,0],[0,1,0],[0,0,1]]
+ * Output: 3
+ * Explanation: No off-diagonal entry is 1, so cities 0, 1, and 2 remain three isolated provinces.
+ * </pre>
  *
  * <p>Technique: Usages &gt; Connected Components in a Graph.
  */

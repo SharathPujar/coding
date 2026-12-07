@@ -16,9 +16,13 @@ package com.example.coding.datastructures.stacks.monotonicstack.exercises;
  * <pre>
  * Input: height = [0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1]
  * Output: 6
+ * Explanation: Water collects at indices 2 (+1), 4 (+1), 5 (+2), 6 (+1), and 9 (+1)
+ *              (total 1 + 1 + 2 + 1 + 1 = 6 units bounded by taller walls on both sides).
  *
  * Input: height = [4, 2, 0, 3, 2, 5]
  * Output: 9
+ * Explanation: Bounded by heights 4 (index 0) and 5 (index 5), water fills to level 4
+ *              across indices 1..4: (4-2) + (4-0) + (4-3) + (4-2) = 2 + 4 + 1 + 2 = 9.
  * </pre>
  *
  * <p>Technique: Monotonic Decreasing Stack — track valley boundaries and accumulate trapped water

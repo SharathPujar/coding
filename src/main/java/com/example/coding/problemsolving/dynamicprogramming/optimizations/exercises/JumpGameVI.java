@@ -18,8 +18,18 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code nums = [1, -1, -2, 4, -7, 3], k = 2} -&gt; {@code 7} (1 + (-1) + 4 + 3)</li>
- *   <li>{@code nums = [10, -5, -2, 4, 0, 3], k = 3} -&gt; {@code 17} (10 + 4 + 3)</li>
+ *   <li>
+ *     Input: {@code nums = [1, -1, -2, 4, -7, 3], k = 2}<br>
+ *     Output: {@code 7}<br>
+ *     Explanation: Jump along indices {@code 0 -> 1 -> 3 -> 5} (steps 1, 2, 2 &lt;= 2),
+ *     collecting {@code 1 + (-1) + 4 + 3 = 7}.
+ *   </li>
+ *   <li>
+ *     Input: {@code nums = [10, -5, -2, 4, 0, 3], k = 3}<br>
+ *     Output: {@code 17}<br>
+ *     Explanation: Jump along indices {@code 0 -> 3 -> 5} (steps 3 and 2 &lt;= 3),
+ *     collecting {@code 10 + 4 + 3 = 17}.
+ *   </li>
  * </ul>
  *
  * <p>Technique practised: <b>Sliding Window Optimization</b> (Optimizations.md, Section 8).

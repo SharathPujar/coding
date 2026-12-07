@@ -18,9 +18,11 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises;
  * <pre>
  * Input: nums = [1, -2, 3, -2]
  * Output: 3
+ * Explanation: The non-wrapping subarray [3] (index 2) sums to 3; wrapping subarrays include a -2 and at best yield totalSum - minSubarray = 0 - (-2) = 2.
  *
  * Input: nums = [5, -3, 5]
  * Output: 10
+ * Explanation: Wrapping from index 2 to index 0 gives [5, 5] with sum 5 + 5 = 10 (equivalently totalSum 7 - minSubarray (-3) = 10).
  * </pre>
  *
  * <p>Technique: Kadane's Algorithm + Total Prefix Sum complement ({@code totalSum - minSubarray})

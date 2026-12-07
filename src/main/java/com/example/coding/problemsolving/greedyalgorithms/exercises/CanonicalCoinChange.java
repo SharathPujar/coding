@@ -21,8 +21,18 @@ package com.example.coding.problemsolving.greedyalgorithms.exercises;
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code coins = [1, 5, 10, 20], amount = 36} -&gt; {@code 4} (20 + 10 + 5 + 1)</li>
- *   <li>{@code coins = [25, 10, 5, 1], amount = 63} -&gt; {@code 6} (25 + 25 + 10 + 1 + 1 + 1)</li>
+ *   <li>
+ *       Input: {@code coins = [1, 5, 10, 20]}, {@code amount = 36}<br>
+ *       Output: {@code 4}<br>
+ *       Explanation: Sort descending {@code [20, 10, 5, 1]}. Greedily take {@code 20} (rem 16),
+ *       {@code 10} (rem 6), {@code 5} (rem 1), and {@code 1} (rem 0), using 4 coins total.
+ *   </li>
+ *   <li>
+ *       Input: {@code coins = [25, 10, 5, 1]}, {@code amount = 63}<br>
+ *       Output: {@code 6}<br>
+ *       Explanation: Take two {@code 25}s (63 -&gt; 38 -&gt; 13), one {@code 10} (13 -&gt; 3,
+ *       skipping {@code 5}), and three {@code 1}s (3 -&gt; 0), giving 2 + 1 + 3 = 6 coins.
+ *   </li>
  * </ul>
  *
  * <p>Technique: Greedy Largest-Denomination Selection — "Example 2: The Coin Change Problem

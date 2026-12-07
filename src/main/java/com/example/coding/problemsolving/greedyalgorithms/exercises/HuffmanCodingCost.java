@@ -23,8 +23,18 @@ package com.example.coding.problemsolving.greedyalgorithms.exercises;
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code frequencies = [5, 9, 12, 13, 16, 45]} -&gt; {@code 224}</li>
- *   <li>{@code frequencies = [10, 20, 30]} -&gt; {@code 90} (code lengths 2, 2, 1)</li>
+ *   <li>
+ *       Input: {@code frequencies = [5, 9, 12, 13, 16, 45]}<br>
+ *       Output: {@code 224}<br>
+ *       Explanation: Repeatedly merge the two smallest nodes: 5+9=14, 12+13=25, 14+16=30, 25+30=55,
+ *       and 45+55=100. Summing the internal node weights gives 14 + 25 + 30 + 55 + 100 = 224 bits.
+ *   </li>
+ *   <li>
+ *       Input: {@code frequencies = [10, 20, 30]}<br>
+ *       Output: {@code 90}<br>
+ *       Explanation: Merge 10+20=30 (cost 30), then merge 30+30=60 (cost 60), for a total cost of
+ *       30 + 60 = 90 (code lengths 2, 2, and 1: {@code 10*2 + 20*2 + 30*1 = 90}).
+ *   </li>
  * </ul>
  *
  * <p>Technique: Huffman Tree / Min-Heap Greedy Merging — "3. Encoding &amp; Compression" in

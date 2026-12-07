@@ -17,8 +17,15 @@ import java.util.PriorityQueue;
  *
  * <p>Examples:
  * <pre>
- * Input: intervals = [[0, 30], [5, 10], [15, 20]] -> Output: 2
- * Input: intervals = [[7, 10], [2, 4]] -> Output: 1
+ * Input: intervals = [[0, 30], [5, 10], [15, 20]]
+ * Output: 2
+ * Explanation: [0, 30] uses room 1; [5, 10] overlaps so it needs room 2; [15, 20] starts after
+ * [5, 10] ends at 10 and reuses room 2, requiring 2 rooms total.
+ *
+ * Input: intervals = [[7, 10], [2, 4]]
+ * Output: 1
+ * Explanation: Sorted by start time, [2, 4] finishes at 4 before [7, 10] starts at 7, so both
+ * meetings share 1 room.
  * </pre>
  *
  * <p>Technique: Minimum Number (PriorityQueue.md &rarr; Patterns &rarr; Minimum Number) by sorting

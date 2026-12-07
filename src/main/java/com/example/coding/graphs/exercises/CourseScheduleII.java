@@ -21,10 +21,17 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: numCourses = 2, prerequisites = [[1,0]] -&gt; Output: [0,1]</li>
- *   <li>Input: numCourses = 2, prerequisites = [[1,0],[0,1]] -&gt; Output: []</li>
- * </ul>
+ * <pre>
+ * Input: numCourses = 2, prerequisites = [[1,0]]
+ * Output: [0,1]
+ * Explanation: Course 0 has in-degree 0 and must be taken before course 1 (prerequisite [1,0]),
+ * giving the unique valid ordering [0, 1].
+ *
+ * Input: numCourses = 2, prerequisites = [[1,0],[0,1]]
+ * Output: []
+ * Explanation: Courses 0 and 1 mutually depend on each other (cycle 0 -> 1 -> 0), so no valid
+ * topological ordering exists and an empty array is returned.
+ * </pre>
  *
  * <p>Technique: Topological Sort in a Directed Acyclic Graph (Kahn's BFS or DFS post-order).
  * (Graphs.md: "# Directed Graphs")

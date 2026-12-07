@@ -23,9 +23,13 @@ import java.util.Objects;
  * <pre>
  * words = ["abcd", "dcba", "lls", "s", "sssll"]
  * Output: [[0, 1], [1, 0], [2, 4], [3, 2]]
+ * Explanation: The concatenations "abcd"+"dcba" ("abcddcba"), "dcba"+"abcd" ("dcbaabcd"),
+ *   "lls"+"sssll" ("llssssll"), and "s"+"lls" ("slls") are all palindromes.
  *
  * words = ["bat", "tab", "cat"]
  * Output: [[0, 1], [1, 0]]
+ * Explanation: Only "bat"+"tab" ("battab") and "tab"+"bat" ("tabbat") form palindromes;
+ *   "cat" forms no palindrome with any other word.
  * </pre>
  *
  * <p>Technique: Reversed-Word Trie with Palindrome Suffix Metadata (Trie.md - Usages: Palindrome Pair Detection).

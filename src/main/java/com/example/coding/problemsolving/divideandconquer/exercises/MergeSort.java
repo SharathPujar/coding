@@ -17,8 +17,15 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: {@code nums = [5, 2, 3, 1]} -> Output: {@code [1, 2, 3, 5]}</li>
- *   <li>Input: {@code nums = [5, 1, 1, 2, 0, 0]} -> Output: {@code [0, 0, 1, 1, 2, 5]}</li>
+ *   <li>Input: {@code nums = [5, 2, 3, 1]}<br>
+ *       Output: {@code [1, 2, 3, 5]}<br>
+ *       Explanation: Splitting into {@code [5, 2]} and {@code [3, 1]} and recursively sorting yields
+ *       {@code [2, 5]} and {@code [1, 3]}; merging those two sorted halves gives {@code [1, 2, 3, 5]}.</li>
+ *   <li>Input: {@code nums = [5, 1, 1, 2, 0, 0]}<br>
+ *       Output: {@code [0, 0, 1, 1, 2, 5]}<br>
+ *       Explanation: Splitting into {@code [5, 1, 1]} and {@code [2, 0, 0]} and recursively sorting
+ *       yields {@code [1, 1, 5]} and {@code [0, 0, 2]}; merging them preserves duplicates and produces
+ *       {@code [0, 0, 1, 1, 2, 5]}.</li>
  * </ul>
  *
  * <p>Technique practised: Merge Sort — recursively divide the array into two halves,

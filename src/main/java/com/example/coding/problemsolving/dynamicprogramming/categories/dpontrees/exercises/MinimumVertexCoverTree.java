@@ -18,10 +18,13 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.dpontree
  * <p>Examples:
  * <pre>
  * Input:  n = 4, edges = [[0, 1], [1, 2], [2, 3]]
- * Output: 2  (for example, {1, 2})
+ * Output: 2
+ * Explanation: This is a path 0 - 1 - 2 - 3 with 3 edges; no single vertex touches all 3 edges.
+ *              Selecting {1, 2} (or {0, 2} / {1, 3}) covers every edge [0,1], [1,2], and [2,3] with minimum size 2.
  *
  * Input:  n = 5, edges = [[0, 1], [0, 2], [0, 3], [0, 4]]
- * Output: 1  ({0})
+ * Output: 1
+ * Explanation: Node 0 is the center of a star graph and an endpoint of every edge [0,1], [0,2], [0,3], [0,4], so {0} covers all edges.
  * </pre>
  * </p>
  *

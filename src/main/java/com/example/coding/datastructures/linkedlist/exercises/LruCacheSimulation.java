@@ -31,8 +31,9 @@ import java.util.Objects;
  * <p>Example:
  * <ul>
  *   <li>Input: capacity = 2, ops = ["put","put","get","put","get","put","get","get","get"],
- *       args = [[1,1],[2,2],[1],[3,3],[2],[4,4],[1],[3],[4]]
- *       -> Output: [null, null, 1, null, -1, null, -1, 3, 4]</li>
+ *       args = [[1,1],[2,2],[1],[3,3],[2],[4,4],[1],[3],[4]]<br>
+ *       Output: [null, null, 1, null, -1, null, -1, 3, 4]<br>
+ *       Explanation: put(1,1) and put(2,2) fill cache {1, 2}; get(1) returns 1 and makes 2 LRU, so put(3,3) evicts 2 (get(2) -> -1). Next, put(4,4) evicts 1 (get(1) -> -1), leaving {3, 4} (get(3) -> 3, get(4) -> 4).</li>
  * </ul>
  *
  * <p>Technique practised: Design — Doubly Linked List + HashMap for O(1) Eviction &amp; Recency

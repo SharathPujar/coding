@@ -17,11 +17,25 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.ma
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>k = 1, n = 2 -&gt; 2</li>
- *   <li>k = 2, n = 6 -&gt; 3</li>
- *   <li>k = 3, n = 14 -&gt; 4</li>
- * </ul>
+ * <pre>
+ * Input: k = 1, n = 2
+ * Output: 2
+ * Explanation: With 1 egg, test sequentially from floor 1 to floor 2: drop at floor 1
+ * (if it breaks, f = 0; otherwise drop at floor 2 to distinguish f = 1 vs f = 2),
+ * requiring 2 moves in the worst case.
+ *
+ * Input: k = 2, n = 6
+ * Output: 3
+ * Explanation: Drop the first egg at floor 3: if it breaks, 1 egg tests floors 1..2 in at
+ * most 2 moves; if it survives, drop the second at floor 5 to resolve floors 4..6 in
+ * 2 more moves. Worst case = 3 moves (dp[3][2] = dp[2][1] + dp[2][2] + 1 = 2 + 3 + 1 = 6).
+ *
+ * Input: k = 3, n = 14
+ * Output: 4
+ * Explanation: With 3 moves, at most dp[3][3] = 7 floors can be covered; with 4 moves,
+ * drop at floor 7 so a break leaves 2 eggs and 3 moves for floors 1..6 (dp[3][2] = 6)
+ * and survival leaves 3 eggs and 3 moves for floors 8..14 (dp[3][3] = 7): 6 + 7 + 1 = 14.
+ * </pre>
  *
  * <p>Technique: Mathematical Dynamic Programming (moves-by-eggs recurrence
  * {@code dp[m][k] = dp[m-1][k-1] + dp[m-1][k] + 1}) or DP with binary search

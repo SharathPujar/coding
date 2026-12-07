@@ -17,9 +17,12 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.digitsco
  * <pre>
  * Input: d = 1, low = 1, high = 13
  * Output: 6
+ * Explanation: Digit 1 appears in 1 (1), 10 (1), 11 (2), 12 (1), and 13 (1), totaling 6.
  *
  * Input: d = 3, low = 100, high = 250
  * Output: 35
+ * Explanation: Digit 3 appears 0 times in the hundreds place, 20 times in the tens place
+ * (130..139 and 230..239), and 15 times in the units place (103..193 and 203..243), totaling 35.
  * </pre>
  *
  * <p>Technique practised: Generalized digit-occurrence counting across a range {@code [low, high]}

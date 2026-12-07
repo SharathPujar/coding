@@ -18,8 +18,15 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * Input:  nums = [2, 0, 2, 1, 1, 0] -> Output: [0, 0, 1, 1, 2, 2]
- * Input:  nums = [2, 0, 1]          -> Output: [0, 1, 2]
+ * Input:       nums = [2, 0, 2, 1, 1, 0]
+ * Output:      [0, 0, 1, 1, 2, 2]
+ * Explanation: Partitioning groups the two 0s (indices 1, 5) at the front, the two 1s
+ *              (indices 3, 4) in the middle, and the two 2s (indices 0, 2) at the end.
+ *
+ * Input:       nums = [2, 0, 1]
+ * Output:      [0, 1, 2]
+ * Explanation: Swapping 2 (idx 0) with 0 (idx 1) gives [0, 2, 1], then swapping 2 (idx 1)
+ *              with 1 (idx 2) yields [0, 1, 2].
  * </pre>
  *
  * <p>Technique practised: Split &amp; Merge of an array/Divide and Conquer — Partitioning an Array

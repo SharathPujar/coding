@@ -17,9 +17,24 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code "12"} -&gt; {@code 2} ("AB" (1, 2) or "L" (12))</li>
- *   <li>{@code "226"} -&gt; {@code 3} ("BZ" (2, 26), "VF" (22, 6), "BBF" (2, 2, 6))</li>
- *   <li>{@code "06"} -&gt; {@code 0} (leading zero is invalid)</li>
+ *   <li>
+ *     Input: {@code s = "12"}<br>
+ *     Output: {@code 2}<br>
+ *     Explanation: {@code "12"} can be split into {@code "1, 2"} ({@code "AB"}) or taken together
+ *     as {@code "12"} ({@code "L"}), yielding 2 valid decodings.
+ *   </li>
+ *   <li>
+ *     Input: {@code s = "226"}<br>
+ *     Output: {@code 3}<br>
+ *     Explanation: {@code "226"} can be decoded in 3 ways: {@code "2, 2, 6"} ({@code "BBF"}),
+ *     {@code "22, 6"} ({@code "VF"}), and {@code "2, 26"} ({@code "BZ"}).
+ *   </li>
+ *   <li>
+ *     Input: {@code s = "06"}<br>
+ *     Output: {@code 0}<br>
+ *     Explanation: {@code '0'} has no single-digit letter mapping and {@code "06"} is not a valid
+ *     two-digit code (10..26), so no valid decoding exists.
+ *   </li>
  * </ul>
  *
  * <p>Technique practised: <b>Memoization</b> (Optimizations.md, Section 1).

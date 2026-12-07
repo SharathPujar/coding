@@ -15,11 +15,17 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: {@code nums = [4, 3, 2, 3, 5, 2, 1], k = 4} -&gt; Output: {@code true}
- *       ({@code (5)}, {@code (1, 4)}, {@code (2, 3)}, {@code (2, 3)})</li>
- *   <li>Input: {@code nums = [1, 2, 3, 4], k = 3} -&gt; Output: {@code false}</li>
- * </ul>
+ * <pre>
+ * Input: nums = [4, 3, 2, 3, 5, 2, 1], k = 4
+ * Output: true
+ * Explanation: Total sum is 20 (target 20 / 4 = 5 per subset); the elements partition
+ *              into [5], [1, 4], [2, 3], and [2, 3], each summing to 5.
+ *
+ * Input: nums = [1, 2, 3, 4], k = 3
+ * Output: false
+ * Explanation: Total sum is 1 + 2 + 3 + 4 = 10, which is not divisible by k = 3,
+ *              so 3 equal-sum subsets are impossible.
+ * </pre>
  *
  * <p>Technique practised: Subset Bitmask DP tracking current partial bucket sum
  * ({@code dp[mask]} storing sum modulo {@code target})

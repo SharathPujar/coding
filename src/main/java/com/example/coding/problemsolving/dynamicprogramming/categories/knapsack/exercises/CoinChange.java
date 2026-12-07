@@ -18,8 +18,13 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * coins = [1, 2, 5], amount = 11 -> 3  (5 + 5 + 1)
- * coins = [2], amount = 3 -> -1
+ * Input: coins = [1, 2, 5], amount = 11
+ * Output: 3
+ * Explanation: 11 = 5 + 5 + 1 uses 3 coins, and no 1- or 2-coin combination can reach 11 (max is 10).
+ *
+ * Input: coins = [2], amount = 3
+ * Output: -1
+ * Explanation: Every sum formed from coin 2 is even, so an odd amount of 3 cannot be made.
  * </pre>
  *
  * <p>Technique: Coin Change (Minimum Coins) (see {@code Knapsack.md} section

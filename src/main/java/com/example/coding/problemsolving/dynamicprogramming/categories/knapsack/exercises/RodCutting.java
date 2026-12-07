@@ -18,8 +18,13 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * prices = [1, 5, 8, 9, 10, 17, 17, 20] -> 22  (pieces of length 2 and 6)
- * prices = [3, 5, 8, 9, 10, 17, 17, 20] -> 24  (eight pieces of length 1)
+ * Input: prices = [1, 5, 8, 9, 10, 17, 17, 20]
+ * Output: 22
+ * Explanation: Cutting the length-8 rod into lengths 2 (prices[1] = 5) and 6 (prices[5] = 17) yields 5 + 17 = 22, beating uncut prices[7] = 20.
+ *
+ * Input: prices = [3, 5, 8, 9, 10, 17, 17, 20]
+ * Output: 24
+ * Explanation: Length-1 pieces give 3 per unit (higher than any longer piece's price-to-length ratio), so eight length-1 pieces yield 8 * 3 = 24.
  * </pre>
  *
  * <p>Technique: Unbounded Knapsack (see {@code Knapsack.md} section "Unbounded Knapsack").

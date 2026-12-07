@@ -19,9 +19,13 @@ import java.util.Arrays;
  * <pre>
  * Input:  nums = [5, 2, 6, 1]
  * Output: [2, 1, 1, 0]
+ * Explanation: To the right of 5 (idx 0) are 2 and 1 (2 smaller); to the right of 2 (idx 1) is 1 (1 smaller);
+ *              to the right of 6 (idx 2) is 1 (1 smaller); 1 (idx 3) has no elements to its right (0 smaller).
  *
  * Input:  nums = [2, 0, 1, 2, 0]
  * Output: [3, 0, 1, 1, 0]
+ * Explanation: To the right of idx 0 (2) are [0, 1, 0] (3 smaller, equal 2 excluded); idx 1 (0) has none (0);
+ *              idx 2 (1) has [0] (1); idx 3 (2) has [0] (1); idx 4 (0) has no elements to its right (0).
  * </pre>
  *
  * <p>Technique practised: Segment Tree — Process range query and Updating a Value on a

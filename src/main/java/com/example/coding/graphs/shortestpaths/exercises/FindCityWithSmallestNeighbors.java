@@ -20,8 +20,15 @@ package com.example.coding.graphs.shortestpaths.exercises;
  *
  * <p>Examples:
  * <pre>
- * n = 4, edges = [[0,1,3],[1,2,1],[1,3,4],[2,3,1]], distanceThreshold = 4 -> 3
- * n = 5, edges = [[0,1,2],[0,4,8],[1,2,3],[1,4,2],[2,3,1],[3,4,1]], distanceThreshold = 2 -> 0
+ * Input: n = 4, edges = [[0,1,3],[1,2,1],[1,3,4],[2,3,1]], distanceThreshold = 4
+ * Output: 3
+ * Explanation: Reachable cities within distance 4: city 0 -> {1, 2} (2), city 1 -> {0, 2, 3} (3),
+ *              city 2 -> {0, 1, 3} (3), city 3 -> {1, 2} (2). Cities 0 and 3 tie at 2; return 3 (largest index).
+ *
+ * Input: n = 5, edges = [[0,1,2],[0,4,8],[1,2,3],[1,4,2],[2,3,1],[3,4,1]], distanceThreshold = 2
+ * Output: 0
+ * Explanation: Reachable cities within distance 2: city 0 -> {1} (1), city 1 -> {0, 4} (2),
+ *              city 2 -> {3, 4} (2), city 3 -> {2, 4} (2), city 4 -> {1, 2, 3} (3). City 0 has the fewest (1).
  * </pre>
  *
  * <p>Technique: Floyd-Warshall all-pairs shortest paths — see {@code ShortestPaths.md}, section

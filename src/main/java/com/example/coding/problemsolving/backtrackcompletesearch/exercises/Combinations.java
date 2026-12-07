@@ -21,9 +21,12 @@ import java.util.List;
  * <pre>
  * Input: n = 4, k = 2
  * Output: [[1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]]
+ * Explanation: Choosing 2 distinct numbers in increasing order from [1..4] yields C(4, 2) = 6 pairs:
+ * 3 starting with 1 ([1, 2]..[1, 4]), 2 with 2 ([2, 3], [2, 4]), and 1 with 3 ([3, 4]).
  *
  * Input: n = 1, k = 1
  * Output: [[1]]
+ * Explanation: From [1], there is C(1, 1) = 1 way to choose 1 number, giving [1].
  * </pre>
  *
  * <p>Technique practised: Backtracking with start-index subset/combination exploration

@@ -22,10 +22,14 @@ import java.util.Queue;
  * <p>Examples:
  * <pre>
  * Input:  root = [10, 5, 15, 1, 8, null, 7]
- * Output: 3  (subtree rooted at 5: [5, 1, 8])
+ * Output: 3
+ * Explanation: Subtree [5, 1, 8] is a valid BST (1 &lt; 5 &lt; 8) of size 3.
+ *              Subtree [15, null, 7] is invalid because right child 7 &lt; 15, which also invalidates the root 10 subtree.
  *
  * Input:  root = [10, 5, 15, 1, 8, 12, 20]
  * Output: 7
+ * Explanation: Left subtree [5, 1, 8] (max 8 &lt; 10) and right subtree [15, 12, 20] (min 12 &gt; 10) are both valid BSTs,
+ *              so the entire 7-node tree rooted at 10 is a valid BST.
  * </pre>
  * </p>
  *

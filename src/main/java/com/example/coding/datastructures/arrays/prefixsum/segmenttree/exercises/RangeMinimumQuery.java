@@ -26,9 +26,13 @@ import java.util.Arrays;
  * Input:  nums = [2, 5, 1, 4, 9, 3],
  *         operations = [[1, 0, 5], [1, 0, 1], [0, 2, 8], [1, 0, 5]]
  * Output: [1, 2, 2]
+ * Explanation: Query [0..5] -> min(2,5,1,4,9,3) = 1; query [0..1] -> min(2,5) = 2; update nums[2] = 8
+ *              gives [2, 5, 8, 4, 9, 3]; query [0..5] -> min(2,5,8,4,9,3) = 2.
  *
  * Input:  nums = [42], operations = [[1, 0, 0], [0, 0, 7], [1, 0, 0]]
  * Output: [42, 7]
+ * Explanation: Query [0..0] returns 42; updating nums[0] to 7 changes nums to [7];
+ *              query [0..0] then returns 7.
  * </pre>
  *
  * <p>Technique practised: Segment Tree — Concept (minimum queries in O(log n)) and

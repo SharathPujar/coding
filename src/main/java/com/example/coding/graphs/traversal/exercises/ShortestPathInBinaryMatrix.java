@@ -25,9 +25,13 @@ package com.example.coding.graphs.traversal.exercises;
  * <pre>
  * Input: grid = [[0,1],[1,0]]
  * Output: 2
+ * Explanation: Cells (0,1) and (1,0) are blocked (1), so the only clear path steps diagonally
+ * from (0,0) -> (1,1), visiting 2 cells.
  *
  * Input: grid = [[0,0,0],[1,1,0],[1,1,0]]
  * Output: 4
+ * Explanation: The shortest 8-directional path of 0s is (0,0) -> (0,1) -> (1,2) -> (2,2)
+ * (moving diagonally from (0,1) to (1,2)), visiting 4 cells.
  * </pre>
  *
  * <p>Technique: Breadth First Search (Traversal.md - "Breadth First Search" / "Applications: shortest path in graphs with unweighted edges").

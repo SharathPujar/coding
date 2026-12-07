@@ -19,10 +19,13 @@ import java.util.Arrays;
  * <pre>
  * Input: nums = [1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0], k = 2
  * Output: 6
- * Explanation: Flipping 2 zeros yields [1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1] of length 6.
+ * Explanation: Flipping the two zeros at indices 5 and 10 turns subarray [0, 1, 1, 1, 1, 0]
+ * (indices 5..10) into six consecutive 1s, giving maximum length 6.
  *
  * Input: nums = [1, 0, 1, 1, 0, 1], k = 0
  * Output: 2
+ * Explanation: With k = 0, no zeros can be flipped; the longest contiguous run of 1s
+ * is [1, 1] at indices 2..3 (length 2).
  * </pre>
  *
  * <p>Technique: Variable Size Sliding Window

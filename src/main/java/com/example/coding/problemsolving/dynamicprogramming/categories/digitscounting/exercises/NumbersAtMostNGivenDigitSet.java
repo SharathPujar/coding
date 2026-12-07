@@ -21,10 +21,13 @@ import java.util.Arrays;
  * <pre>
  * Input: digits = ["1","3","5","7"], n = 100
  * Output: 20
- * Explanation: 4 one-digit numbers + 16 two-digit numbers = 20.
+ * Explanation: There are 4^1 = 4 one-digit numbers and 4^2 = 16 two-digit numbers (at most 77 < 100),
+ * and any 3-digit number is >= 111 > 100, giving 4 + 16 = 20.
  *
  * Input: digits = ["1","4","9"], n = 1000000000
  * Output: 29523
+ * Explanation: All 1-to-9-digit numbers using {1, 4, 9} are <= 999999999 < 10^9 (and 10-digit ones
+ * are >= 1111111111 > 10^9), giving 3^1 + 3^2 + ... + 3^9 = 3 + 9 + ... + 19683 = 29523.
  * </pre>
  *
  * <p>Technique practised: Digit DP with restricted candidate transitions, {@code tight} bound,

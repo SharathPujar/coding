@@ -19,10 +19,17 @@ package com.example.coding.graphs.exercises;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: times = [[2,1,1],[2,3,1],[3,4,1]], n = 4, k = 2 -&gt; Output: 2</li>
- *   <li>Input: times = [[1,2,1]], n = 2, k = 2 -&gt; Output: -1</li>
- * </ul>
+ * <pre>
+ * Input: times = [[2,1,1],[2,3,1],[3,4,1]], n = 4, k = 2
+ * Output: 2
+ * Explanation: Starting from node 2 (time 0), the signal reaches nodes 1 and 3 in 1 unit
+ * and node 4 via 2 -> 3 -> 4 in 2 units; the maximum arrival time is 2.
+ *
+ * Input: times = [[1,2,1]], n = 2, k = 2
+ * Output: -1
+ * Explanation: The only edge goes from 1 to 2, so a signal starting at node 2 has no
+ * outgoing edges and can never reach node 1.
+ * </pre>
  *
  * <p>Technique: Single-source Shortest Path in a weighted directed graph (Dijkstra's algorithm).
  * (Graphs.md: "# Shortest Paths")

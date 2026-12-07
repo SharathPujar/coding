@@ -21,10 +21,17 @@ import java.util.List;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>{@code m = 3, n = 3, positions = [[0,0],[0,1],[1,2],[2,1]]} -&gt; {@code [1, 1, 2, 3]}</li>
- *   <li>{@code m = 3, n = 3, positions = [[0,1],[1,0],[1,2],[2,1],[1,1]]} -&gt; {@code [1, 2, 3, 4, 1]}</li>
- * </ul>
+ * <pre>
+ * Input: m = 3, n = 3, positions = [[0,0],[0,1],[1,2],[2,1]]
+ * Output: [1, 1, 2, 3]
+ * Explanation: (0,0) creates 1 island; (0,1) merges with (0,0) keeping 1; (1,2) and (2,1) each
+ * have no 4-directional land neighbors, raising the count to 2 and then 3.
+ *
+ * Input: m = 3, n = 3, positions = [[0,1],[1,0],[1,2],[2,1],[1,1]]
+ * Output: [1, 2, 3, 4, 1]
+ * Explanation: The first four cells are isolated from each other (counts 1, 2, 3, 4); adding (1,1)
+ * bridges all four 4-directional neighbors and merges them into 1 island.
+ * </pre>
  *
  * <p>Technique: Usages &gt; Dynamic Connectivity.
  */

@@ -17,8 +17,12 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: nums = [2, 3, -2, 4] -&gt; Output: 6 (subarray [2, 3])</li>
- *   <li>Input: nums = [-2, 0, -1] -&gt; Output: 0 (subarray [0])</li>
+ *   <li>Input: nums = [2, 3, -2, 4]<br>
+ *       Output: 6<br>
+ *       Explanation: Running (max, min) products at each index are (2, 2), (6, 3), (-2, -12), (4, -48); the contiguous subarray [2, 3] (indices 0..1) gives the largest product 6.</li>
+ *   <li>Input: nums = [-2, 0, -1]<br>
+ *       Output: 0<br>
+ *       Explanation: The single-element subarray [0] yields product 0, which beats [-2] (-2) and [-1] (-1) since [-2, -1] is not contiguous.</li>
  * </ul>
  *
  * <p>Technique: Kadane's algorithm variant tracking both max and min products

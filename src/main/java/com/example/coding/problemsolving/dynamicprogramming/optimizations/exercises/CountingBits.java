@@ -20,8 +20,18 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>{@code n = 2} -&gt; {@code [0, 1, 1]}</li>
- *   <li>{@code n = 5} -&gt; {@code [0, 1, 1, 2, 1, 2]}</li>
+ *   <li>
+ *     Input: {@code n = 2}<br>
+ *     Output: {@code [0, 1, 1]}<br>
+ *     Explanation: Binary forms of 0..2 are {@code 0} (0 ones), {@code 1} (1 one), and {@code 10} (1 one),
+ *     producing {@code [0, 1, 1]}.
+ *   </li>
+ *   <li>
+ *     Input: {@code n = 5}<br>
+ *     Output: {@code [0, 1, 1, 2, 1, 2]}<br>
+ *     Explanation: Binary forms of 0..5 are {@code 0} (0), {@code 1} (1), {@code 10} (1), {@code 11} (2),
+ *     {@code 100} (1), and {@code 101} (2), producing {@code [0, 1, 1, 2, 1, 2]}.
+ *   </li>
  * </ul>
  *
  * <p>Technique practised: <b>Bitwise Manipulation in DP</b> (Optimizations.md, Section 15).

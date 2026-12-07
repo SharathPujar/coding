@@ -19,8 +19,15 @@ import java.util.*;
  *
  * <p>Examples:
  * <pre>
- * Input:  "+ 3 * 5 2"   -> Output: 13
- * Input:  "- - 10 3 2"  -> Output: 5
+ * Input:  "+ 3 * 5 2"
+ * Output: 13
+ * Explanation: Scanning right-to-left pushes 2, 5; '*' pops 5 and 2 to push
+ *              5 * 2 = 10; then '+' pops 3 and 10 to produce 3 + 10 = 13.
+ *
+ * Input:  "- - 10 3 2"
+ * Output: 5
+ * Explanation: Right-to-left pushes 2, 3, 10; inner '-' pops 10 then 3
+ *              (10 - 3 = 7), and outer '-' pops 7 then 2 (7 - 2 = 5).
  * </pre>
  *
  * <p>Technique: Right-to-left traversal with an operand stack

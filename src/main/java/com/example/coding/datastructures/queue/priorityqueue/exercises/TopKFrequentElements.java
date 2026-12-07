@@ -20,8 +20,14 @@ import java.util.PriorityQueue;
  *
  * <p>Examples:
  * <pre>
- * Input: nums = [1, 1, 1, 2, 2, 3], k = 2 -> Output: [1, 2]
- * Input: nums = [1], k = 1 -> Output: [1]
+ * Input: nums = [1, 1, 1, 2, 2, 3], k = 2
+ * Output: [1, 2]
+ * Explanation: Element frequencies are 1: 3, 2: 2, and 3: 1; the 2 most frequent elements are
+ * 1 and 2.
+ *
+ * Input: nums = [1], k = 1
+ * Output: [1]
+ * Explanation: The only element is 1 (frequency 1), so the top 1 element is [1].
  * </pre>
  *
  * <p>Technique: Top K (PriorityQueue.md &rarr; Patterns &rarr; Top K) using a frequency map and a

@@ -19,10 +19,12 @@ import java.util.Arrays;
  * <pre>
  * Input: nums = [1, 12, -5, -6, 50, 3], k = 4
  * Output: 12.75
- * Explanation: Maximum average is (12 - 5 - 6 + 50) / 4 = 51 / 4 = 12.75.
+ * Explanation: Length-4 window sums are 2 (indices 0..3), 51 (indices 1..4), and 42
+ * (indices 2..5); the max average is 51 / 4 = 12.75 from [12, -5, -6, 50].
  *
  * Input: nums = [5], k = 1
  * Output: 5.0
+ * Explanation: Only one length-1 window exists ([5] at index 0), giving average 5 / 1 = 5.0.
  * </pre>
  *
  * <p>Technique: Fixed Size Sliding Window

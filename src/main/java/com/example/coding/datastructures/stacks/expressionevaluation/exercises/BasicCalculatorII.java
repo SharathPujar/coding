@@ -19,8 +19,15 @@ import java.util.*;
  *
  * <p>Examples:
  * <pre>
- * Input:  "3+2*2"       -> Output: 7
- * Input:  "10+2*6-4/2"  -> Output: 20
+ * Input:  "3+2*2"
+ * Output: 7
+ * Explanation: '*' has higher precedence than '+', so 2 * 2 = 4 is
+ *              evaluated first, then 3 + 4 = 7.
+ *
+ * Input:  "10+2*6-4/2"
+ * Output: 20
+ * Explanation: Multiplication and division run first (2 * 6 = 12,
+ *              4 / 2 = 2), leaving 10 + 12 - 2 = 20.
  * </pre>
  *
  * <p>Technique: Single-stack operator precedence evaluation

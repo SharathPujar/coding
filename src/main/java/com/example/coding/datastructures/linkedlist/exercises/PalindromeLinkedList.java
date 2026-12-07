@@ -14,8 +14,12 @@ package com.example.coding.datastructures.linkedlist.exercises;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: head = [1, 2, 2, 1] -> Output: true</li>
- *   <li>Input: head = [1, 2] -> Output: false</li>
+ *   <li>Input: head = [1, 2, 2, 1]<br>
+ *       Output: true<br>
+ *       Explanation: The first half [1, 2] matches the reversed second half ([2, 1] reversed is [1, 2]), so the sequence reads the same forwards and backwards.</li>
+ *   <li>Input: head = [1, 2]<br>
+ *       Output: false<br>
+ *       Explanation: Comparing the first half [1] with the reversed second half [2] finds 1 != 2, so it is not a palindrome.</li>
  * </ul>
  *
  * <p>Technique practised: Palindrome Linked List — Slow/Fast Midpoint + Second-Half Reversal

@@ -17,9 +17,15 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: {@code a = [[1, 2], [3, 4]]}, {@code b = [[5, 6], [7, 8]]}
- *       -> Output: {@code [[19, 22], [43, 50]]}</li>
- *   <li>Input: {@code a = [[3]]}, {@code b = [[-4]]} -> Output: {@code [[-12]]}</li>
+ *   <li>Input: {@code a = [[1, 2], [3, 4]]}, {@code b = [[5, 6], [7, 8]]}<br>
+ *       Output: {@code [[19, 22], [43, 50]]}<br>
+ *       Explanation: Row-by-column dot products give {@code c[0][0] = 1*5 + 2*7 = 19},
+ *       {@code c[0][1] = 1*6 + 2*8 = 22}, {@code c[1][0] = 3*5 + 4*7 = 43}, and
+ *       {@code c[1][1] = 3*6 + 4*8 = 50}.</li>
+ *   <li>Input: {@code a = [[3]]}, {@code b = [[-4]]}<br>
+ *       Output: {@code [[-12]]}<br>
+ *       Explanation: Base case of {@code 1 x 1} matrices multiplies the single entries directly:
+ *       {@code c[0][0] = 3 * (-4) = -12}.</li>
  * </ul>
  *
  * <p>Technique practised: Strassen's Matrix Multiplication — recursively split matrices

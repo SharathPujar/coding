@@ -17,10 +17,15 @@ package com.example.coding.datastructures.stacks.monotonicdeque.exercises;
  * <p>Examples:
  * <pre>
  * Input:  nums = [5, -3, 5]
- * Output: 10  (subarray [5, 5] wrapping from index 2 to index 0)
+ * Output: 10
+ * Explanation: Non-wrapping subarrays reach at most 7 ([5, -3, 5]), while wrapping from
+ *              index 2 to index 0 yields [5, 5] with sum 5 + 5 = 10 (equivalently,
+ *              total sum 7 minus minimum subarray [-3]).
  *
  * Input:  nums = [-3, -2, -3]
- * Output: -2  (subarray [-2])
+ * Output: -2
+ * Explanation: Because the subarray must be non-empty and all values are negative, adding
+ *              any other element reduces the sum. Taking just index 1 ([-2]) gives -2.
  * </pre>
  *
  * <p>Technique: Monotonic Deque with Prefix Sum — "with Prefix Sum" section of

@@ -22,8 +22,13 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * nums = [1, 1, 1, 1, 1], target = 3 -> 5
- * nums = [1], target = 1 -> 1
+ * Input: nums = [1, 1, 1, 1, 1], target = 3
+ * Output: 5
+ * Explanation: With total = 5, sum(P) = (5 + 3) / 2 = 4 requires four '+' signs and one '-' sign; there are C(5, 4) = 5 ways to place the '-'.
+ *
+ * Input: nums = [1], target = 1
+ * Output: 1
+ * Explanation: Only the single expression "+1" evaluates to 1 ("-1" gives -1).
  * </pre>
  *
  * <p>Technique: Subset Sum counting variation (see {@code Knapsack.md} section "Subset Sum").

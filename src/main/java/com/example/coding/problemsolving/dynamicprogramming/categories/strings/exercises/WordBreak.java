@@ -21,10 +21,14 @@ import java.util.List;
  * <p>Examples:
  * <pre>
  *   Input:  s = "leetcode", wordDict = ["leet", "code"]
- *   Output: true  ("leet code")
+ *   Output: true
+ *   Explanation: s[0..4) = "leet" and s[4..8) = "code" are both in wordDict, so
+ *     "leetcode" segments into "leet code".
  *
  *   Input:  s = "catsandog", wordDict = ["cats", "dog", "sand", "and", "cat"]
  *   Output: false
+ *   Explanation: Valid prefixes reach index 7 via "cat"+"sand" or "cats"+"and", leaving
+ *     "og" (not in wordDict), while "dog" at s[6..9) fails because index 6 is unreachable.
  * </pre>
  *
  * <p>Technique: Template 1 — Prefix DP with a split point (partitioning)

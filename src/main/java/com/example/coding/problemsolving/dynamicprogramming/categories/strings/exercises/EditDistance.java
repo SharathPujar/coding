@@ -16,10 +16,15 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
  * <p>Examples:
  * <pre>
  *   Input:  word1 = "horse", word2 = "ros"
- *   Output: 3  (horse -> rorse -> rose -> ros)
+ *   Output: 3
+ *   Explanation: "horse" -> "rorse" (replace 'h' with 'r') -> "rose" (delete 'r') ->
+ *     "ros" (delete 'e'). Fewer than 3 edits is impossible since LCS("horse", "ros") is 2.
  *
  *   Input:  word1 = "intention", word2 = "execution"
  *   Output: 5
+ *   Explanation: Aligning 'e' and suffix "tion" leaves 5 edits: "intention" -> "inention"
+ *     (delete 't') -> "enention" ('i'->'e') -> "exention" ('n'->'x') -> "exection" ('n'->'c')
+ *     -> "execution" (insert 'u').
  * </pre>
  *
  * <p>Technique: Template 2 — Two-string prefix DP

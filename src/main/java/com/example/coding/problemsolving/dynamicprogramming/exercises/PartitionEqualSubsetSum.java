@@ -16,10 +16,17 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: nums = [1, 5, 11, 5] -&gt; Output: true ({1, 5, 5} and {11})</li>
- *   <li>Input: nums = [1, 2, 3, 5] -&gt; Output: false</li>
- * </ul>
+ * <pre>
+ * Input: nums = [1, 5, 11, 5]
+ * Output: true
+ * Explanation: Total sum is 22, so target subset sum is 11; subset {1, 5, 5} (indices 0, 1, 3)
+ * sums to 11, leaving {11} (index 2) with sum 11.
+ *
+ * Input: nums = [1, 2, 3, 5]
+ * Output: false
+ * Explanation: Total sum is 11, which is odd, so the array cannot be split into two integer
+ * subsets of equal sum (11 / 2 = 5.5).
+ * </pre>
  *
  * <p>Technique: Possibility problems (determining if a solution exists / subset sum reachability)
  * — see {@code DynamicProgramming.md} section "Categories -&gt; Possibility problems".

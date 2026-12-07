@@ -17,10 +17,17 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>{@code points = [[0,0],[2,2],[3,10],[5,2],[7,0]]} -&gt; {@code 20}</li>
- *   <li>{@code points = [[3,12],[-2,5],[-4,1]]} -&gt; {@code 18}</li>
- * </ul>
+ * <pre>
+ * Input: points = [[0,0],[2,2],[3,10],[5,2],[7,0]]
+ * Output: 20
+ * Explanation: Kruskal's MST selects [2,2]-[5,2] (3), [0,0]-[2,2] (4), [5,2]-[7,0] (4),
+ * and [2,2]-[3,10] (9), connecting all 5 points with total cost 3 + 4 + 4 + 9 = 20.
+ *
+ * Input: points = [[3,12],[-2,5],[-4,1]]
+ * Output: 18
+ * Explanation: Pairwise distances are [-2,5]-[-4,1] = 6, [3,12]-[-2,5] = 12, and [3,12]-[-4,1] = 18;
+ * picking the two smallest edges connects all 3 points with cost 6 + 12 = 18.
+ * </pre>
  *
  * <p>Technique: Usages &gt; Kruskal's Minimum Spanning Tree (MST) Algorithm.
  */

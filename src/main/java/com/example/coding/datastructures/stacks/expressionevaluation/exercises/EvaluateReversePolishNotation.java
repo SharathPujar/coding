@@ -20,8 +20,15 @@ import java.util.*;
  *
  * <p>Examples:
  * <pre>
- * Input:  ["2", "1", "+", "3", "*"]  -> Output: 9
- * Input:  ["4", "13", "5", "/", "+"] -> Output: 6
+ * Input:  ["2", "1", "+", "3", "*"]
+ * Output: 9
+ * Explanation: Push 2, 1; "+" pops them to push 2 + 1 = 3; push 3;
+ *              "*" pops 3 and 3 to yield 3 * 3 = 9.
+ *
+ * Input:  ["4", "13", "5", "/", "+"]
+ * Output: 6
+ * Explanation: Push 4, 13, 5; "/" pops 13 and 5 for truncating division
+ *              13 / 5 = 2; "+" pops 4 and 2 to yield 4 + 2 = 6.
  * </pre>
  *
  * <p>Technique: Stack-based postfix evaluation

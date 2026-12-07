@@ -25,9 +25,13 @@ import java.util.Arrays;
  * <pre>
  * Input:  nums = [1, 3, 5], operations = [[1, 0, 2], [0, 1, 2], [1, 0, 2]]
  * Output: [9, 8]
+ * Explanation: Query [0..2] -> 1 + 3 + 5 = 9; updating nums[1] to 2 gives [1, 2, 5];
+ *              query [0..2] -> 1 + 2 + 5 = 8.
  *
  * Input:  nums = [-2, 0, 3, -5, 2, -1], operations = [[1, 0, 2], [1, 2, 5], [0, 3, 5], [1, 2, 5]]
  * Output: [1, -1, 9]
+ * Explanation: Query [0..2] -> -2 + 0 + 3 = 1; query [2..5] -> 3 + (-5) + 2 + (-1) = -1;
+ *              updating nums[3] to 5 makes nums[2..5] = [3, 5, 2, -1], so query [2..5] -> 9.
  * </pre>
  *
  * <p>Technique practised: Segment Tree — Implementation (Sum): Build tree, Process range query,

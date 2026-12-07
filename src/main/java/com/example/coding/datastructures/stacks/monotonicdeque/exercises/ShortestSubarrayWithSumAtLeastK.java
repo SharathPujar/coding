@@ -18,9 +18,13 @@ package com.example.coding.datastructures.stacks.monotonicdeque.exercises;
  * <pre>
  * Input:  nums = [2, -1, 2], k = 3
  * Output: 3
+ * Explanation: Prefix sums are [0, 2, 1, 3]. No length-1 or length-2 subarray reaches 3
+ *              (max is 2), while the full array [2, -1, 2] (indices 0..2) sums to 3 - 0 = 3.
  *
  * Input:  nums = [1, 2], k = 4
  * Output: -1
+ * Explanation: Subarray sums are [1] = 1, [2] = 2, and [1, 2] = 3. Even the entire array
+ *              sums to 3 < 4, so no valid subarray exists.
  * </pre>
  *
  * <p>Technique: Monotonic Deque with Prefix Sum — "with Prefix Sum" section of

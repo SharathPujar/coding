@@ -19,9 +19,13 @@ import java.util.Objects;
  * <pre>
  * Input: s = "ADOBECODEBANC", t = "ABC"
  * Output: "BANC"
+ * Explanation: Valid windows containing 'A', 'B', and 'C' include "ADOBEC" (indices 0..5, len 6),
+ * "CODEBA" (indices 5..10, len 6), and "BANC" (indices 9..12, len 4); "BANC" is shortest.
  *
  * Input: s = "a", t = "aa"
  * Output: ""
+ * Explanation: t requires two 'a' characters, while s has only one 'a' (length 1 < 2),
+ * so no substring can satisfy the required character counts.
  * </pre>
  *
  * <p>Technique: Variable Size Sliding Window (expand until valid, shrink to minimize)

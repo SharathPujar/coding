@@ -20,7 +20,8 @@ import java.util.Objects;
  *
  * <p>Examples:
  * <pre>
- * products = ["mobile", "mouse", "moneypot", "monitor", "mousepad"], searchWord = "mouse"
+ * products   = ["mobile", "mouse", "moneypot", "monitor", "mousepad"]
+ * searchWord = "mouse"
  * Output: [
  *   ["mobile", "moneypot", "monitor"],
  *   ["mobile", "moneypot", "monitor"],
@@ -28,9 +29,14 @@ import java.util.Objects;
  *   ["mouse", "mousepad"],
  *   ["mouse", "mousepad"]
  * ]
+ * Explanation: For prefixes "m" and "mo", all 5 products match and the 3 smallest lexicographically
+ *   are ["mobile", "moneypot", "monitor"]. For "mou", "mous", and "mouse", only ["mouse", "mousepad"] match.
  *
- * products = ["havana"], searchWord = "tatiana"
+ * products   = ["havana"]
+ * searchWord = "tatiana"
  * Output: [[], [], [], [], [], [], []]
+ * Explanation: No product starts with "t", so all 7 typed prefixes ("t" through "tatiana")
+ *   produce empty suggestion lists.
  * </pre>
  *
  * <p>Technique: Prefix Subtree Traversal / Sorted Prefix Caching in a Trie (Trie.md - Usages: Autocomplete Systems).

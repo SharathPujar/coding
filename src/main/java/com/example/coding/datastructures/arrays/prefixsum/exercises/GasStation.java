@@ -21,9 +21,11 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises;
  * <pre>
  * Input: gas = [1, 2, 3, 4, 5], cost = [3, 4, 5, 1, 2]
  * Output: 3
+ * Explanation: Net gas per step is [-2, -2, -2, +3, +3]; starting at index 3, the tank runs 0 -> 3 -> 6 -> 4 -> 2 -> 0 and finishes the loop.
  *
  * Input: gas = [2, 3, 4], cost = [3, 4, 3]
  * Output: -1
+ * Explanation: Total gas is 2 + 3 + 4 = 9 while total cost is 3 + 4 + 3 = 10 (net -1), so no starting station can complete the circuit.
  * </pre>
  *
  * <p>Technique: Prefix Net Surplus + Greedy Start Reset

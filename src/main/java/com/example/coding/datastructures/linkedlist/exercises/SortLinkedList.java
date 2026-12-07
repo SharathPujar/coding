@@ -18,8 +18,12 @@ import java.util.Objects;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: head = [4, 2, 1, 3] -> Output: [1, 2, 3, 4]</li>
- *   <li>Input: head = [-1, 5, 3, 4, 0] -> Output: [-1, 0, 3, 4, 5]</li>
+ *   <li>Input: head = [4, 2, 1, 3]<br>
+ *       Output: [1, 2, 3, 4]<br>
+ *       Explanation: Split into [4, 2] and [1, 3], recursively sort each half to [2, 4] and [1, 3], and merge them in ascending order into [1, 2, 3, 4].</li>
+ *   <li>Input: head = [-1, 5, 3, 4, 0]<br>
+ *       Output: [-1, 0, 3, 4, 5]<br>
+ *       Explanation: Split around the midpoint (e.g. [-1, 5] and [3, 4, 0]), sort both halves to [-1, 5] and [0, 3, 4], and merge them into [-1, 0, 3, 4, 5].</li>
  * </ul>
  *
  * <p>Technique practised: Sorting Linked Lists — Divide-and-Conquer Merge Sort

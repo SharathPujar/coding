@@ -21,9 +21,11 @@ import java.util.Arrays;
  * <pre>
  * Input: nums = [-2, 0, 3, -5, 2, -1], queries = [[0, 2], [2, 5], [0, 5]]
  * Output: [1, -1, -3]
+ * Explanation: Sums are (-2 + 0 + 3) = 1 for [0, 2], (3 - 5 + 2 - 1) = -1 for [2, 5], and (-2 + 0 + 3 - 5 + 2 - 1) = -3 for [0, 5].
  *
  * Input: nums = [5], queries = [[0, 0]]
  * Output: [5]
+ * Explanation: Query [0, 0] spans only nums[0], giving sum 5.
  * </pre>
  *
  * <p>Technique: Basic Prefix Sum — Range Sum Queries

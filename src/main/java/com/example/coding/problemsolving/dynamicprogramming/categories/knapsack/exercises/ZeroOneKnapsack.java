@@ -18,8 +18,13 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <pre>
- * capacity = 4, weights = [4, 5, 1], values = [1, 2, 3] -> 3
- * capacity = 7, weights = [1, 3, 4, 5], values = [1, 4, 5, 7] -> 9
+ * Input: capacity = 4, weights = [4, 5, 1], values = [1, 2, 3]
+ * Output: 3
+ * Explanation: Item 2 (weight 1, value 3) alone gives value 3; item 1 (weight 5) exceeds capacity 4, and item 0 + item 2 (weight 5) cannot both fit.
+ *
+ * Input: capacity = 7, weights = [1, 3, 4, 5], values = [1, 4, 5, 7]
+ * Output: 9
+ * Explanation: Taking item 1 (weight 3, value 4) and item 2 (weight 4, value 5) uses exact capacity 3 + 4 = 7 for maximum value 4 + 5 = 9.
  * </pre>
  *
  * <p>Technique: 0/1 Knapsack (see {@code Knapsack.md} section "0/1 Knapsack").

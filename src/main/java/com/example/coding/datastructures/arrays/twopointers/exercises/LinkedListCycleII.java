@@ -14,8 +14,14 @@ package com.example.coding.datastructures.arrays.twopointers.exercises;
  *
  * <p>Examples:
  * <pre>
- * Input:  head = [3, 2, 0, -4] with tail connected to index 1 -> Output: node with val 2
- * Input:  head = [1] with no cycle                            -> Output: null
+ * Input:       head = [3, 2, 0, -4] with tail connected to index 1
+ * Output:      node with val 2
+ * Explanation: Nodes link as 3 (idx 0) -> 2 (idx 1) -> 0 (idx 2) -> -4 (idx 3) -> 2 (idx 1),
+ *              so the cycle starts at the node at index 1 (val 2).
+ *
+ * Input:       head = [1] with no cycle
+ * Output:      null
+ * Explanation: The single node has next == null, so the list terminates with no cycle.
  * </pre>
  *
  * <p>Technique practised: Slow &amp; Fast Pointers — Two Pointers on Linked Lists (Floyd's Cycle Detection)

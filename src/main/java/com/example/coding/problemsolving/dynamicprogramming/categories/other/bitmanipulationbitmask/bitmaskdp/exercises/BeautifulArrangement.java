@@ -20,8 +20,14 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.bi
  *
  * <p>Examples:
  * <pre>
- * Input: n = 2 -> Output: 2  ([1, 2] and [2, 1])
- * Input: n = 1 -> Output: 1  ([1])
+ * Input: n = 2
+ * Output: 2
+ * Explanation: Two valid permutations exist: [1, 2] (1 divides 1, 2 divides 2)
+ *   and [2, 1] (2 is divisible by index 1, and index 2 is divisible by 1).
+ *
+ * Input: n = 1
+ * Output: 1
+ * Explanation: The only permutation is [1], and 1 is divisible by index 1.
  * </pre>
  *
  * <p>Technique: Pattern A — DP over subsets / counting assignments (BitmaskDP.md — Section 3:

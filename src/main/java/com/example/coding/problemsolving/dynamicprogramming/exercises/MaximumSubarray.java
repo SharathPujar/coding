@@ -15,10 +15,17 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>Input: nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4] -&gt; Output: 6 ([4, -1, 2, 1])</li>
- *   <li>Input: nums = [5, 4, -1, 7, 8] -&gt; Output: 23</li>
- * </ul>
+ * <pre>
+ * Input: nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]
+ * Output: 6
+ * Explanation: Max subarray sums ending at each index are [-2, 1, -2, 4, 3, 5, 6, 1, 5];
+ * the maximum 6 comes from [4, -1, 2, 1] at indices 3..6 (4 - 1 + 2 + 1 = 6).
+ *
+ * Input: nums = [5, 4, -1, 7, 8]
+ * Output: 23
+ * Explanation: Max sums ending at each index are [5, 9, 8, 15, 23]; keeping the prefix
+ * 5 + 4 - 1 = 8 &gt; 0 lets the entire array (indices 0..4) achieve the maximum sum 23.
+ * </pre>
  *
  * <p>Technique: Left-to-right looping processing subarrays from start to end — see
  * {@code DynamicProgramming.md} section

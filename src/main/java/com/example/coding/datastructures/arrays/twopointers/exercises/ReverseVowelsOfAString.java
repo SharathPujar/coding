@@ -15,8 +15,15 @@ package com.example.coding.datastructures.arrays.twopointers.exercises;
  *
  * <p>Examples:
  * <pre>
- * Input:  s = "IceCreAm" -> Output: "AceCreIm"
- * Input:  s = "leetcode" -> Output: "leotcede"
+ * Input:       s = "IceCreAm"
+ * Output:      "AceCreIm"
+ * Explanation: The vowels are 'I' (idx 0), 'e' (idx 2), 'e' (idx 5), and 'A' (idx 6).
+ *              Swapping outer pair ('I', 'A') and inner pair ('e', 'e') yields "AceCreIm".
+ *
+ * Input:       s = "leetcode"
+ * Output:      "leotcede"
+ * Explanation: The vowels are 'e' (idx 1), 'e' (idx 2), 'o' (idx 5), and 'e' (idx 7).
+ *              Swapping ('e' at 1, 'e' at 7) and ('e' at 2, 'o' at 5) yields "leotcede".
  * </pre>
  *
  * <p>Technique practised: Running from both ends of an array — Reverse an Array or String

@@ -22,9 +22,12 @@ import java.util.Arrays;
  * <pre>
  * Input:  n = 6, edges = [[0,1],[0,2],[2,3],[2,4],[2,5]]
  * Output: [8, 12, 6, 10, 10, 10]
+ * Explanation: Distances from node 0 to nodes [0..5] are [0, 1, 1, 2, 2, 2], summing to 8.
+ *              Rerooting from 0 to 2 (subtree size 4) gives 8 - 4 + (6 - 4) = 6; similarly node 1 gives 12 and leaves 3, 4, 5 each give 10.
  *
  * Input:  n = 1, edges = []
  * Output: [0]
+ * Explanation: With only a single node (node 0) and no other nodes, the sum of distances is [0].
  * </pre>
  * </p>
  *

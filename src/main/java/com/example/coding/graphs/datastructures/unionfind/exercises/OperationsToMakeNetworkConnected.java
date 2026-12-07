@@ -20,10 +20,16 @@ import java.util.Arrays;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>{@code n = 4, connections = [[0,1],[0,2],[1,2]]} -&gt; {@code 1}</li>
- *   <li>{@code n = 6, connections = [[0,1],[0,2],[0,3],[1,2]]} -&gt; {@code -1}</li>
- * </ul>
+ * <pre>
+ * Input: n = 4, connections = [[0,1],[0,2],[1,2]]
+ * Output: 1
+ * Explanation: Connections form {0,1,2} (with [1,2] redundant) and isolated {3}. Moving the extra
+ * cable [1,2] to connect computer 3 merges the 2 components in 2 - 1 = 1 operation.
+ *
+ * Input: n = 6, connections = [[0,1],[0,2],[0,3],[1,2]]
+ * Output: -1
+ * Explanation: Connecting 6 computers requires at least n - 1 = 5 cables, but only 4 are provided.
+ * </pre>
  *
  * <p>Technique: Usages &gt; Network Connectivity Problems.
  */

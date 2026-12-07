@@ -16,9 +16,11 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises;
  * <pre>
  * Input: nums = [0, 1]
  * Output: 2
+ * Explanation: The whole array [0, 1] (indices 0..1) contains one 0 and one 1, giving length 2.
  *
  * Input: nums = [0, 1, 0]
  * Output: 2
+ * Explanation: Both [0, 1] (indices 0..1) and [1, 0] (indices 1..2) have one 0 and one 1 for max length 2; the full array is unbalanced.
  * </pre>
  *
  * <p>Technique: Prefix Sum + HashMap (transform 0 to -1, find max length with sum 0)

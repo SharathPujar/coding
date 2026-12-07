@@ -18,9 +18,11 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises;
  * <pre>
  * Input: nums = [1, -1, 5, -2, 3], k = 3
  * Output: 4
+ * Explanation: Subarray [1, -1, 5, -2] (indices 0..3) sums to 3 and has length 4, beating shorter matches like [3] (length 1).
  *
  * Input: nums = [-2, -1, 2, 1], k = 1
  * Output: 2
+ * Explanation: Subarray [-1, 2] (indices 1..2) sums to -1 + 2 = 1 and has length 2, longer than [1] (length 1).
  * </pre>
  *
  * <p>Technique: Prefix Sum + HashMap storing earliest occurrence index

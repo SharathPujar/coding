@@ -15,10 +15,13 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
  * <p>Examples:
  * <pre>
  *   Input:  s = "aab"
- *   Output: 1  ("aa" | "b")
+ *   Output: 1
+ *   Explanation: "aab" is not a palindrome as a whole, and 1 cut splits it into
+ *     "aa" | "b", where both substrings are palindromes.
  *
  *   Input:  s = "a"
  *   Output: 0
+ *   Explanation: Single character "a" is already a palindrome, so 0 cuts are needed.
  * </pre>
  *
  * <p>Technique: Template 1 — Prefix DP with a split point (partitioning), reusing the

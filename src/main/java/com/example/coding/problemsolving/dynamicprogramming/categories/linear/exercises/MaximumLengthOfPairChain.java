@@ -19,8 +19,18 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: {@code [[1, 2], [2, 3], [3, 4]]} -> Output: {@code 2} ({@code [1, 2] -> [3, 4]})</li>
- *   <li>Input: {@code [[1, 2], [7, 8], [4, 5]]} -> Output: {@code 3} ({@code [1, 2] -> [4, 5] -> [7, 8]})</li>
+ *   <li>
+ *     Input: {@code pairs = [[1, 2], [2, 3], [3, 4]]}<br>
+ *     Output: {@code 2}<br>
+ *     Explanation: Neither {@code [2, 3]} after {@code [1, 2]} ({@code 2 < 2} is false) nor {@code [3, 4]}
+ *     after {@code [2, 3]} ({@code 3 < 3} is false) is valid; indices 0 and 2 form {@code [1, 2] -> [3, 4]} ({@code dp = [1, 1, 2]}).
+ *   </li>
+ *   <li>
+ *     Input: {@code pairs = [[1, 2], [7, 8], [4, 5]]}<br>
+ *     Output: {@code 3}<br>
+ *     Explanation: Reordering by start/end to indices 0, 2, and 1 gives {@code [1, 2] -> [4, 5] -> [7, 8]};
+ *     since {@code 2 < 4} and {@code 5 < 7}, all 3 pairs chain together ({@code dp = [1, 2, 3]} after sorting).
+ *   </li>
  * </ul>
  *
  * <p>Technique: Longest Increasing Subsequence (LIS) variant over sorted pairs

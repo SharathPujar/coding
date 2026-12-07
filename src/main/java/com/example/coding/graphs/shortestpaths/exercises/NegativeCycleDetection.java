@@ -16,8 +16,15 @@ package com.example.coding.graphs.shortestpaths.exercises;
  *
  * <p>Examples:
  * <pre>
- * n = 3, edges = [[0,1,1],[1,2,-2],[2,0,-1]] -> true  (cycle weight 1 - 2 - 1 = -2)
- * n = 3, edges = [[0,1,4],[0,2,5],[1,2,-3]]  -> false (no cycle)
+ * Input: n = 3, edges = [[0,1,1],[1,2,-2],[2,0,-1]]
+ * Output: true
+ * Explanation: Directed cycle 0 -> 1 -> 2 -> 0 has total weight 1 + (-2) + (-1) = -2 (negative),
+ *              so Bellman-Ford still relaxes an edge on the Vth (3rd) round.
+ *
+ * Input: n = 3, edges = [[0,1,4],[0,2,5],[1,2,-3]]
+ * Output: false
+ * Explanation: Despite the negative edge 1 -> 2 (-3), the graph is a DAG (0 -> 1 -> 2, 0 -> 2)
+ *              with no cycles, so no edge relaxes on the 3rd round.
  * </pre>
  *
  * <p>Technique: Bellman-Ford (V-1 relaxations followed by Vth relaxation check) — see

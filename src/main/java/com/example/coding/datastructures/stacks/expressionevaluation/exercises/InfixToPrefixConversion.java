@@ -22,8 +22,15 @@ import java.util.*;
  *
  * <p>Examples:
  * <pre>
- * Input:  "3 + 5 * 2"    -> Output: "+ 3 * 5 2"
- * Input:  "(3 + 5) * 2"  -> Output: "* + 3 5 2"
+ * Input:  "3 + 5 * 2"
+ * Output: "+ 3 * 5 2"
+ * Explanation: '*' binds tighter than '+', so 5 * 2 converts to "* 5 2" first,
+ *              and '+' is placed ahead of 3 and "* 5 2" to give "+ 3 * 5 2".
+ *
+ * Input:  "(3 + 5) * 2"
+ * Output: "* + 3 5 2"
+ * Explanation: Parentheses group 3 + 5 into "+ 3 5" first, and '*' precedes
+ *              that subexpression and 2 to give "* + 3 5 2".
  * </pre>
  *
  * <p>Technique: Reverse expression (swap parentheses) -> modified Shunting-Yard -> reverse tokens

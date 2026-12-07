@@ -18,8 +18,15 @@ import java.util.Arrays;
  *
  * <p>Examples:
  * <ul>
- *   <li>Input: {@code nums = [3, 2, 1, 5, 6, 4], k = 2} -> Output: {@code 5}</li>
- *   <li>Input: {@code nums = [3, 2, 3, 1, 2, 4, 5, 5, 6], k = 4} -> Output: {@code 4}</li>
+ *   <li>Input: {@code nums = [3, 2, 1, 5, 6, 4], k = 2}<br>
+ *       Output: {@code 5}<br>
+ *       Explanation: Sorted in descending order, the array is {@code [6, 5, 4, 3, 2, 1]}; the 1st
+ *       largest element is {@code 6} and the 2nd largest ({@code k = 2}) is {@code 5}.</li>
+ *   <li>Input: {@code nums = [3, 2, 3, 1, 2, 4, 5, 5, 6], k = 4}<br>
+ *       Output: {@code 4}<br>
+ *       Explanation: Sorted in descending order (counting duplicates), the array is
+ *       {@code [6, 5, 5, 4, 3, 3, 2, 2, 1]}; the 1st–3rd largest are {@code 6, 5, 5}, so the 4th
+ *       largest ({@code k = 4}) is {@code 4}.</li>
  * </ul>
  *
  * <p>Technique practised: Quick Sort / Quickselect partitioning — partition around a pivot

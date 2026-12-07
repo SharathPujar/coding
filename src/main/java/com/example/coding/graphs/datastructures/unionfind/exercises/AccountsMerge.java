@@ -21,10 +21,12 @@ import java.util.List;
  * </ul>
  *
  * <p>Examples:
- * <ul>
- *   <li>{@code [["John","johnsmith@mail.com","john_newyork@mail.com"],["John","johnsmith@mail.com","john00@mail.com"],["Mary","mary@mail.com"],["John","johnnybravo@mail.com"]]}
- *       -&gt; {@code [["John","john00@mail.com","john_newyork@mail.com","johnsmith@mail.com"],["Mary","mary@mail.com"],["John","johnnybravo@mail.com"]]}</li>
- * </ul>
+ * <pre>
+ * Input: accounts = [["John","johnsmith@mail.com","john_newyork@mail.com"],["John","johnsmith@mail.com","john00@mail.com"],["Mary","mary@mail.com"],["John","johnnybravo@mail.com"]]
+ * Output: [["John","john00@mail.com","john_newyork@mail.com","johnsmith@mail.com"],["Mary","mary@mail.com"],["John","johnnybravo@mail.com"]]
+ * Explanation: Accounts 0 and 1 share "johnsmith@mail.com", so they merge and their emails are sorted.
+ * Accounts 2 ("Mary") and 3 ("John" with "johnnybravo@mail.com") share no emails with others and stay separate.
+ * </pre>
  *
  * <p>Technique: Usages &gt; Checking Equivalence Relations.
  */
