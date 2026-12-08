@@ -5,34 +5,30 @@ import java.util.*;
 /**
  * Evaluate Arithmetic Expression with Variables.
  *
- * <p>Given a valid infix arithmetic expression string containing integer literals, variable
- * names (alphanumeric identifiers starting with a letter or {@code '_'}), operators
- * {@code '+'}, {@code '-'}, {@code '*'}, {@code '/'}, parentheses {@code '('}, {@code ')'},
- * and whitespace, together with a {@code Map<String, Integer>} mapping each variable name to
+ * Given a valid infix arithmetic expression string containing integer literals, variable
+ * names (alphanumeric identifiers starting with a letter or '_'), operators
+ * '+', '-', '*', '/', parentheses '(', ')',
+ * and whitespace, together with a Map<String, Integer> mapping each variable name to
  * its integer value, evaluate the expression and return its integer result.
  * Integer division truncates toward zero.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= expression.length() <= 10^4}</li>
- *   <li>Every variable appearing in {@code expression} is present in {@code variables}.</li>
- *   <li>Variable values may be negative, zero, or positive; division by zero does not occur.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= expression.length() <= 10^4
+ * - Every variable appearing in expression is present in variables.
+ * - Variable values may be negative, zero, or positive; division by zero does not occur.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  "a + b * c", variables = {a=2, b=3, c=4}
  * Output: 14
  * Explanation: Substituting variables gives 2 + 3 * 4; '*' binds tighter
- *              than '+', so 3 * 4 = 12 runs first, then 2 + 12 = 14.
+ * than '+', so 3 * 4 = 12 runs first, then 2 + 12 = 14.
  *
  * Input:  "(a + b) * c", variables = {a=2, b=3, c=4}
  * Output: 20
  * Explanation: Substituting variables gives (2 + 3) * 4; parentheses force
- *              2 + 3 = 5 first, then 5 * 4 = 20.
- * </pre>
+ * 2 + 3 = 5 first, then 5 * 4 = 20.
  *
- * <p>Technique: Tokenization + HashMap variable resolution + Infix-to-Postfix (or stack) evaluation
+ * Technique: Tokenization + HashMap variable resolution + Infix-to-Postfix (or stack) evaluation
  * (see ExpressionEvaluation.md: "Advanced Expression Evaluation — Implement a Custom Expression
  * Evaluator (with Variables)").
  */

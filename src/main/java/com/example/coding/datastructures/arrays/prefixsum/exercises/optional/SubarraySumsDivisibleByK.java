@@ -3,18 +3,15 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.optional;
 /**
  * Subarray Sums Divisible by K (LeetCode 974).
  *
- * <p>Given an integer array {@code nums} and an integer {@code k}, return the
- * number of non-empty contiguous subarrays that have a sum divisible by {@code k}.
+ * Given an integer array nums and an integer k, return the
+ * number of non-empty contiguous subarrays that have a sum divisible by k.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 3 * 10^4}</li>
- *   <li>{@code -10^4 <= nums[i] <= 10^4}</li>
- *   <li>{@code 2 <= k <= 10^4}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 3 * 10^4
+ * - -10^4 <= nums[i] <= 10^4
+ * - 2 <= k <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [4, 5, 0, -2, -3, 1], k = 5
  * Output: 7
  * Explanation: Seven subarrays have sums divisible by 5: [4,5,0,-2,-3,1] (5), [5] (5), [5,0] (5), [5,0,-2,-3] (0), [0] (0), [0,-2,-3] (-5), and [-2,-3] (-5).
@@ -22,15 +19,14 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.optional;
  * Input: nums = [5], k = 9
  * Output: 0
  * Explanation: The only non-empty subarray is [5], whose sum 5 is not divisible by 9.
- * </pre>
  *
- * <p>Technique: Prefix Sum Modulo Remainder + HashMap
- * ({@code PrefixSum.md} section: "Basic > With HashMaps > Subarray sums divisible by k").
+ * Technique: Prefix Sum Modulo Remainder + HashMap
+ * (PrefixSum.md section: "Basic > With HashMaps > Subarray sums divisible by k").
  */
 public class SubarraySumsDivisibleByK {
 
     /**
-     * Counts non-empty subarrays whose sum is divisible by {@code k}.
+     * Counts non-empty subarrays whose sum is divisible by k.
      *
      * @param nums the input integer array
      * @param k    the divisor

@@ -3,16 +3,13 @@ package com.example.coding.problemsolving.dynamicprogramming.exercises.optional;
 /**
  * Climbing Stairs
  *
- * <p>You are climbing a staircase. It takes {@code n} steps to reach the top. Each time you can
- * either climb {@code 1} or {@code 2} steps. In how many distinct ways can you climb to the top?
+ * You are climbing a staircase. It takes n steps to reach the top. Each time you can
+ * either climb 1 or 2 steps. In how many distinct ways can you climb to the top?
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= n &lt;= 45</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 45
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 2
  * Output: 2
  * Explanation: Two distinct ways climb to step 2: (1 + 1) and (2), so dp[2] = 2.
@@ -21,11 +18,10 @@ package com.example.coding.problemsolving.dynamicprogramming.exercises.optional;
  * Output: 3
  * Explanation: From dp[1] = 1 and dp[2] = 2, dp[3] = dp[2] + dp[1] = 3 ways:
  * (1 + 1 + 1), (1 + 2), and (2 + 1).
- * </pre>
  *
- * <p>Technique: Left-to-right looping with forward dependencies ({@code dp[i]} depends on
- * {@code dp[i-1]} and {@code dp[i-2]}) — see {@code DynamicProgramming.md} section
- * "Observations -&gt; 2. Order of looping in dynamic programming -&gt; When to Loop Left to Right".
+ * Technique: Left-to-right looping with forward dependencies (dp[i] depends on
+ * dp[i-1] and dp[i-2]) — see DynamicProgramming.md section
+ * "Observations -> 2. Order of looping in dynamic programming -> When to Loop Left to Right".
  */
 public class ClimbingStairs {
 

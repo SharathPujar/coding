@@ -9,36 +9,32 @@ import java.util.List;
 /**
  * 3Sum.
  *
- * <p>Given an integer array {@code nums}, return all the unique triplets
- * {@code [nums[i], nums[j], nums[k]]} such that {@code i != j}, {@code i != k},
- * {@code j != k}, and {@code nums[i] + nums[j] + nums[k] == 0}.
+ * Given an integer array nums, return all the unique triplets
+ * [nums[i], nums[j], nums[k]] such that i != j, i != k,
+ * j != k, and nums[i] + nums[j] + nums[k] == 0.
  * The solution set must not contain duplicate triplets.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= nums.length <= 3000}</li>
- *   <li>{@code -10^5 <= nums[i] <= 10^5}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 3000
+ * - -10^5 <= nums[i] <= 10^5
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:       nums = [-1, 0, 1, 2, -1, -4]
  * Output:      [[-1, -1, 2], [-1, 0, 1]]
  * Explanation: Sorting gives [-4, -1, -1, 0, 1, 2]. Fixing -1 yields pairs (-1, 2) and (0, 1)
- *              summing to 1; duplicate -1 at index 2 is skipped so no duplicate triplets appear.
+ * summing to 1; duplicate -1 at index 2 is skipped so no duplicate triplets appear.
  *
  * Input:       nums = [0, 1, 1]
  * Output:      []
  * Explanation: The only triplet is [0, 1, 1], whose sum is 0 + 1 + 1 = 2 (not 0), so none exist.
- * </pre>
  *
- * <p>Technique practised: Running from both ends of an array — Pair/Triplet Sum Problems
- * (see {@code TwoPointers.md}).
+ * Technique practised: Running from both ends of an array — Pair/Triplet Sum Problems
+ * (see TwoPointers.md).
  */
 public class ThreeSum {
 
     /**
-     * Finds all unique triplets in {@code nums} that sum to zero.
+     * Finds all unique triplets in nums that sum to zero.
      *
      * @param nums the input integer array
      * @return a list of unique triplets summing to zero

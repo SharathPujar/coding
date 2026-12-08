@@ -3,30 +3,26 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
 /**
  * Distinct Subsequences II
  *
- * <p>Given a string {@code s}, return the number of distinct non-empty subsequences of {@code s}.
- * Since the answer may be very large, return it modulo {@code 1_000_000_007}.
+ * Given a string s, return the number of distinct non-empty subsequences of s.
+ * Since the answer may be very large, return it modulo 1_000_000_007.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= s.length() <= 2000}</li>
- *   <li>{@code s} consists of lowercase English letters.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= s.length() <= 2000
+ * - s consists of lowercase English letters.
  *
- * <p>Examples:
- * <pre>
- *   Input:  s = "abc"
- *   Output: 7
- *   Explanation: All 3 characters are distinct, giving 2^3 - 1 = 7 non-empty subsequences:
- *     "a", "b", "c", "ab", "ac", "bc", and "abc".
+ * Examples:
+ * Input:  s = "abc"
+ * Output: 7
+ * Explanation: All 3 characters are distinct, giving 2^3 - 1 = 7 non-empty subsequences:
+ * "a", "b", "c", "ab", "ac", "bc", and "abc".
  *
- *   Input:  s = "aba"
- *   Output: 6
- *   Explanation: Prefix "ab" gives 3 subsequences ("a", "b", "ab"); the trailing 'a' forms
- *     "a", "aa", "ba", "aba", where duplicate "a" is subtracted, leaving 6 unique results.
- * </pre>
+ * Input:  s = "aba"
+ * Output: 6
+ * Explanation: Prefix "ab" gives 3 subsequences ("a", "b", "ab"); the trailing 'a' forms
+ * "a", "aa", "ba", "aba", where duplicate "a" is subtracted, leaving 6 unique results.
  *
- * <p>Technique: Template 4 — Ending-character table {@code dp[26]}
- * (see {@code Strings.md}, section "Template 4: Ending-character table dp[26]").
+ * Technique: Template 4 — Ending-character table dp[26]
+ * (see Strings.md, section "Template 4: Ending-character table dp[26]").
  */
 public class DistinctSubsequencesII {
 

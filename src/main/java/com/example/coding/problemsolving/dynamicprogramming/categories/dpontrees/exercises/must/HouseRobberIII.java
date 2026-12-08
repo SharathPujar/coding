@@ -6,35 +6,29 @@ import java.util.Queue;
 /**
  * House Robber III (LeetCode 337).
  *
- * <p>A thief has found a new place for his thievery arranged like a binary tree.
+ * A thief has found a new place for his thievery arranged like a binary tree.
  * Every house has one parent house except the root. Security systems will automatically
  * contact the police if two directly-linked houses are broken into on the same night.
  * Given the root of the binary tree, return the maximum amount of money the thief
- * can rob without alerting the police.</p>
+ * can rob without alerting the police.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes is in the range [0, 10^4].</li>
- *   <li>0 &lt;= Node.val &lt;= 10^4</li>
- * </ul>
- * </p>
+ * Constraints:
+ * - Number of nodes is in the range [0, 10^4].
+ * - 0 <= Node.val <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  root = [3, 2, 3, null, 3, null, 1]
  * Output: 7
  * Explanation: Robbing root (3) skips its children (2 and 3) and allows robbing both grandchildren (3 and 1) for 3 + 3 + 1 = 7.
- *              Skipping root yields at most max(2, 3) + max(3, 1) = 3 + 3 = 6.
+ * Skipping root yields at most max(2, 3) + max(3, 1) = 3 + 3 = 6.
  *
  * Input:  root = [3, 4, 5, 1, 3, null, 1]
  * Output: 9
  * Explanation: Skipping root (3) and robbing its two children (4 and 5) gives 4 + 5 = 9.
- *              Robbing root (3) with grandchildren (1, 3, 1) yields only 3 + 1 + 3 + 1 = 8.
- * </pre>
- * </p>
+ * Robbing root (3) with grandchildren (1, 3, 1) yields only 3 + 1 + 3 + 1 = 8.
  *
- * <p>Technique: Pattern 2 - Take or skip (flag = is this node chosen)
- * (see {@code DPOnTrees.md}, section "Pattern 2: Take or skip (flag = is this node chosen)").</p>
+ * Technique: Pattern 2 - Take or skip (flag = is this node chosen)
+ * (see DPOnTrees.md, section "Pattern 2: Take or skip (flag = is this node chosen)").
  */
 public class HouseRobberIII {
 

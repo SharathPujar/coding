@@ -3,35 +3,30 @@ package com.example.coding.problemsolving.greedyalgorithms.exercises.optional;
 /**
  * Fractional Knapsack Problem.
  *
- * <p>Given {@code n} items where item {@code i} has weight {@code weights[i]} and value
- * {@code values[i]}, and a knapsack with maximum weight capacity {@code capacity}, find the
+ * Given n items where item i has weight weights[i] and value
+ * values[i], and a knapsack with maximum weight capacity capacity, find the
  * maximum total value you can carry. You are allowed to take fractions of any item.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= weights.length == values.length <= 10^5}</li>
- *   <li>{@code 1 <= weights[i], values[i] <= 10^6}</li>
- *   <li>{@code 0 <= capacity <= 10^9}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= weights.length == values.length <= 10^5
+ * - 1 <= weights[i], values[i] <= 10^6
+ * - 0 <= capacity <= 10^9
  *
- * <p>Examples:
- * <ul>
- *   <li>
- *       Input: {@code weights = [10, 20, 30]}, {@code values = [60, 100, 120]}, {@code capacity = 50}<br>
- *       Output: {@code 240.0}<br>
- *       Explanation: Value/weight ratios are 6.0 (item 0), 5.0 (item 1), and 4.0 (item 2). Take
- *       all of item 0 (wt 10, val 60) and item 1 (wt 20, val 100), leaving capacity 20 for 20/30
- *       of item 2 (val 80), totaling 60 + 100 + 80 = 240.0.
- *   </li>
- *   <li>
- *       Input: {@code weights = [10]}, {@code values = [25]}, {@code capacity = 4}<br>
- *       Output: {@code 10.0}<br>
- *       Explanation: Only item 0 is available (ratio 2.5); since capacity is 4 &lt; 10, take
- *       4/10 of item 0 for a value of {@code 25 * (4.0 / 10) = 10.0}.
- *   </li>
- * </ul>
+ * Examples:
+ * -
+ * Input: weights = [10, 20, 30], values = [60, 100, 120], capacity = 50
+ * Output: 240.0
+ * Explanation: Value/weight ratios are 6.0 (item 0), 5.0 (item 1), and 4.0 (item 2). Take
+ * all of item 0 (wt 10, val 60) and item 1 (wt 20, val 100), leaving capacity 20 for 20/30
+ * of item 2 (val 80), totaling 60 + 100 + 80 = 240.0.
  *
- * <p>Technique: Greedy by Value-to-Weight Ratio — "4. Resource Allocation (Knapsack Variations)"
+ * -
+ * Input: weights = [10], values = [25], capacity = 4
+ * Output: 10.0
+ * Explanation: Only item 0 is available (ratio 2.5); since capacity is 4 < 10, take
+ * 4/10 of item 0 for a value of 25 * (4.0 / 10) = 10.0.
+ *
+ * Technique: Greedy by Value-to-Weight Ratio — "4. Resource Allocation (Knapsack Variations)"
  * and "Example 1: The Fractional Knapsack Problem" in GreedyAlgorithms.md.
  */
 public class FractionalKnapsack {

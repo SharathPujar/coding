@@ -3,17 +3,14 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.must;
 /**
  * Contiguous Array (LeetCode 525).
  *
- * <p>Given a binary array {@code nums}, return the maximum length of a
- * contiguous subarray with an equal number of {@code 0} and {@code 1}.
+ * Given a binary array nums, return the maximum length of a
+ * contiguous subarray with an equal number of 0 and 1.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 10^5}</li>
- *   <li>{@code nums[i]} is either {@code 0} or {@code 1}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 10^5
+ * - nums[i] is either 0 or 1
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [0, 1]
  * Output: 2
  * Explanation: The whole array [0, 1] (indices 0..1) contains one 0 and one 1, giving length 2.
@@ -21,10 +18,9 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.must;
  * Input: nums = [0, 1, 0]
  * Output: 2
  * Explanation: Both [0, 1] (indices 0..1) and [1, 0] (indices 1..2) have one 0 and one 1 for max length 2; the full array is unbalanced.
- * </pre>
  *
- * <p>Technique: Prefix Sum + HashMap (transform 0 to -1, find max length with sum 0)
- * ({@code PrefixSum.md} section: "Basic > With HashMaps > Maximum length Subarray sum equals k").
+ * Technique: Prefix Sum + HashMap (transform 0 to -1, find max length with sum 0)
+ * (PrefixSum.md section: "Basic > With HashMaps > Maximum length Subarray sum equals k").
  */
 public class ContiguousArray {
 

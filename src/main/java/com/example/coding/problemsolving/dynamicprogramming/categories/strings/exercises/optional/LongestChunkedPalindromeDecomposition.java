@@ -3,41 +3,35 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
 /**
  * Longest Chunked Palindrome Decomposition
  *
- * <p>You are given a string {@code text}. Split it into {@code k} non-empty substrings
- * {@code (subtext_1, subtext_2, ..., subtext_k)} such that:
- * <ul>
- *   <li>Their concatenation equals {@code text}.</li>
- *   <li>{@code subtext_i == subtext_{k - i + 1}} for all {@code 1 <= i <= k}.</li>
- * </ul>
- * Return the largest possible value of {@code k}. (The chunks themselves do not need to be
+ * You are given a string text. Split it into k non-empty substrings
+ * (subtext_1, subtext_2, ..., subtext_k) such that:
+ * - Their concatenation equals text.
+ * - subtext_i == subtext_{k - i + 1} for all 1 <= i <= k.
+ * Return the largest possible value of k. (The chunks themselves do not need to be
  * palindromes; the sequence of chunks reads the same forwards and backwards.)
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= text.length() <= 1000}</li>
- *   <li>{@code text} consists only of lowercase English characters.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= text.length() <= 1000
+ * - text consists only of lowercase English characters.
  *
- * <p>Examples:
- * <pre>
- *   Input:  text = "ghiabcdefhelloadamhelloabcdefghi"
- *   Output: 7
- *   Explanation: Matching shortest equal prefix/suffix pairs yields "ghi", "abcdef",
- *     "hello", and middle "adam", for 7 chunks: (ghi)(abcdef)(hello)(adam)(hello)(abcdef)(ghi).
+ * Examples:
+ * Input:  text = "ghiabcdefhelloadamhelloabcdefghi"
+ * Output: 7
+ * Explanation: Matching shortest equal prefix/suffix pairs yields "ghi", "abcdef",
+ * "hello", and middle "adam", for 7 chunks: (ghi)(abcdef)(hello)(adam)(hello)(abcdef)(ghi).
  *
- *   Input:  text = "merchant"
- *   Output: 1
- *   Explanation: No non-empty proper prefix equals its matching suffix ("m"!="t",
- *     "me"!="nt", "mer"!="ant", "merc"!="hant"), so the whole string forms 1 chunk.
+ * Input:  text = "merchant"
+ * Output: 1
+ * Explanation: No non-empty proper prefix equals its matching suffix ("m"!="t",
+ * "me"!="nt", "mer"!="ant", "merc"!="hant"), so the whole string forms 1 chunk.
  *
- *   Input:  text = "abcba"
- *   Output: 5
- *   Explanation: Outer characters match greedily ("a"=="a", then "b"=="b", leaving "c"),
- *     giving 5 single-character chunks: (a)(b)(c)(b)(a).
- * </pre>
+ * Input:  text = "abcba"
+ * Output: 5
+ * Explanation: Outer characters match greedily ("a"=="a", then "b"=="b", leaving "c"),
+ * giving 5 single-character chunks: (a)(b)(c)(b)(a).
  *
- * <p>Technique: Template 3 — Substring DP (interval style)
- * (see {@code Strings.md}, section "Template 3: Substring DP (interval style)").
+ * Technique: Template 3 — Substring DP (interval style)
+ * (see Strings.md, section "Template 3: Substring DP (interval style)").
  */
 public class LongestChunkedPalindromeDecomposition {
 

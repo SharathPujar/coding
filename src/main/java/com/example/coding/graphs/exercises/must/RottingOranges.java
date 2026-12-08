@@ -3,24 +3,19 @@ package com.example.coding.graphs.exercises.must;
 /**
  * Rotting Oranges
  *
- * <p>You are given an {@code m x n} {@code grid} where each cell can have one of three values:
- * <ul>
- *   <li>{@code 0}: an empty cell</li>
- *   <li>{@code 1}: a fresh orange</li>
- *   <li>{@code 2}: a rotten orange</li>
- * </ul>
+ * You are given an m x n grid where each cell can have one of three values:
+ * - 0: an empty cell
+ * - 1: a fresh orange
+ * - 2: a rotten orange
  * Every minute, any fresh orange that is 4-directionally adjacent to a rotten orange becomes rotten.
  * Return the minimum number of minutes that must elapse until no cell has a fresh orange.
- * If this is impossible, return {@code -1}.
+ * If this is impossible, return -1.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= m, n &lt;= 10</li>
- *   <li>{@code grid[i][j]} is {@code 0}, {@code 1}, or {@code 2}.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= m, n <= 10
+ * - grid[i][j] is 0, 1, or 2.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: grid = [[2,1,1],[1,1,0],[0,1,1]]
  * Output: 4
  * Explanation: Starting from rotten orange (0,0), rot spreads 1 step per minute: min 1 -> (0,1),(1,0);
@@ -30,9 +25,8 @@ package com.example.coding.graphs.exercises.must;
  * Output: -1
  * Explanation: The fresh orange at bottom-left (2,0) is surrounded by empty cells at (1,0)
  * and (2,1), so rot from (0,0) can never reach it.
- * </pre>
  *
- * <p>Technique: Multi-source BFS level-order graph traversal.
+ * Technique: Multi-source BFS level-order graph traversal.
  * (Graphs.md: "# Traversal")
  */
 public class RottingOranges {

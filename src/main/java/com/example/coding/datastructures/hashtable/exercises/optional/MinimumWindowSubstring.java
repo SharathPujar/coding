@@ -3,18 +3,15 @@ package com.example.coding.datastructures.hashtable.exercises.optional;
 /**
  * Minimum Window Substring.
  *
- * <p>Given two strings {@code s} and {@code t}, return the minimum window substring of {@code s}
- * such that every character in {@code t} (including duplicates) is included in the window. If there
- * is no such substring, return the empty string {@code ""}.
+ * Given two strings s and t, return the minimum window substring of s
+ * such that every character in t (including duplicates) is included in the window. If there
+ * is no such substring, return the empty string "".
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= s.length, t.length &lt;= 10^5</li>
- *   <li>{@code s} and {@code t} consist of uppercase and lowercase English letters.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= s.length, t.length <= 10^5
+ * - s and t consist of uppercase and lowercase English letters.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: s = "ADOBECODEBANC", t = "ABC"
  * Output: "BANC"
  * Explanation: Windows covering A, B, and C include "ADOBEC" (len 6), "CODEBA" (len 6), and
@@ -24,9 +21,8 @@ package com.example.coding.datastructures.hashtable.exercises.optional;
  * Output: ""
  * Explanation: Target t requires two 'a' characters, while s only has one 'a', so no valid
  * window exists.
- * </pre>
  *
- * <p>Technique: 7. Sliding Window + HashMap (HashTable.md).
+ * Technique: 7. Sliding Window + HashMap (HashTable.md).
  */
 public class MinimumWindowSubstring {
 

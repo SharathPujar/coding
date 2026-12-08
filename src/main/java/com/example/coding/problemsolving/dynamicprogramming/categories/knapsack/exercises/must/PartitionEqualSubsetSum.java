@@ -5,18 +5,15 @@ import java.util.Arrays;
 /**
  * Partition Equal Subset Sum
  *
- * <p>Given a non-negative integer array {@code nums}, return {@code true} if you can partition
+ * Given a non-negative integer array nums, return true if you can partition
  * the array into two subsets such that the sum of the elements in both subsets is equal, or
- * {@code false} otherwise. Each element may be used at most once.
+ * false otherwise. Each element may be used at most once.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= nums.length <= 200}</li>
- *   <li>{@code 1 <= nums[i] <= 100}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 200
+ * - 1 <= nums[i] <= 100
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 5, 11, 5]
  * Output: true
  * Explanation: Total sum is 22; the array partitions into [1, 5, 5] and [11], each summing to 11.
@@ -24,9 +21,8 @@ import java.util.Arrays;
  * Input: nums = [1, 2, 3, 5]
  * Output: false
  * Explanation: Total sum is 11 (odd), so the array cannot be split into two subsets with equal integer sums.
- * </pre>
  *
- * <p>Technique: Partition Equal Subset Sum (see {@code Knapsack.md} section
+ * Technique: Partition Equal Subset Sum (see Knapsack.md section
  * "Partition Equal Subset Sum").
  */
 public class PartitionEqualSubsetSum {

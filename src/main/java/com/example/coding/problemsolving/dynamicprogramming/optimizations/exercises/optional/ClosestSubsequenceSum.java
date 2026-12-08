@@ -3,44 +3,39 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
 /**
  * Closest Subsequence Sum
  *
- * <p>You are given an integer array {@code nums} and an integer {@code goal}. You want to choose
- * a subsequence of {@code nums} (possibly empty, with sum {@code 0}) such that the sum of its
- * elements is as close as possible to {@code goal}. Return the minimum possible value of
- * {@code Math.abs(sum - goal)}.
+ * You are given an integer array nums and an integer goal. You want to choose
+ * a subsequence of nums (possibly empty, with sum 0) such that the sum of its
+ * elements is as close as possible to goal. Return the minimum possible value of
+ * Math.abs(sum - goal).
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 40}</li>
- *   <li>{@code -10^7 <= nums[i] <= 10^7}</li>
- *   <li>{@code -10^9 <= goal <= 10^9}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 40
+ * - -10^7 <= nums[i] <= 10^7
+ * - -10^9 <= goal <= 10^9
  *
- * <p>Examples:
- * <ul>
- *   <li>
- *     Input: {@code nums = [5, -7, 3, 5], goal = 6}<br>
- *     Output: {@code 0}<br>
- *     Explanation: Choosing the subsequence {@code [5, -7, 3, 5]} gives sum 5 + (-7) + 3 + 5 = 6,
- *     matching {@code goal = 6} with difference {@code |6 - 6| = 0}.
- *   </li>
- *   <li>
- *     Input: {@code nums = [7, -9, 15, -2], goal = -5}<br>
- *     Output: {@code 1}<br>
- *     Explanation: Choosing the subsequence {@code [7, -9, -2]} yields sum 7 + (-9) + (-2) = -4;
- *     no subsequence sums to -5, so the minimum difference is {@code |-4 - (-5)| = 1}.
- *   </li>
- * </ul>
+ * Examples:
+ * -
+ * Input: nums = [5, -7, 3, 5], goal = 6
+ * Output: 0
+ * Explanation: Choosing the subsequence [5, -7, 3, 5] gives sum 5 + (-7) + 3 + 5 = 6,
+ * matching goal = 6 with difference |6 - 6| = 0.
  *
- * <p>Technique practised: <b>Meet-in-the-Middle</b> (Optimizations.md, Section 10).
+ * -
+ * Input: nums = [7, -9, 15, -2], goal = -5
+ * Output: 1
+ * Explanation: Choosing the subsequence [7, -9, -2] yields sum 7 + (-9) + (-2) = -4;
+ * no subsequence sums to -5, so the minimum difference is |-4 - (-5)| = 1.
+ *
+ * Technique practised: Meet-in-the-Middle (Optimizations.md, Section 10).
  */
 public class ClosestSubsequenceSum {
 
     /**
-     * Returns the minimum absolute difference between {@code goal} and any subsequence sum of {@code nums}.
+     * Returns the minimum absolute difference between goal and any subsequence sum of nums.
      *
      * @param nums input array
      * @param goal target sum
-     * @return minimum {@code |sum - goal|}
+     * @return minimum |sum - goal|
      */
     public static int minAbsDifference(int[] nums, int goal) {
         // TODO: Split nums into two halves, enumerate subset sums for each half, and combine via sorting/two-pointers.

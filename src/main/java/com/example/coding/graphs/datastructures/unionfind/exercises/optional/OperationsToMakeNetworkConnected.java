@@ -5,22 +5,19 @@ import java.util.Arrays;
 /**
  * Number of Operations to Make Network Connected.
  *
- * <p>Problem: There are {@code n} computers numbered from {@code 0} to {@code n - 1} connected by
- * ethernet cables {@code connections} forming a network where {@code connections[i] = [ai, bi]}
- * represents a connection between computers {@code ai} and {@code bi}. You can extract any
+ * Problem: There are n computers numbered from 0 to n - 1 connected by
+ * ethernet cables connections forming a network where connections[i] = [ai, bi]
+ * represents a connection between computers ai and bi. You can extract any
  * redundant cable between two connected computers and place it between any pair of disconnected
  * computers. Return the minimum number of operations needed to make all computers connected,
- * or {@code -1} if it is not possible.
+ * or -1 if it is not possible.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n <= 10^5}</li>
- *   <li>{@code 0 <= connections.length <= 10^5}</li>
- *   <li>{@code 0 <= ai, bi < n}, {@code ai != bi}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 10^5
+ * - 0 <= connections.length <= 10^5
+ * - 0 <= ai, bi < n, ai != bi
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 4, connections = [[0,1],[0,2],[1,2]]
  * Output: 1
  * Explanation: Connections form {0,1,2} (with [1,2] redundant) and isolated {3}. Moving the extra
@@ -29,9 +26,8 @@ import java.util.Arrays;
  * Input: n = 6, connections = [[0,1],[0,2],[0,3],[1,2]]
  * Output: -1
  * Explanation: Connecting 6 computers requires at least n - 1 = 5 cables, but only 4 are provided.
- * </pre>
  *
- * <p>Technique: Usages &gt; Network Connectivity Problems.
+ * Technique: Usages > Network Connectivity Problems.
  */
 public class OperationsToMakeNetworkConnected {
 
@@ -39,8 +35,8 @@ public class OperationsToMakeNetworkConnected {
      * Returns the minimum cable moves required to connect all n computers, or -1 if impossible.
      *
      * @param n           number of computers
-     * @param connections existing ethernet cables {@code [a, b]}
-     * @return minimum operations or {@code -1}
+     * @param connections existing ethernet cables [a, b]
+     * @return minimum operations or -1
      */
     public static int makeConnected(int n, int[][] connections) {
         // TODO: Check connections.length >= n - 1, then count components with Union-Find (answer is components - 1).

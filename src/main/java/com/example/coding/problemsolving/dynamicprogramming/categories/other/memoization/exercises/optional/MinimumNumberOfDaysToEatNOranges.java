@@ -3,44 +3,38 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.me
 /**
  * Minimum Number of Days to Eat N Oranges
  *
- * <p>There are {@code n} oranges in the kitchen and you decide to eat some of these oranges every
+ * There are n oranges in the kitchen and you decide to eat some of these oranges every
  * day as follows:
- * <ul>
- *   <li>Eat one orange.</li>
- *   <li>If the number of remaining oranges {@code n} is divisible by 2, then you can eat
- *       {@code n / 2} oranges.</li>
- *   <li>If the number of remaining oranges {@code n} is divisible by 3, then you can eat
- *       {@code 2 * (n / 3)} oranges.</li>
- * </ul>
- * You can only choose one of the actions per day. Given the integer {@code n}, return the minimum
- * number of days to eat {@code n} oranges.
+ * - Eat one orange.
+ * - If the number of remaining oranges n is divisible by 2, then you can eat
+ * n / 2 oranges.
+ * - If the number of remaining oranges n is divisible by 3, then you can eat
+ * 2 * (n / 3) oranges.
+ * You can only choose one of the actions per day. Given the integer n, return the minimum
+ * number of days to eat n oranges.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n <= 2 * 10^9} (also handle {@code n == 0} gracefully)</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 2 * 10^9 (also handle n == 0 gracefully)
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 10
  * Output: 4
  * Explanation: Day 1: eat 1 orange (9 left); Day 2: eat 2*(9/3)=6 (3 left);
- *              Day 3: eat 2*(3/3)=2 (1 left); Day 4: eat 1 (0 left).
+ * Day 3: eat 2*(3/3)=2 (1 left); Day 4: eat 1 (0 left).
  *
  * Input: n = 6
  * Output: 3
  * Explanation: Day 1: eat 2*(6/3)=4 oranges (2 left); Day 2: eat 2/2=1 (1 left);
- *              Day 3: eat 1 (0 left).
- * </pre>
+ * Day 3: eat 1 (0 left).
  *
- * <p>Technique: Sparse-state Top-down Memoization using a Map (branching on {@code n / 2} and
- * {@code n / 3} with modulo remainder days; practises {@code Memoization.md} section:
- * {@code ### Hard}).
+ * Technique: Sparse-state Top-down Memoization using a Map (branching on n / 2 and
+ * n / 3 with modulo remainder days; practises Memoization.md section:
+ * ### Hard).
  */
 public class MinimumNumberOfDaysToEatNOranges {
 
     /**
-     * Returns the minimum number of days required to eat {@code n} oranges.
+     * Returns the minimum number of days required to eat n oranges.
      *
      * @param n the initial number of oranges
      * @return the minimum number of days

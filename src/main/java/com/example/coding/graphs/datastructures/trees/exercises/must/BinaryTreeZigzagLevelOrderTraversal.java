@@ -9,24 +9,20 @@ import java.util.Objects;
  * Given the root of a binary tree, return the zigzag level order traversal of its nodes' values
  * (i.e., from left to right, then right to left for the next level, and alternate between).
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes in the tree is in the range [0, 2000].</li>
- *   <li>-100 &lt;= Node.val &lt;= 100</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes in the tree is in the range [0, 2000].
+ * - -100 <= Node.val <= 100
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: root = [3, 9, 20, null, null, 15, 7]<br>
- *       Output: [[3], [20, 9], [15, 7]]<br>
- *       Explanation: Level 0 is traversed left-to-right ([3]), level 1 right-to-left ([20, 9]),
- *       and level 2 left-to-right ([15, 7]).</li>
- *   <li>Input: root = [1]<br>
- *       Output: [[1]]<br>
- *       Explanation: Only level 0 exists with the single root node 1, giving [[1]].</li>
- * </ul>
+ * Examples:
+ * - Input: root = [3, 9, 20, null, null, 15, 7]
+ * Output: [[3], [20, 9], [15, 7]]
+ * Explanation: Level 0 is traversed left-to-right ([3]), level 1 right-to-left ([20, 9]),
+ * and level 2 left-to-right ([15, 7]).
+ * - Input: root = [1]
+ * Output: [[1]]
+ * Explanation: Only level 0 exists with the single root node 1, giving [[1]].
  *
- * <p>Technique: Level Order Traversal / ZigZag Level Order (BFS with level-by-level queue
+ * Technique: Level Order Traversal / ZigZag Level Order (BFS with level-by-level queue
  * processing and alternating direction), from Trees.md section "Traversal".
  */
 public class BinaryTreeZigzagLevelOrderTraversal {

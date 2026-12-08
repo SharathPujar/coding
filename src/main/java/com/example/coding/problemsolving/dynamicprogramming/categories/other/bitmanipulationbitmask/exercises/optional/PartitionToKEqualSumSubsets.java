@@ -5,31 +5,27 @@ import java.util.Arrays;
 /**
  * Partition to K Equal Sum Subsets
  *
- * <p>Given an integer array {@code nums} and an integer {@code k}, return {@code true} if it is
- * possible to divide this array into {@code k} non-empty subsets whose sums are all equal.
+ * Given an integer array nums and an integer k, return true if it is
+ * possible to divide this array into k non-empty subsets whose sums are all equal.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= k <= nums.length <= 16}</li>
- *   <li>{@code 1 <= nums[i] <= 10^4}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= k <= nums.length <= 16
+ * - 1 <= nums[i] <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [4, 3, 2, 3, 5, 2, 1], k = 4
  * Output: true
  * Explanation: Total sum is 20 (target 20 / 4 = 5 per subset); the elements partition
- *              into [5], [1, 4], [2, 3], and [2, 3], each summing to 5.
+ * into [5], [1, 4], [2, 3], and [2, 3], each summing to 5.
  *
  * Input: nums = [1, 2, 3, 4], k = 3
  * Output: false
  * Explanation: Total sum is 1 + 2 + 3 + 4 = 10, which is not divisible by k = 3,
- *              so 3 equal-sum subsets are impossible.
- * </pre>
+ * so 3 equal-sum subsets are impossible.
  *
- * <p>Technique practised: Subset Bitmask DP tracking current partial bucket sum
- * ({@code dp[mask]} storing sum modulo {@code target})
- * (see {@code BitManipulationBitmask.md} - "Partition Equal Subset Sum - Bitmask DP" and
+ * Technique practised: Subset Bitmask DP tracking current partial bucket sum
+ * (dp[mask] storing sum modulo target)
+ * (see BitManipulationBitmask.md - "Partition Equal Subset Sum - Bitmask DP" and
  * "Problems List").
  */
 public class PartitionToKEqualSumSubsets {

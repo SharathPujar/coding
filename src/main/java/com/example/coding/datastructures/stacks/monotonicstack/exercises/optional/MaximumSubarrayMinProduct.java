@@ -3,31 +3,27 @@ package com.example.coding.datastructures.stacks.monotonicstack.exercises.option
 /**
  * Maximum Subarray Min-Product
  *
- * <p>The min-product of an array is equal to the minimum value in the array multiplied by the
- * array's sum. Given an array of positive integers {@code nums}, return the maximum min-product
- * of any non-empty subarray of {@code nums}. Since the answer may be large, return it modulo
- * {@code 10^9 + 7}. Note that the min-product should be maximized before taking the modulo.
+ * The min-product of an array is equal to the minimum value in the array multiplied by the
+ * array's sum. Given an array of positive integers nums, return the maximum min-product
+ * of any non-empty subarray of nums. Since the answer may be large, return it modulo
+ * 10^9 + 7. Note that the min-product should be maximized before taking the modulo.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 10^5}</li>
- *   <li>{@code 1 <= nums[i] <= 10^7}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 10^5
+ * - 1 <= nums[i] <= 10^7
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 2, 3, 2]
  * Output: 14
  * Explanation: Subarray [2, 3, 2] (indices 1..3) has min 2 and sum 2 + 3 + 2 = 7, giving 2 * 7 = 14,
- *              beating [1, 2, 3, 2] (1 * 8 = 8) and [3] (3 * 3 = 9).
+ * beating [1, 2, 3, 2] (1 * 8 = 8) and [3] (3 * 3 = 9).
  *
  * Input: nums = [2, 3, 3, 1, 2]
  * Output: 18
  * Explanation: Subarray [3, 3] (indices 1..2) has min 3 and sum 3 + 3 = 6, giving 3 * 6 = 18,
- *              beating [2, 3, 3] (2 * 8 = 16) and the full array (1 * 11 = 11).
- * </pre>
+ * beating [2, 3, 3] (2 * 8 = 16) and the full array (1 * 11 = 11).
  *
- * <p>Technique: Monotonic Increasing Stack + Prefix Sum — find nearest smaller element bounds
+ * Technique: Monotonic Increasing Stack + Prefix Sum — find nearest smaller element bounds
  * to the left and right of each element, then query the subarray sum in O(1) via prefix sums
  * (see MonotonicStack.md section: "Patterns > with Prefix Sum").
  */

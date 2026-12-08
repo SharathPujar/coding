@@ -5,35 +5,31 @@ import java.util.*;
 /**
  * Infix to Prefix Notation Conversion.
  *
- * <p>Given a valid infix arithmetic expression containing non-negative integers (which may
- * have multiple digits), left-associative binary operators {@code '+'}, {@code '-'},
- * {@code '*'}, {@code '/'}, parentheses {@code '('}, {@code ')'}, and optional whitespace,
+ * Given a valid infix arithmetic expression containing non-negative integers (which may
+ * have multiple digits), left-associative binary operators '+', '-',
+ * '*', '/', parentheses '(', ')', and optional whitespace,
  * convert it into a single-space-separated prefix (Polish) expression string.
  *
- * <p>Note: When using the reverse -> postfix -> reverse method, preserve left-associativity
+ * Note: When using the reverse -> postfix -> reverse method, preserve left-associativity
  * for equal-precedence operators (only pop operators with strictly higher precedence during
  * the reversed scan).
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= expression.length() <= 10^4}</li>
- *   <li>All operators are left-associative; {@code '*', '/'} bind tighter than {@code '+', '-'}.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= expression.length() <= 10^4
+ * - All operators are left-associative; '*', '/' bind tighter than '+', '-'.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  "3 + 5 * 2"
  * Output: "+ 3 * 5 2"
  * Explanation: '*' binds tighter than '+', so 5 * 2 converts to "* 5 2" first,
- *              and '+' is placed ahead of 3 and "* 5 2" to give "+ 3 * 5 2".
+ * and '+' is placed ahead of 3 and "* 5 2" to give "+ 3 * 5 2".
  *
  * Input:  "(3 + 5) * 2"
  * Output: "* + 3 5 2"
  * Explanation: Parentheses group 3 + 5 into "+ 3 5" first, and '*' precedes
- *              that subexpression and 2 to give "* + 3 5 2".
- * </pre>
+ * that subexpression and 2 to give "* + 3 5 2".
  *
- * <p>Technique: Reverse expression (swap parentheses) -> modified Shunting-Yard -> reverse tokens
+ * Technique: Reverse expression (swap parentheses) -> modified Shunting-Yard -> reverse tokens
  * (see ExpressionEvaluation.md: "Intermediate Expression Evaluation — Convert Infix to Prefix Notation").
  */
 public class InfixToPrefixConversion {

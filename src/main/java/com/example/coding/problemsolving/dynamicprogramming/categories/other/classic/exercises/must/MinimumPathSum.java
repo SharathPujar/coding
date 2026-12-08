@@ -5,27 +5,23 @@ import java.util.Arrays;
 /**
  * Minimum Path Sum
  *
- * <p>Given an {@code m x n} {@code grid} filled with non-negative numbers, find a path from top
+ * Given an m x n grid filled with non-negative numbers, find a path from top
  * left to bottom right, which minimizes the sum of all numbers along its path. You can only move
  * either down or right at any point in time.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= grid.length, grid[0].length &lt;= 200</li>
- *   <li>0 &lt;= grid[i][j] &lt;= 200</li>
- * </ul>
+ * Constraints:
+ * - 1 <= grid.length, grid[0].length <= 200
+ * - 0 <= grid[i][j] <= 200
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: grid = [[1, 3, 1], [1, 5, 1], [4, 2, 1]]<br>
- *       Output: 7<br>
- *       Explanation: Minimum path sums per cell are [[1, 4, 5], [2, 7, 6], [6, 8, 7]]; the path 1 -&gt; 3 -&gt; 1 -&gt; 1 -&gt; 1 (right, right, down, down) minimizes the sum at 7.</li>
- *   <li>Input: grid = [[1, 2, 3], [4, 5, 6]]<br>
- *       Output: 12<br>
- *       Explanation: Minimum path sums per cell are [[1, 3, 6], [5, 8, 12]]; the path 1 -&gt; 2 -&gt; 3 -&gt; 6 (right, right, down) gives the minimum sum 12.</li>
- * </ul>
+ * Examples:
+ * - Input: grid = [[1, 3, 1], [1, 5, 1], [4, 2, 1]]
+ * Output: 7
+ * Explanation: Minimum path sums per cell are [[1, 4, 5], [2, 7, 6], [6, 8, 7]]; the path 1 -> 3 -> 1 -> 1 -> 1 (right, right, down, down) minimizes the sum at 7.
+ * - Input: grid = [[1, 2, 3], [4, 5, 6]]
+ * Output: 12
+ * Explanation: Minimum path sums per cell are [[1, 3, 6], [5, 8, 12]]; the path 1 -> 2 -> 3 -> 6 (right, right, down) gives the minimum sum 12.
  *
- * <p>Technique: 2D Grid DP / Traversal
+ * Technique: 2D Grid DP / Traversal
  * (Classic.md - "2D Grid Traversal - Just use DFS?").
  */
 public class MinimumPathSum {

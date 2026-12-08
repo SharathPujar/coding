@@ -3,32 +3,28 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
 /**
  * Unique Substrings in a Wraparound String
  *
- * <p>Consider the infinite wraparound string {@code base} of {@code "abcdefghijklmnopqrstuvwxyz"},
- * i.e. {@code "...zabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcd..."}.
- * Given a string {@code p}, return the number of unique non-empty substrings of {@code p} that
- * appear in {@code base}.
+ * Consider the infinite wraparound string base of "abcdefghijklmnopqrstuvwxyz",
+ * i.e. "...zabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcd...".
+ * Given a string p, return the number of unique non-empty substrings of p that
+ * appear in base.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= p.length() <= 10^5}</li>
- *   <li>{@code p} consists of lowercase English letters.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= p.length() <= 10^5
+ * - p consists of lowercase English letters.
  *
- * <p>Examples:
- * <pre>
- *   Input:  p = "zab"
- *   Output: 6
- *   Explanation: Since 'z'->'a'->'b' wraps consecutively in base, all 6 non-empty
- *     substrings ("z", "a", "b", "za", "ab", "zab") appear in base (dp['z']=1, dp['a']=2, dp['b']=3).
+ * Examples:
+ * Input:  p = "zab"
+ * Output: 6
+ * Explanation: Since 'z'->'a'->'b' wraps consecutively in base, all 6 non-empty
+ * substrings ("z", "a", "b", "za", "ab", "zab") appear in base (dp['z']=1, dp['a']=2, dp['b']=3).
  *
- *   Input:  p = "cac"
- *   Output: 2
- *   Explanation: Neither "ca" nor "ac" is consecutive in base, so only single characters
- *     appear: "c" and "a" (the trailing "c" is a duplicate), giving 2.
- * </pre>
+ * Input:  p = "cac"
+ * Output: 2
+ * Explanation: Neither "ca" nor "ac" is consecutive in base, so only single characters
+ * appear: "c" and "a" (the trailing "c" is a duplicate), giving 2.
  *
- * <p>Technique: Template 4 — Ending-character table {@code dp[26]}
- * (see {@code Strings.md}, section "Template 4: Ending-character table dp[26]").
+ * Technique: Template 4 — Ending-character table dp[26]
+ * (see Strings.md, section "Template 4: Ending-character table dp[26]").
  */
 public class UniqueSubstringsInWraparoundString {
 

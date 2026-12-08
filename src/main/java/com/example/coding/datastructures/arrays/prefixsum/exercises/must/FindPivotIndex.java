@@ -3,20 +3,17 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.must;
 /**
  * Find Pivot Index (LeetCode 724).
  *
- * <p>Given an array of integers {@code nums}, calculate the pivot (equilibrium)
+ * Given an array of integers nums, calculate the pivot (equilibrium)
  * index of this array. The pivot index is the index where the sum of all the
  * numbers strictly to the left of the index is equal to the sum of all the
  * numbers strictly to the index's right. Return the leftmost pivot index, or
- * {@code -1} if no such index exists.
+ * -1 if no such index exists.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 10^4}</li>
- *   <li>{@code -1000 <= nums[i] <= 1000}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 10^4
+ * - -1000 <= nums[i] <= 1000
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 7, 3, 6, 5, 6]
  * Output: 3
  * Explanation: At index 3 (value 6), left sum is 1 + 7 + 3 = 11 and right sum is 5 + 6 = 11; earlier indices do not balance.
@@ -24,10 +21,9 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.must;
  * Input: nums = [1, 2, 3]
  * Output: -1
  * Explanation: Left/right sum pairs are (0, 5) at index 0, (1, 3) at index 1, and (3, 0) at index 2; none are equal.
- * </pre>
  *
- * <p>Technique: Equilibrium Index via total sum and running left prefix sum
- * ({@code PrefixSum.md} section: "Basic > Checking Equilibrium Index").
+ * Technique: Equilibrium Index via total sum and running left prefix sum
+ * (PrefixSum.md section: "Basic > Checking Equilibrium Index").
  */
 public class FindPivotIndex {
 

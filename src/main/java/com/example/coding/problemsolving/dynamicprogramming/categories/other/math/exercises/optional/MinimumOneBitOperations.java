@@ -3,22 +3,17 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.ma
 /**
  * Minimum One Bit Operations to Make Integers Zero
  *
- * <p>Given a non-negative integer {@code n}, you may transform it into {@code 0} using any
+ * Given a non-negative integer n, you may transform it into 0 using any
  * number of the following two operations:
- * <ol>
- *   <li>Flip the rightmost (0-th) bit in the binary representation of {@code n}.</li>
- *   <li>Flip the {@code i}-th bit ({@code i > 0}) if the {@code (i - 1)}-th bit is 1 and
- *       all bits from {@code (i - 2)} down to {@code 0} are 0.</li>
- * </ol>
- * Return the minimum number of operations to transform {@code n} into {@code 0}.
+ * - Flip the rightmost (0-th) bit in the binary representation of n.
+ * - Flip the i-th bit (i > 0) if the (i - 1)-th bit is 1 and
+ * all bits from (i - 2) down to 0 are 0.
+ * Return the minimum number of operations to transform n into 0.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= n &lt;= 10^9</li>
- * </ul>
+ * Constraints:
+ * - 0 <= n <= 10^9
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 3
  * Output: 2
  * Explanation: In binary, 3 is "11". Since bit 0 is 1, operation 2 flips bit 1 (11 -> 01),
@@ -29,9 +24,8 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.ma
  * Explanation: In binary, 6 is "110". Using op 2 then op 1 alternately:
  * 110 (op 2 on bit 2) -> 010 (op 1) -> 011 (op 2 on bit 1) -> 001 (op 1) -> 000,
  * taking 4 operations total.
- * </pre>
  *
- * <p>Technique: Bit-manipulation Dynamic Programming / Gray code inversion recurrence
+ * Technique: Bit-manipulation Dynamic Programming / Gray code inversion recurrence
  * (see Math.md, section "### Hard" - Minimum One Bit Operations to Make Integers Zero).
  */
 public class MinimumOneBitOperations {

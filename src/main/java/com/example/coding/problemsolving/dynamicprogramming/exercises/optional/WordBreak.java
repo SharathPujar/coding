@@ -5,19 +5,16 @@ import java.util.List;
 /**
  * Word Break
  *
- * <p>Given a string {@code s} and a dictionary of strings {@code wordDict}, return {@code true} if
- * {@code s} can be segmented into a space-separated sequence of one or more dictionary words. Note
+ * Given a string s and a dictionary of strings wordDict, return true if
+ * s can be segmented into a space-separated sequence of one or more dictionary words. Note
  * that the same word in the dictionary may be reused multiple times in the segmentation.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= s.length &lt;= 300</li>
- *   <li>1 &lt;= wordDict.length &lt;= 1000</li>
- *   <li>1 &lt;= wordDict[i].length &lt;= 20</li>
- * </ul>
+ * Constraints:
+ * - 1 <= s.length <= 300
+ * - 1 <= wordDict.length <= 1000
+ * - 1 <= wordDict[i].length <= 20
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: s = "leetcode", wordDict = ["leet", "code"]
  * Output: true
  * Explanation: Starting with dp[0] = true, "leet" (indices 0..3) sets dp[4] = true, and
@@ -27,10 +24,9 @@ import java.util.List;
  * Output: false
  * Explanation: Reachable splits "cat" + "sand" (dp[3] -> dp[7]) and "cats" + "and"
  * (dp[4] -> dp[7]) both leave the suffix "og", which is not in wordDict (dp[9] = false).
- * </pre>
  *
- * <p>Technique: Possibility problems (determining if a task is achievable) — see
- * {@code DynamicProgramming.md} section "Categories -&gt; Possibility problems".
+ * Technique: Possibility problems (determining if a task is achievable) — see
+ * DynamicProgramming.md section "Categories -> Possibility problems".
  */
 public class WordBreak {
 

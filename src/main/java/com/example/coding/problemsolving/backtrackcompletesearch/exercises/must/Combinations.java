@@ -8,17 +8,14 @@ import java.util.List;
 /**
  * Combinations (LeetCode 77).
  *
- * <p>Given two integers {@code n} and {@code k}, return all possible combinations of {@code k}
- * numbers chosen from the range {@code [1, n]}. You may return the answer in any order.
+ * Given two integers n and k, return all possible combinations of k
+ * numbers chosen from the range [1, n]. You may return the answer in any order.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n <= 20}</li>
- *   <li>{@code 1 <= k <= n} (if {@code k > n} or {@code k < 0}, return an empty list)</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 20
+ * - 1 <= k <= n (if k > n or k < 0, return an empty list)
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 4, k = 2
  * Output: [[1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]]
  * Explanation: Choosing 2 distinct numbers in increasing order from [1..4] yields C(4, 2) = 6 pairs:
@@ -27,10 +24,9 @@ import java.util.List;
  * Input: n = 1, k = 1
  * Output: [[1]]
  * Explanation: From [1], there is C(1, 1) = 1 way to choose 1 number, giving [1].
- * </pre>
  *
- * <p>Technique practised: Backtracking with start-index subset/combination exploration
- * ({@code BacktrackCompleteSearch.md}, section "Backtracking" — Subsets pattern).
+ * Technique practised: Backtracking with start-index subset/combination exploration
+ * (BacktrackCompleteSearch.md, section "Backtracking" — Subsets pattern).
  */
 public class Combinations {
 

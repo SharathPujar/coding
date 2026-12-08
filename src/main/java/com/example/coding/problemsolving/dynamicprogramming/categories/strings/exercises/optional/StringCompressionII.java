@@ -3,34 +3,30 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
 /**
  * String Compression II
  *
- * <p>Run-length encoding compresses a string by replacing consecutive identical characters
- * (repeated 2 or more times) with the character followed by the count (e.g., {@code "aaabcccd"}
- * becomes {@code "a3bc3d"}). Given a string {@code s} and an integer {@code k}, you may delete
- * at most {@code k} characters from {@code s} such that the run-length encoded version of
- * {@code s} has minimum length. Return that minimum length.
+ * Run-length encoding compresses a string by replacing consecutive identical characters
+ * (repeated 2 or more times) with the character followed by the count (e.g., "aaabcccd"
+ * becomes "a3bc3d"). Given a string s and an integer k, you may delete
+ * at most k characters from s such that the run-length encoded version of
+ * s has minimum length. Return that minimum length.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= s.length() <= 100}</li>
- *   <li>{@code 0 <= k <= s.length()}</li>
- *   <li>{@code s} contains only lowercase English letters.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= s.length() <= 100
+ * - 0 <= k <= s.length()
+ * - s contains only lowercase English letters.
  *
- * <p>Examples:
- * <pre>
- *   Input:  s = "aaabcccd", k = 2
- *   Output: 4
- *   Explanation: Deleting 'b' (index 3) and 'd' (index 7) leaves "aaaccc", which encodes
- *     to "a3c3" of length 4 (vs. "a3bc3d", length 6, with 0 deletions).
+ * Examples:
+ * Input:  s = "aaabcccd", k = 2
+ * Output: 4
+ * Explanation: Deleting 'b' (index 3) and 'd' (index 7) leaves "aaaccc", which encodes
+ * to "a3c3" of length 4 (vs. "a3bc3d", length 6, with 0 deletions).
  *
- *   Input:  s = "aabbaa", k = 2
- *   Output: 2
- *   Explanation: Deleting both 'b's (indices 2 and 3) merges the two "aa" runs into
- *     "aaaa", which encodes to "a4" of length 2.
- * </pre>
+ * Input:  s = "aabbaa", k = 2
+ * Output: 2
+ * Explanation: Deleting both 'b's (indices 2 and 3) merges the two "aa" runs into
+ * "aaaa", which encodes to "a4" of length 2.
  *
- * <p>Technique: Template 5 — Position x budget {@code dp[i][k]}
- * (see {@code Strings.md}, section "Template 5: Position x budget dp[i][k]").
+ * Technique: Template 5 — Position x budget dp[i][k]
+ * (see Strings.md, section "Template 5: Position x budget dp[i][k]").
  */
 public class StringCompressionII {
 

@@ -3,34 +3,30 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.interval
 /**
  * Guess Number Higher or Lower II
  *
- * <p>We are playing the Guessing Game. I pick a number from {@code 1} to {@code n}. You have to
+ * We are playing the Guessing Game. I pick a number from 1 to n. You have to
  * guess which number I picked. Every time you guess wrong, I will tell you whether the number I
- * picked is higher or lower than your guess. Whenever you guess a particular number {@code x} and
- * you guess wrong, you pay {@code $x}. You win the game when you guess the number I picked.
+ * picked is higher or lower than your guess. Whenever you guess a particular number x and
+ * you guess wrong, you pay $x. You win the game when you guess the number I picked.
  *
- * <p>Given a particular {@code n}, return the minimum amount of money you need to guarantee a win
+ * Given a particular n, return the minimum amount of money you need to guarantee a win
  * regardless of what number I pick.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= n &lt;= 200</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 200
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 10
  * Output: 16
  * Explanation: Start by guessing 7 ($7). If lower ([1..6]), guess 3 ($3) then 5 ($5) at worst;
- *   if higher ([8..10]), guess 9 ($9), which identifies 8 or 10. Worst-case cost is
- *   7 + max(3 + 5, 9) = 7 + 9 = $16.
+ * if higher ([8..10]), guess 9 ($9), which identifies 8 or 10. Worst-case cost is
+ * 7 + max(3 + 5, 9) = 7 + 9 = $16.
  *
  * Input: n = 1
  * Output: 0
  * Explanation: Only 1 is possible, so guessing 1 wins immediately with $0 paid.
- * </pre>
  *
- * <p>Technique: Non-Merging Intervals — Pivot Minimax (trying every guess {@code k} in
- * {@code [i, j]} and taking the worst-case subinterval cost, see {@code Intervals.md} ->
+ * Technique: Non-Merging Intervals — Pivot Minimax (trying every guess k in
+ * [i, j] and taking the worst-case subinterval cost, see Intervals.md ->
  * "Non-Merging Intervals / Guess Number Higher or Lower II").
  */
 public class GuessNumberHigherOrLowerII {

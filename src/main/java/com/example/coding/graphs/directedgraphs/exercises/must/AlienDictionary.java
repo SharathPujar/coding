@@ -5,35 +5,31 @@ import java.util.Arrays;
 /**
  * Alien Dictionary
  *
- * <p>There is a new alien language that uses the English alphabet, though the order among the
- * letters is unknown. You are given a list of strings {@code words} from the alien language's
- * dictionary, where the strings in {@code words} are sorted lexicographically by the rules of this
+ * There is a new alien language that uses the English alphabet, though the order among the
+ * letters is unknown. You are given a list of strings words from the alien language's
+ * dictionary, where the strings in words are sorted lexicographically by the rules of this
  * new language.
  *
- * <p>Derive the order of letters in this language and return a string of all unique letters
- * appearing in {@code words} sorted in lexicographically increasing order. If there is no valid
- * solution (e.g. a cyclic ordering or a longer word appearing before its prefix), return {@code ""}.
+ * Derive the order of letters in this language and return a string of all unique letters
+ * appearing in words sorted in lexicographically increasing order. If there is no valid
+ * solution (e.g. a cyclic ordering or a longer word appearing before its prefix), return "".
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= words.length <= 100}</li>
- *   <li>{@code 1 <= words[i].length <= 100}</li>
- *   <li>{@code words[i]} consists of only lowercase English letters.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= words.length <= 100
+ * - 1 <= words[i].length <= 100
+ * - words[i] consists of only lowercase English letters.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  words = ["wrt", "wrf", "er", "ett", "rftt"]
  * Output: "wertf"
  * Explanation: Adjacent pairs give edges t -> f ("wrt"/"wrf"), w -> e ("wrf"/"er"),
- *              r -> t ("er"/"ett"), and e -> r ("ett"/"rftt"). Topological sort yields "wertf".
+ * r -> t ("er"/"ett"), and e -> r ("ett"/"rftt"). Topological sort yields "wertf".
  *
  * Input:  words = ["z", "x", "z"]
  * Output: ""
- * Explanation: The order is invalid because z &lt; x and x &lt; z form a cycle.
- * </pre>
+ * Explanation: The order is invalid because z < x and x < z form a cycle.
  *
- * <p>Technique: Topological Sort on Derived Precedence Graph — see {@code DirectedGraphs.md}
+ * Technique: Topological Sort on Derived Precedence Graph — see DirectedGraphs.md
  * section "Topological Sort".
  */
 public class AlienDictionary {

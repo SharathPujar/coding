@@ -8,20 +8,17 @@ import java.util.PriorityQueue;
 /**
  * Find K Pairs with Smallest Sums.
  *
- * <p>You are given two integer arrays {@code nums1} and {@code nums2} sorted in non-decreasing
- * order and an integer {@code k}. Define a pair {@code (u, v)} which consists of one element from
- * {@code nums1} and one element from {@code nums2}. Return the {@code k} pairs
- * {@code (u1, v1), (u2, v2), ..., (uk, vk)} with the smallest sums.
+ * You are given two integer arrays nums1 and nums2 sorted in non-decreasing
+ * order and an integer k. Define a pair (u, v) which consists of one element from
+ * nums1 and one element from nums2. Return the k pairs
+ * (u1, v1), (u2, v2), ..., (uk, vk) with the smallest sums.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= nums1.length, nums2.length &lt;= 10^5</li>
- *   <li>-10^9 &lt;= nums1[i], nums2[i] &lt;= 10^9</li>
- *   <li>0 &lt;= k &lt;= 10^4</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums1.length, nums2.length <= 10^5
+ * - -10^9 <= nums1[i], nums2[i] <= 10^9
+ * - 0 <= k <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums1 = [1, 7, 11], nums2 = [2, 4, 6], k = 3
  * Output: [[1, 2], [1, 4], [1, 6]]
  * Explanation: Pair sums starting from the smallest are 1+2=3, 1+4=5, 1+6=7, while the next
@@ -31,10 +28,9 @@ import java.util.PriorityQueue;
  * Output: [[1, 1], [1, 1]]
  * Explanation: Both nums1[0]=1 and nums1[1]=1 pair with nums2[0]=1 for the minimum sum
  * 1+1=2 (next smallest sums are 3), yielding [[1, 1], [1, 1]].
- * </pre>
  *
- * <p>Technique: Merge K sorted (PriorityQueue.md &rarr; Patterns &rarr; Merge K sorted) using a
- * min-heap to merge {@code min(k, nums1.length)} sorted pair streams.
+ * Technique: Merge K sorted (PriorityQueue.md -> Patterns -> Merge K sorted) using a
+ * min-heap to merge min(k, nums1.length) sorted pair streams.
  */
 public class FindKPairsWithSmallestSums {
 

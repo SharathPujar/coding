@@ -3,31 +3,27 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.interval
 /**
  * Palindromic Substrings
  *
- * <p>Given a string {@code s}, return the number of palindromic substrings in it. A string is a
+ * Given a string s, return the number of palindromic substrings in it. A string is a
  * palindrome when it reads the same backward as forward. A substring is a contiguous sequence of
  * characters within the string.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= s.length &lt;= 1000</li>
- *   <li>{@code s} consists of lowercase English letters.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= s.length <= 1000
+ * - s consists of lowercase English letters.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: s = "abc"
  * Output: 3
  * Explanation: The 3 single-character substrings ("a", "b", "c") are palindromes;
- *   no longer substring ("ab", "bc", "abc") reads the same backward.
+ * no longer substring ("ab", "bc", "abc") reads the same backward.
  *
  * Input: s = "aaa"
  * Output: 6
  * Explanation: All 6 contiguous substrings are palindromes: three length-1 ("a", "a", "a"),
- *   two length-2 ("aa", "aa"), and one length-3 ("aaa").
- * </pre>
+ * two length-2 ("aa", "aa"), and one length-3 ("aaa").
  *
- * <p>Technique: Non-Merging Intervals — Shrink the Ends (boolean DP table over {@code [i, j]}
- * checking endpoints and inner interval {@code dp[i + 1][j - 1]}, see {@code Intervals.md} ->
+ * Technique: Non-Merging Intervals — Shrink the Ends (boolean DP table over [i, j]
+ * checking endpoints and inner interval dp[i + 1][j - 1], see Intervals.md ->
  * "Non-Merging Intervals / Palindromic Substrings").
  */
 public class PalindromicSubstrings {

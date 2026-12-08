@@ -3,32 +3,28 @@ package com.example.coding.datastructures.arrays.prefixsum.segmenttree.exercises
 /**
  * Longest Increasing Subsequence II
  *
- * <p>Given an integer array {@code nums} and an integer {@code k}, find the length of the
- * longest strictly increasing subsequence of {@code nums} such that the difference between
- * any two adjacent elements in the subsequence is at most {@code k}.
+ * Given an integer array nums and an integer k, find the length of the
+ * longest strictly increasing subsequence of nums such that the difference between
+ * any two adjacent elements in the subsequence is at most k.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= nums.length <= 10^5}</li>
- *   <li>{@code 1 <= nums[i], k <= 10^5}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 10^5
+ * - 1 <= nums[i], k <= 10^5
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  nums = [4, 2, 1, 4, 3, 4, 5, 8, 15], k = 3
  * Output: 5
  * Explanation: One longest valid subsequence is [1, 3, 4, 5, 8] (indices 2, 4, 5, 6, 7), with adjacent
- *              differences 2, 1, 1, 3 (all <= 3). 15 cannot extend it since 15 - 8 = 7 > 3.
+ * differences 2, 1, 1, 3 (all <= 3). 15 cannot extend it since 15 - 8 = 7 > 3.
  *
  * Input:  nums = [7, 4, 5, 1, 8, 12, 4, 7], k = 5
  * Output: 4
  * Explanation: The longest valid subsequence is [4, 5, 8, 12] (indices 1, 2, 4, 5), with adjacent
- *              differences 1, 3, 4 (all <= 5). Notice 1 (idx 3) cannot precede 8 since 8 - 1 = 7 > 5.
- * </pre>
+ * differences 1, 3, 4 (all <= 5). Notice 1 (idx 3) cannot precede 8 since 8 - 1 = 7 > 5.
  *
- * <p>Technique practised: Segment Tree — Concept (maximum range queries in O(log n)),
+ * Technique practised: Segment Tree — Concept (maximum range queries in O(log n)),
  * Process range query, and Updating a Value over the value domain (query max LIS length in
- * {@code [max(1, x - k), x - 1]}, then update position {@code x}; see {@code SegmentTree.md},
+ * [max(1, x - k), x - 1], then update position x; see SegmentTree.md,
  * sections "Concept", "2. Process range query", and "3. Updating a Value").
  */
 public class LongestIncreasingSubsequenceII {

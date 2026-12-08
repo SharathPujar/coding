@@ -3,43 +3,39 @@ package com.example.coding.graphs.flowsandcuts.exercises.optional;
 /**
  * Problem: Maximum Job Matching
  *
- * <p>You are given {@code numWorkers} workers (labeled {@code 0} to {@code numWorkers - 1}),
- * {@code numJobs} jobs (labeled {@code 0} to {@code numJobs - 1}), and a boolean matrix
- * {@code qualified} of size {@code numWorkers x numJobs} where {@code qualified[w][j]} is
- * {@code true} if worker {@code w} is qualified for job {@code j}.
+ * You are given numWorkers workers (labeled 0 to numWorkers - 1),
+ * numJobs jobs (labeled 0 to numJobs - 1), and a boolean matrix
+ * qualified of size numWorkers x numJobs where qualified[w][j] is
+ * true if worker w is qualified for job j.
  *
- * <p>Each worker can be assigned to at most one job, and each job can be assigned to at most
+ * Each worker can be assigned to at most one job, and each job can be assigned to at most
  * one worker. Return the maximum number of jobs that can be assigned.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= numWorkers, numJobs <= 200}</li>
- *   <li>{@code qualified.length == numWorkers}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= numWorkers, numJobs <= 200
+ * - qualified.length == numWorkers
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Example 1:
- *   numWorkers = 3, numJobs = 3
- *   qualified = [
- *     [true, true, false],
- *     [true, false, false],
- *     [false, true, true]
- *   ]
- *   Output: 3
- *   Explanation: Worker 1 is only qualified for job 0, so assign worker 1 -> job 0.
- *     That forces worker 0 -> job 1 (its other option) and leaves job 2 for worker 2
- *     (worker 2 -> job 2), matching all 3 workers to distinct jobs.
+ * numWorkers = 3, numJobs = 3
+ * qualified = [
+ * [true, true, false],
+ * [true, false, false],
+ * [false, true, true]
+ * ]
+ * Output: 3
+ * Explanation: Worker 1 is only qualified for job 0, so assign worker 1 -> job 0.
+ * That forces worker 0 -> job 1 (its other option) and leaves job 2 for worker 2
+ * (worker 2 -> job 2), matching all 3 workers to distinct jobs.
  *
  * Example 2:
- *   numWorkers = 3, numJobs = 1
- *   qualified = [[true], [true], [true]]
- *   Output: 1
- *   Explanation: All three workers (0, 1, 2) are qualified for job 0, which is the only
- *     available job. Because each job can take at most one worker, only 1 job can be assigned.
- * </pre>
+ * numWorkers = 3, numJobs = 1
+ * qualified = [[true], [true], [true]]
+ * Output: 1
+ * Explanation: All three workers (0, 1, 2) are qualified for job 0, which is the only
+ * available job. Because each job can take at most one worker, only 1 job can be assigned.
  *
- * <p>Technique: Bipartite Matching via Maximum Flow (unit-capacity edges from source to workers,
+ * Technique: Bipartite Matching via Maximum Flow (unit-capacity edges from source to workers,
  * workers to qualified jobs, and jobs to sink)
  * (FlowsAndCuts.md: "Applications - Bipartite Matching", "Ford-Fulkerson Algorithm").
  */

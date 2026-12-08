@@ -3,41 +3,36 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
 /**
  * Jump Game VI
  *
- * <p>You are given a 0-indexed integer array {@code nums} and an integer {@code k}. Starting at
- * index {@code 0}, in one move you may jump forward to any index {@code j} in the range
- * {@code [i + 1, min(nums.length - 1, i + k)]}. Your score is the sum of {@code nums[idx]} for
- * every index {@code idx} you visit, including {@code 0} and {@code nums.length - 1}. Return the
- * maximum possible score to reach index {@code nums.length - 1}.
+ * You are given a 0-indexed integer array nums and an integer k. Starting at
+ * index 0, in one move you may jump forward to any index j in the range
+ * [i + 1, min(nums.length - 1, i + k)]. Your score is the sum of nums[idx] for
+ * every index idx you visit, including 0 and nums.length - 1. Return the
+ * maximum possible score to reach index nums.length - 1.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 10^5}</li>
- *   <li>{@code 1 <= k <= nums.length}</li>
- *   <li>{@code -10^4 <= nums[i] <= 10^4}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 10^5
+ * - 1 <= k <= nums.length
+ * - -10^4 <= nums[i] <= 10^4
  *
- * <p>Examples:
- * <ul>
- *   <li>
- *     Input: {@code nums = [1, -1, -2, 4, -7, 3], k = 2}<br>
- *     Output: {@code 7}<br>
- *     Explanation: Jump along indices {@code 0 -> 1 -> 3 -> 5} (steps 1, 2, 2 &lt;= 2),
- *     collecting {@code 1 + (-1) + 4 + 3 = 7}.
- *   </li>
- *   <li>
- *     Input: {@code nums = [10, -5, -2, 4, 0, 3], k = 3}<br>
- *     Output: {@code 17}<br>
- *     Explanation: Jump along indices {@code 0 -> 3 -> 5} (steps 3 and 2 &lt;= 3),
- *     collecting {@code 10 + 4 + 3 = 17}.
- *   </li>
- * </ul>
+ * Examples:
+ * -
+ * Input: nums = [1, -1, -2, 4, -7, 3], k = 2
+ * Output: 7
+ * Explanation: Jump along indices 0 -> 1 -> 3 -> 5 (steps 1, 2, 2 <= 2),
+ * collecting 1 + (-1) + 4 + 3 = 7.
  *
- * <p>Technique practised: <b>Sliding Window Optimization</b> (Optimizations.md, Section 8).
+ * -
+ * Input: nums = [10, -5, -2, 4, 0, 3], k = 3
+ * Output: 17
+ * Explanation: Jump along indices 0 -> 3 -> 5 (steps 3 and 2 <= 3),
+ * collecting 10 + 4 + 3 = 17.
+ *
+ * Technique practised: Sliding Window Optimization (Optimizations.md, Section 8).
  */
 public class JumpGameVI {
 
     /**
-     * Returns the maximum score achievable upon reaching the last index of {@code nums}.
+     * Returns the maximum score achievable upon reaching the last index of nums.
      *
      * @param nums array of stone values
      * @param k maximum jump length

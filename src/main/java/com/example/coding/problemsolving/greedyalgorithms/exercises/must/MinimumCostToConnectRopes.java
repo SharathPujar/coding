@@ -3,34 +3,29 @@ package com.example.coding.problemsolving.greedyalgorithms.exercises.must;
 /**
  * Minimum Cost to Connect Ropes.
  *
- * <p>You are given {@code n} ropes with lengths given in {@code ropes}. You can connect any two
- * ropes of lengths {@code a} and {@code b} into one rope of length {@code a + b} at a cost of
- * {@code a + b}. Repeat until only one rope remains. Return the minimum total cost to connect all
- * ropes. If there are 0 or 1 ropes, no connections are needed so the cost is {@code 0}.
+ * You are given n ropes with lengths given in ropes. You can connect any two
+ * ropes of lengths a and b into one rope of length a + b at a cost of
+ * a + b. Repeat until only one rope remains. Return the minimum total cost to connect all
+ * ropes. If there are 0 or 1 ropes, no connections are needed so the cost is 0.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= ropes.length <= 10^4}</li>
- *   <li>{@code 1 <= ropes[i] <= 10^4}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= ropes.length <= 10^4
+ * - 1 <= ropes[i] <= 10^4
  *
- * <p>Examples:
- * <ul>
- *   <li>
- *       Input: {@code ropes = [4, 3, 2, 6]}<br>
- *       Output: {@code 29}<br>
- *       Explanation: Merge the two shortest ropes each step: 2+3=5 (pool {@code [4,5,6]}),
- *       4+5=9 (pool {@code [6,9]}), and 6+9=15 (pool {@code [15]}). Total cost = 5 + 9 + 15 = 29.
- *   </li>
- *   <li>
- *       Input: {@code ropes = [1, 2, 3, 4, 5]}<br>
- *       Output: {@code 33}<br>
- *       Explanation: Merge 1+2=3 (pool {@code [3,3,4,5]}), 3+3=6 (pool {@code [4,5,6]}), 4+5=9
- *       (pool {@code [6,9]}), and 6+9=15 (pool {@code [15]}). Total cost = 3 + 6 + 9 + 15 = 33.
- *   </li>
- * </ul>
+ * Examples:
+ * -
+ * Input: ropes = [4, 3, 2, 6]
+ * Output: 29
+ * Explanation: Merge the two shortest ropes each step: 2+3=5 (pool [4,5,6]),
+ * 4+5=9 (pool [6,9]), and 6+9=15 (pool [15]). Total cost = 5 + 9 + 15 = 29.
  *
- * <p>Technique: Optimal Merge Pattern (Huffman-style Min-Heap) — "3. Encoding &amp; Compression"
+ * -
+ * Input: ropes = [1, 2, 3, 4, 5]
+ * Output: 33
+ * Explanation: Merge 1+2=3 (pool [3,3,4,5]), 3+3=6 (pool [4,5,6]), 4+5=9
+ * (pool [6,9]), and 6+9=15 (pool [15]). Total cost = 3 + 6 + 9 + 15 = 33.
+ *
+ * Technique: Optimal Merge Pattern (Huffman-style Min-Heap) — "3. Encoding & Compression"
  * in GreedyAlgorithms.md.
  */
 public class MinimumCostToConnectRopes {

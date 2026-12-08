@@ -5,18 +5,15 @@ import java.util.Arrays;
 /**
  * Subset Sum with Bitmask
  *
- * <p>Given an array of integers {@code nums} and an integer {@code target}, determine whether there
- * exists a subset of {@code nums} whose elements sum to {@code target}. An empty subset has sum
- * {@code 0}.
+ * Given an array of integers nums and an integer target, determine whether there
+ * exists a subset of nums whose elements sum to target. An empty subset has sum
+ * 0.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= nums.length <= 20}</li>
- *   <li>{@code -10^4 <= nums[i] <= 10^4}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 20
+ * - -10^4 <= nums[i] <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [3, 34, 4, 12, 5, 2], target = 9
  * Output: true
  * Explanation: Subset [4, 5] (indices 2 and 4, bitmask 010100) sums to 4 + 5 = 9.
@@ -24,11 +21,10 @@ import java.util.Arrays;
  * Input: nums = [3, 34, 4, 12, 5, 2], target = 30
  * Output: false
  * Explanation: All elements are positive; excluding 34 leaves {3, 4, 12, 5, 2} with
- *              total sum 26 (below 30), while including 34 exceeds 30.
- * </pre>
+ * total sum 26 (below 30), while including 34 exceeds 30.
  *
- * <p>Technique practised: Subset Enumeration with Bitmask
- * (see {@code BitManipulationBitmask.md} - "Subset Sum Problem with Bitmask").
+ * Technique practised: Subset Enumeration with Bitmask
+ * (see BitManipulationBitmask.md - "Subset Sum Problem with Bitmask").
  */
 public class SubsetSumBitmask {
 

@@ -3,16 +3,13 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.ma
 /**
  * Ugly Number II
  *
- * <p>An ugly number is a positive integer whose prime factors are limited to 2, 3, and 5.
- * Given an integer {@code n}, return the {@code n}-th ugly number (1-indexed).
+ * An ugly number is a positive integer whose prime factors are limited to 2, 3, and 5.
+ * Given an integer n, return the n-th ugly number (1-indexed).
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= n &lt;= 1690</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 1690
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 10
  * Output: 12
  * Explanation: The first 10 ugly numbers (prime factors only in {2, 3, 5}) in order are
@@ -22,9 +19,8 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.ma
  * Output: 1
  * Explanation: 1 has no prime factors outside {2, 3, 5}, so by convention it is the
  * 1st ugly number in the sequence.
- * </pre>
  *
- * <p>Technique: Multi-pointer Dynamic Programming / Prime-factor sequence generation
+ * Technique: Multi-pointer Dynamic Programming / Prime-factor sequence generation
  * (see Math.md, section "### Medium" - Ugly Number II).
  */
 public class UglyNumberII {

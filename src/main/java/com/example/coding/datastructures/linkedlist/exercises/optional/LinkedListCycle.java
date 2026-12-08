@@ -3,28 +3,24 @@ package com.example.coding.datastructures.linkedlist.exercises.optional;
 /**
  * Problem: Linked List Cycle
  *
- * <p>Given {@code head}, the head of a linked list, determine if the linked list has a cycle in it.
+ * Given head, the head of a linked list, determine if the linked list has a cycle in it.
  * A cycle exists if some node in the list can be reached again by continuously following the
- * {@code next} pointer.
+ * next pointer.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes is in the range [0, 10^4]</li>
- *   <li>-10^5 <= Node.val <= 10^5</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes is in the range [0, 10^4]
+ * - -10^5 <= Node.val <= 10^5
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: head = [3, 2, 0, -4] with tail connected to index 1<br>
- *       Output: true<br>
- *       Explanation: Node -4 (index 3) links back to node 2 (index 1), forming the cycle 2 -> 0 -> -4 -> 2; slow (1 step) and fast (2 steps) pointers meet at -4 after 3 steps.</li>
- *   <li>Input: head = [1, 2] with no cycle<br>
- *       Output: false<br>
- *       Explanation: Following next goes 1 -> 2 -> null; the fast pointer reaches null without looping back, so no cycle exists.</li>
- * </ul>
+ * Examples:
+ * - Input: head = [3, 2, 0, -4] with tail connected to index 1
+ * Output: true
+ * Explanation: Node -4 (index 3) links back to node 2 (index 1), forming the cycle 2 -> 0 -> -4 -> 2; slow (1 step) and fast (2 steps) pointers meet at -4 after 3 steps.
+ * - Input: head = [1, 2] with no cycle
+ * Output: false
+ * Explanation: Following next goes 1 -> 2 -> null; the fast pointer reaches null without looping back, so no cycle exists.
  *
- * <p>Technique practised: Cycle Detection — Floyd's Tortoise and Hare (Fast &amp; Slow Pointers)
- * (see {@code LinkedList.md}, section "Patterns > Cycle Detection > Detect a Cycle in a Linked List").
+ * Technique practised: Cycle Detection — Floyd's Tortoise and Hare (Fast & Slow Pointers)
+ * (see LinkedList.md, section "Patterns > Cycle Detection > Detect a Cycle in a Linked List").
  */
 public class LinkedListCycle {
 
@@ -41,7 +37,7 @@ public class LinkedListCycle {
      * Determines whether the given singly linked list contains a cycle.
      *
      * @param head the head of the singly linked list
-     * @return {@code true} if there is a cycle, {@code false} otherwise
+     * @return true if there is a cycle, false otherwise
      */
     public static boolean hasCycle(ListNode head) {
         // TODO: Advance slow by 1 step and fast by 2 steps to detect a cycle

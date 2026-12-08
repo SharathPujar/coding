@@ -3,33 +3,29 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
 /**
  * Count The Repetitions
  *
- * <p>Define {@code str = [s, n]} as the string {@code s} concatenated {@code n} times.
- * String {@code str2} can be obtained from {@code str1} if we can remove some characters from
- * {@code str1} such that it becomes {@code str2} (i.e., {@code str2} is a subsequence of {@code str1}).
- * Given {@code s1, n1, s2, n2}, return the maximum integer {@code m} such that
- * {@code [ [s2, n2], m ]} can be obtained from {@code [s1, n1]}.
+ * Define str = [s, n] as the string s concatenated n times.
+ * String str2 can be obtained from str1 if we can remove some characters from
+ * str1 such that it becomes str2 (i.e., str2 is a subsequence of str1).
+ * Given s1, n1, s2, n2, return the maximum integer m such that
+ * [ [s2, n2], m ] can be obtained from [s1, n1].
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= s1.length(), s2.length() <= 100}</li>
- *   <li>{@code 1 <= n1, n2 <= 10^6}</li>
- *   <li>{@code s1} and {@code s2} consist of lowercase English letters.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= s1.length(), s2.length() <= 100
+ * - 1 <= n1, n2 <= 10^6
+ * - s1 and s2 consist of lowercase English letters.
  *
- * <p>Examples:
- * <pre>
- *   Input:  s1 = "acb", n1 = 4, s2 = "ab", n2 = 2
- *   Output: 2
- *   Explanation: str1 = "acbacbacbacb" yields 4 copies of s2 = "ab" (dropping each 'c').
- *     Since [s2, 2] = "abab" uses 2 copies of "ab", at most 4 / 2 = 2 repetitions fit.
+ * Examples:
+ * Input:  s1 = "acb", n1 = 4, s2 = "ab", n2 = 2
+ * Output: 2
+ * Explanation: str1 = "acbacbacbacb" yields 4 copies of s2 = "ab" (dropping each 'c').
+ * Since [s2, 2] = "abab" uses 2 copies of "ab", at most 4 / 2 = 2 repetitions fit.
  *
- *   Input:  s1 = "acb", n1 = 1, s2 = "acb", n2 = 1
- *   Output: 1
- *   Explanation: str1 = "acb" matches [s2, 1] = "acb" exactly once, so m = 1.
- * </pre>
+ * Input:  s1 = "acb", n1 = 1, s2 = "acb", n2 = 1
+ * Output: 1
+ * Explanation: str1 = "acb" matches [s2, 1] = "acb" exactly once, so m = 1.
  *
- * <p>Technique: Template 7 — Simulation with cycle detection
- * (see {@code Strings.md}, section "Template 7: Simulation with cycle detection").
+ * Technique: Template 7 — Simulation with cycle detection
+ * (see Strings.md, section "Template 7: Simulation with cycle detection").
  */
 public class CountTheRepetitions {
 

@@ -5,20 +5,17 @@ import java.util.Arrays;
 /**
  * Numbers At Most N Given Digit Set
  *
- * <p>Given a sorted array of single-digit strings {@code digits} (each from {@code "1"} to
- * {@code "9"} with no duplicates) and a positive integer {@code n}, return the number of positive
- * integers that can be written using digits from {@code digits} (each usable any number of times)
- * that are less than or equal to {@code n}.
+ * Given a sorted array of single-digit strings digits (each from "1" to
+ * "9" with no duplicates) and a positive integer n, return the number of positive
+ * integers that can be written using digits from digits (each usable any number of times)
+ * that are less than or equal to n.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= digits.length <= 9}</li>
- *   <li>{@code digits[i]} is a digit from {@code '1'} to {@code '9'}, strictly increasing</li>
- *   <li>{@code 1 <= n <= 10^9}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= digits.length <= 9
+ * - digits[i] is a digit from '1' to '9', strictly increasing
+ * - 1 <= n <= 10^9
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: digits = ["1","3","5","7"], n = 100
  * Output: 20
  * Explanation: There are 4^1 = 4 one-digit numbers and 4^2 = 16 two-digit numbers (at most 77 < 100),
@@ -28,20 +25,19 @@ import java.util.Arrays;
  * Output: 29523
  * Explanation: All 1-to-9-digit numbers using {1, 4, 9} are <= 999999999 < 10^9 (and 10-digit ones
  * are >= 1111111111 > 10^9), giving 3^1 + 3^2 + ... + 3^9 = 3 + 9 + ... + 19683 = 29523.
- * </pre>
  *
- * <p>Technique practised: Digit DP with restricted candidate transitions, {@code tight} bound,
- * and leading-zero ({@code started}) state (see {@code DigitsCounting.md}:
+ * Technique practised: Digit DP with restricted candidate transitions, tight bound,
+ * and leading-zero (started) state (see DigitsCounting.md:
  * "Problems List -> Numbers At Most N Given Digit Set").
  */
 public class NumbersAtMostNGivenDigitSet {
 
     /**
-     * Counts positive integers {@code <= n} formed solely from {@code digits}.
+     * Counts positive integers <= n formed solely from digits.
      *
      * @param digits sorted array of allowed non-zero digits
      * @param n      inclusive upper bound
-     * @return count of valid positive integers {@code <= n}
+     * @return count of valid positive integers <= n
      */
     public static int atMostNGivenDigitSet(String[] digits, int n) {
         // TODO: Implement Digit DP with (index, tight, started) allowing skipping leading zeros

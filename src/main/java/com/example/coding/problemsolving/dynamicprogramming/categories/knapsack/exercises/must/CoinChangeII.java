@@ -5,19 +5,16 @@ import java.util.Arrays;
 /**
  * Coin Change II (Number of Ways)
  *
- * <p>Given an integer array {@code coins} representing coins of different denominations (unlimited
- * supply) and an integer {@code amount}, return the number of combinations that make up that
- * amount. Order does not matter ({@code 1 + 2} and {@code 2 + 1} count as one combination).
+ * Given an integer array coins representing coins of different denominations (unlimited
+ * supply) and an integer amount, return the number of combinations that make up that
+ * amount. Order does not matter (1 + 2 and 2 + 1 count as one combination).
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= coins.length <= 300}</li>
- *   <li>{@code 1 <= coins[i] <= 5000}</li>
- *   <li>{@code 0 <= amount <= 5000}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= coins.length <= 300
+ * - 1 <= coins[i] <= 5000
+ * - 0 <= amount <= 5000
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: amount = 5, coins = [1, 2, 5]
  * Output: 4
  * Explanation: The 4 unordered combinations summing to 5 are [5], [2, 2, 1], [2, 1, 1, 1], and [1, 1, 1, 1, 1].
@@ -25,10 +22,9 @@ import java.util.Arrays;
  * Input: amount = 3, coins = [2]
  * Output: 0
  * Explanation: Only multiples of 2 can be formed using coin 2, so there are 0 ways to make 3.
- * </pre>
  *
- * <p>Technique: Coin Change II (Number of Ways) with coins as the outer loop and ascending
- * amount as the inner loop (see {@code Knapsack.md} section "Coin Change II (Number of Ways)").
+ * Technique: Coin Change II (Number of Ways) with coins as the outer loop and ascending
+ * amount as the inner loop (see Knapsack.md section "Coin Change II (Number of Ways)").
  */
 public class CoinChangeII {
 

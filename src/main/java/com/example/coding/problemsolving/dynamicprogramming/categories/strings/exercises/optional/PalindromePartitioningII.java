@@ -3,30 +3,26 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
 /**
  * Palindrome Partitioning II
  *
- * <p>Given a string {@code s}, partition {@code s} such that every substring of the partition
- * is a palindrome. Return the minimum cuts needed for a palindrome partitioning of {@code s}.
+ * Given a string s, partition s such that every substring of the partition
+ * is a palindrome. Return the minimum cuts needed for a palindrome partitioning of s.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= s.length() <= 2000}</li>
- *   <li>{@code s} consists of lowercase English letters only.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= s.length() <= 2000
+ * - s consists of lowercase English letters only.
  *
- * <p>Examples:
- * <pre>
- *   Input:  s = "aab"
- *   Output: 1
- *   Explanation: "aab" is not a palindrome as a whole, and 1 cut splits it into
- *     "aa" | "b", where both substrings are palindromes.
+ * Examples:
+ * Input:  s = "aab"
+ * Output: 1
+ * Explanation: "aab" is not a palindrome as a whole, and 1 cut splits it into
+ * "aa" | "b", where both substrings are palindromes.
  *
- *   Input:  s = "a"
- *   Output: 0
- *   Explanation: Single character "a" is already a palindrome, so 0 cuts are needed.
- * </pre>
+ * Input:  s = "a"
+ * Output: 0
+ * Explanation: Single character "a" is already a palindrome, so 0 cuts are needed.
  *
- * <p>Technique: Template 1 — Prefix DP with a split point (partitioning), reusing the
+ * Technique: Template 1 — Prefix DP with a split point (partitioning), reusing the
  * palindrome table from Template 3
- * (see {@code Strings.md}, section "Template 1: Prefix DP with a split point (partitioning)").
+ * (see Strings.md, section "Template 1: Prefix DP with a split point (partitioning)").
  */
 public class PalindromePartitioningII {
 

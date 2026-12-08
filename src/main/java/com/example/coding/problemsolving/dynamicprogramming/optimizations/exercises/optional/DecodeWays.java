@@ -3,41 +3,36 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
 /**
  * Decode Ways
  *
- * <p>A message containing uppercase English letters ('A' to 'Z') can be encoded into digits using
- * the mapping 'A' -&gt; "1", 'B' -&gt; "2", ..., 'Z' -&gt; "26". Given a string {@code s} containing
- * only digits, return the total number of ways to decode it. Return {@code 0} if {@code s} is
+ * A message containing uppercase English letters ('A' to 'Z') can be encoded into digits using
+ * the mapping 'A' -> "1", 'B' -> "2", ..., 'Z' -> "26". Given a string s containing
+ * only digits, return the total number of ways to decode it. Return 0 if s is
  * null, empty, or cannot be decoded.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= s.length() <= 100}</li>
- *   <li>{@code s} contains only digits {@code '0'..'9'}.</li>
- *   <li>The answer is guaranteed to fit in a 32-bit signed integer.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= s.length() <= 100
+ * - s contains only digits '0'..'9'.
+ * - The answer is guaranteed to fit in a 32-bit signed integer.
  *
- * <p>Examples:
- * <ul>
- *   <li>
- *     Input: {@code s = "12"}<br>
- *     Output: {@code 2}<br>
- *     Explanation: {@code "12"} can be split into {@code "1, 2"} ({@code "AB"}) or taken together
- *     as {@code "12"} ({@code "L"}), yielding 2 valid decodings.
- *   </li>
- *   <li>
- *     Input: {@code s = "226"}<br>
- *     Output: {@code 3}<br>
- *     Explanation: {@code "226"} can be decoded in 3 ways: {@code "2, 2, 6"} ({@code "BBF"}),
- *     {@code "22, 6"} ({@code "VF"}), and {@code "2, 26"} ({@code "BZ"}).
- *   </li>
- *   <li>
- *     Input: {@code s = "06"}<br>
- *     Output: {@code 0}<br>
- *     Explanation: {@code '0'} has no single-digit letter mapping and {@code "06"} is not a valid
- *     two-digit code (10..26), so no valid decoding exists.
- *   </li>
- * </ul>
+ * Examples:
+ * -
+ * Input: s = "12"
+ * Output: 2
+ * Explanation: "12" can be split into "1, 2" ("AB") or taken together
+ * as "12" ("L"), yielding 2 valid decodings.
  *
- * <p>Technique practised: <b>Memoization</b> (Optimizations.md, Section 1).
+ * -
+ * Input: s = "226"
+ * Output: 3
+ * Explanation: "226" can be decoded in 3 ways: "2, 2, 6" ("BBF"),
+ * "22, 6" ("VF"), and "2, 26" ("BZ").
+ *
+ * -
+ * Input: s = "06"
+ * Output: 0
+ * Explanation: '0' has no single-digit letter mapping and "06" is not a valid
+ * two-digit code (10..26), so no valid decoding exists.
+ *
+ * Technique practised: Memoization (Optimizations.md, Section 1).
  */
 public class DecodeWays {
 

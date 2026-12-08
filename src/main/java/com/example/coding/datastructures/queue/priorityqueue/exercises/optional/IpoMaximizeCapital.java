@@ -6,21 +6,18 @@ import java.util.PriorityQueue;
 /**
  * IPO (Maximize Capital).
  *
- * <p>You are given {@code n} projects where the {@code i}-th project has a pure profit
- * {@code profits[i]} and a minimum capital of {@code capital[i]} needed to start it. Initially, you
- * have {@code w} capital. When you finish a project, you obtain its pure profit and add it to your
- * total capital. Pick a list of at most {@code k} distinct projects to maximize your final capital,
+ * You are given n projects where the i-th project has a pure profit
+ * profits[i] and a minimum capital of capital[i] needed to start it. Initially, you
+ * have w capital. When you finish a project, you obtain its pure profit and add it to your
+ * total capital. Pick a list of at most k distinct projects to maximize your final capital,
  * and return that final maximized capital.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= k &lt;= 10^5</li>
- *   <li>0 &lt;= w &lt;= 10^9</li>
- *   <li>1 &lt;= profits.length == capital.length &lt;= 10^5</li>
- * </ul>
+ * Constraints:
+ * - 0 <= k <= 10^5
+ * - 0 <= w <= 10^9
+ * - 1 <= profits.length == capital.length <= 10^5
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: k = 2, w = 0, profits = [1, 2, 3], capital = [0, 1, 1]
  * Output: 4
  * Explanation: Start with w=0 and pick project 0 (capital 0, profit 1) to reach w=1; projects
@@ -30,9 +27,8 @@ import java.util.PriorityQueue;
  * Output: 6
  * Explanation: With w=0, pick project 0 (profit 1) to reach w=1, then project 1 (profit 2) to
  * reach w=3, and finally project 2 (capital 2, profit 3) for 3+3=6.
- * </pre>
  *
- * <p>Technique: Two Heaps (PriorityQueue.md &rarr; Patterns &rarr; Two Heaps) using a min-heap by
+ * Technique: Two Heaps (PriorityQueue.md -> Patterns -> Two Heaps) using a min-heap by
  * required capital and a max-heap by profit for affordable projects.
  */
 public class IpoMaximizeCapital {

@@ -5,21 +5,18 @@ import java.util.Arrays;
 /**
  * Connecting Cities With Minimum Cost.
  *
- * <p>Problem: There are {@code n} cities labeled from {@code 1} to {@code n}. You are given
- * {@code connections} where {@code connections[i] = [xi, yi, costi]} indicates that the cost
- * of connecting city {@code xi} and city {@code yi} (bidirectional) is {@code costi}.
- * Return the minimum cost to connect all {@code n} cities such that there is at least one path
- * between every pair of cities, or {@code -1} if it is impossible.
+ * Problem: There are n cities labeled from 1 to n. You are given
+ * connections where connections[i] = [xi, yi, costi] indicates that the cost
+ * of connecting city xi and city yi (bidirectional) is costi.
+ * Return the minimum cost to connect all n cities such that there is at least one path
+ * between every pair of cities, or -1 if it is impossible.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n <= 10^4}</li>
- *   <li>{@code 0 <= connections.length <= 10^4}</li>
- *   <li>{@code 1 <= xi, yi <= n}, {@code 0 <= costi <= 10^5}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 10^4
+ * - 0 <= connections.length <= 10^4
+ * - 1 <= xi, yi <= n, 0 <= costi <= 10^5
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 3, connections = [[1,2,5],[1,3,6],[2,3,1]]
  * Output: 6
  * Explanation: Pick cheapest edges [2,3,1] (cost 1) and [1,2,5] (cost 5) to connect all 3 cities;
@@ -29,9 +26,8 @@ import java.util.Arrays;
  * Output: -1
  * Explanation: The edges only form components {1,2} and {3,4}; with no edge between them,
  * all 4 cities cannot be connected.
- * </pre>
  *
- * <p>Technique: Usages &gt; Kruskal's Minimum Spanning Tree (MST) Algorithm.
+ * Technique: Usages > Kruskal's Minimum Spanning Tree (MST) Algorithm.
  */
 public class ConnectingCitiesWithMinimumCost {
 
@@ -39,8 +35,8 @@ public class ConnectingCitiesWithMinimumCost {
      * Returns the minimum spanning tree cost to connect all n cities, or -1 if impossible.
      *
      * @param n           number of cities labeled 1..n
-     * @param connections weighted undirected connections {@code [u, v, cost]}
-     * @return minimum total cost or {@code -1}
+     * @param connections weighted undirected connections [u, v, cost]
+     * @return minimum total cost or -1
      */
     public static int minimumCost(int n, int[][] connections) {
         // TODO: Sort connections by cost and apply Kruskal's algorithm using Union-Find.

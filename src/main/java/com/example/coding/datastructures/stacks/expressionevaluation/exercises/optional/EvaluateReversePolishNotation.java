@@ -5,33 +5,29 @@ import java.util.*;
 /**
  * Evaluate Reverse Polish Notation (LeetCode 150).
  *
- * <p>Given an array of strings {@code tokens} representing an arithmetic expression in
+ * Given an array of strings tokens representing an arithmetic expression in
  * Reverse Polish Notation (postfix), evaluate the expression and return its integer result.
- * Valid operators are {@code "+"}, {@code "-"}, {@code "*"}, and {@code "/"}. Each operand
+ * Valid operators are "+", "-", "*", and "/". Each operand
  * may be an integer (possibly negative) or another subexpression. Division between two
  * integers truncates toward zero.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= tokens.length <= 10^4}</li>
- *   <li>{@code tokens[i]} is an operator or an integer in {@code [-200, 200]}.</li>
- *   <li>The expression is always valid and division by zero never occurs.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= tokens.length <= 10^4
+ * - tokens[i] is an operator or an integer in [-200, 200].
+ * - The expression is always valid and division by zero never occurs.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  ["2", "1", "+", "3", "*"]
  * Output: 9
  * Explanation: Push 2, 1; "+" pops them to push 2 + 1 = 3; push 3;
- *              "*" pops 3 and 3 to yield 3 * 3 = 9.
+ * "*" pops 3 and 3 to yield 3 * 3 = 9.
  *
  * Input:  ["4", "13", "5", "/", "+"]
  * Output: 6
  * Explanation: Push 4, 13, 5; "/" pops 13 and 5 for truncating division
- *              13 / 5 = 2; "+" pops 4 and 2 to yield 4 + 2 = 6.
- * </pre>
+ * 13 / 5 = 2; "+" pops 4 and 2 to yield 4 + 2 = 6.
  *
- * <p>Technique: Stack-based postfix evaluation
+ * Technique: Stack-based postfix evaluation
  * (see ExpressionEvaluation.md: "Intermediate Expression Evaluation — Evaluate a Postfix Expression").
  */
 public class EvaluateReversePolishNotation {

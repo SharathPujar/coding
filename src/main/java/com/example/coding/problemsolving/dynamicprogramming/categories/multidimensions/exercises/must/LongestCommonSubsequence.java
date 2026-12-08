@@ -3,36 +3,32 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.multidim
 /**
  * Longest Common Subsequence.
  *
- * <p>Given two strings {@code text1} and {@code text2}, return the length of their longest common
- * subsequence. If there is no common subsequence, return {@code 0}. A subsequence of a string is
+ * Given two strings text1 and text2, return the length of their longest common
+ * subsequence. If there is no common subsequence, return 0. A subsequence of a string is
  * a new string generated from the original string with some characters (can be none) deleted
  * without changing the relative order of the remaining characters.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= text1.length(), text2.length() <= 1000}</li>
- *   <li>{@code text1} and {@code text2} consist of only lowercase English characters.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= text1.length(), text2.length() <= 1000
+ * - text1 and text2 consist of only lowercase English characters.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: text1 = "abcde", text2 = "ace"
  * Output: 3
  * Explanation: The longest common subsequence is "ace", matching text1 indices 0 ('a'), 2 ('c'),
- *              and 4 ('e') with text2 indices 0, 1, and 2 in order (length 3).
+ * and 4 ('e') with text2 indices 0, 1, and 2 in order (length 3).
  *
  * Input: text1 = "abc", text2 = "def"
  * Output: 0
  * Explanation: text1 and text2 share no common characters, so no non-empty common subsequence exists.
- * </pre>
  *
- * <p>Technique practised: 2D DP over pairs of string indices (MultiDimensions.md -
+ * Technique practised: 2D DP over pairs of string indices (MultiDimensions.md -
  * "Longest Common Subsequence (2D DP Example)").
  */
 public class LongestCommonSubsequence {
 
     /**
-     * Returns the length of the longest common subsequence of {@code text1} and {@code text2}.
+     * Returns the length of the longest common subsequence of text1 and text2.
      *
      * @param text1 first input string
      * @param text2 second input string

@@ -6,17 +6,14 @@ import java.util.PriorityQueue;
 /**
  * Meeting Rooms II.
  *
- * <p>Given an array of meeting time intervals {@code intervals} where
- * {@code intervals[i] = [start_i, end_i]}, return the minimum number of conference rooms required.
+ * Given an array of meeting time intervals intervals where
+ * intervals[i] = [start_i, end_i], return the minimum number of conference rooms required.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= intervals.length &lt;= 10^4</li>
- *   <li>0 &lt;= start_i &lt; end_i &lt;= 10^6</li>
- * </ul>
+ * Constraints:
+ * - 0 <= intervals.length <= 10^4
+ * - 0 <= start_i < end_i <= 10^6
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: intervals = [[0, 30], [5, 10], [15, 20]]
  * Output: 2
  * Explanation: [0, 30] uses room 1; [5, 10] overlaps so it needs room 2; [15, 20] starts after
@@ -26,9 +23,8 @@ import java.util.PriorityQueue;
  * Output: 1
  * Explanation: Sorted by start time, [2, 4] finishes at 4 before [7, 10] starts at 7, so both
  * meetings share 1 room.
- * </pre>
  *
- * <p>Technique: Minimum Number (PriorityQueue.md &rarr; Patterns &rarr; Minimum Number) by sorting
+ * Technique: Minimum Number (PriorityQueue.md -> Patterns -> Minimum Number) by sorting
  * intervals by start time and tracking active room end times in a min-heap.
  */
 public class MeetingRoomsII {

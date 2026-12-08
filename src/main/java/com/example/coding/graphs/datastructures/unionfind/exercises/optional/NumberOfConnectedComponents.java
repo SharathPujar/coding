@@ -5,19 +5,16 @@ import java.util.Arrays;
 /**
  * Number of Connected Components in an Undirected Graph.
  *
- * <p>Problem: Given {@code n} nodes labeled from {@code 0} to {@code n - 1} and a list of
- * undirected {@code edges} where {@code edges[i] = [ai, bi]}, return the number of connected
+ * Problem: Given n nodes labeled from 0 to n - 1 and a list of
+ * undirected edges where edges[i] = [ai, bi], return the number of connected
  * components in the graph.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n <= 2000}</li>
- *   <li>{@code 0 <= edges.length <= 5000}</li>
- *   <li>{@code 0 <= ai, bi < n}, {@code ai != bi}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 2000
+ * - 0 <= edges.length <= 5000
+ * - 0 <= ai, bi < n, ai != bi
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 5, edges = [[0,1],[1,2],[3,4]]
  * Output: 2
  * Explanation: Starting from 5 isolated nodes, [0,1] and [1,2] form component {0,1,2} and [3,4]
@@ -26,9 +23,8 @@ import java.util.Arrays;
  * Input: n = 5, edges = [[0,1],[1,2],[2,3],[3,4]]
  * Output: 1
  * Explanation: Each edge links consecutive nodes 0-1-2-3-4, merging all 5 nodes into 1 component.
- * </pre>
  *
- * <p>Technique: Usages &gt; Connected Components in a Graph.
+ * Technique: Usages > Connected Components in a Graph.
  */
 public class NumberOfConnectedComponents {
 

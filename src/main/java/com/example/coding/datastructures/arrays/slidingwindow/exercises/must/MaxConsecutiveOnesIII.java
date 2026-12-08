@@ -5,18 +5,15 @@ import java.util.Arrays;
 /**
  * Practice Problem: Max Consecutive Ones III
  *
- * <p>Given a binary array {@code nums} and an integer {@code k}, return the maximum number of
- * consecutive {@code 1}'s in the array if you can flip at most {@code k} {@code 0}'s.
+ * Given a binary array nums and an integer k, return the maximum number of
+ * consecutive 1's in the array if you can flip at most k 0's.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= nums.length <= 10^5}</li>
- *   <li>{@code nums[i]} is either {@code 0} or {@code 1}</li>
- *   <li>{@code 0 <= k <= nums.length}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 10^5
+ * - nums[i] is either 0 or 1
+ * - 0 <= k <= nums.length
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0], k = 2
  * Output: 6
  * Explanation: Flipping the two zeros at indices 5 and 10 turns subarray [0, 1, 1, 1, 1, 0]
@@ -26,19 +23,18 @@ import java.util.Arrays;
  * Output: 2
  * Explanation: With k = 0, no zeros can be flipped; the longest contiguous run of 1s
  * is [1, 1] at indices 2..3 (length 2).
- * </pre>
  *
- * <p>Technique: Variable Size Sliding Window
- * (see {@code SlidingWindow.md} -> Patterns -> Variable Size Sliding Window).
+ * Technique: Variable Size Sliding Window
+ * (see SlidingWindow.md -> Patterns -> Variable Size Sliding Window).
  */
 public class MaxConsecutiveOnesIII {
 
     /**
-     * Returns the length of the longest contiguous subarray containing at most {@code k} zeros.
+     * Returns the length of the longest contiguous subarray containing at most k zeros.
      *
      * @param nums the binary input array
      * @param k    the maximum number of zeros allowed to be flipped
-     * @return the maximum length of consecutive ones after at most {@code k} flips
+     * @return the maximum length of consecutive ones after at most k flips
      */
     public static int longestOnes(int[] nums, int k) {
         // TODO: Implement using a variable-size sliding window that shrinks when zeros exceed k.

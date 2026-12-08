@@ -3,40 +3,36 @@ package com.example.coding.datastructures.arrays.twopointers.exercises.must;
 /**
  * Valid Palindrome.
  *
- * <p>A phrase is a palindrome if, after converting all uppercase letters into lowercase
+ * A phrase is a palindrome if, after converting all uppercase letters into lowercase
  * letters and removing all non-alphanumeric characters, it reads the same forward and
  * backward. Alphanumeric characters include letters and numbers.
- * Given a string {@code s}, return {@code true} if it is a palindrome, or {@code false} otherwise.
+ * Given a string s, return true if it is a palindrome, or false otherwise.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= s.length() <= 2 * 10^5}</li>
- *   <li>{@code s} consists only of printable ASCII characters.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= s.length() <= 2 * 10^5
+ * - s consists only of printable ASCII characters.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:       s = "A man, a plan, a canal: Panama"
  * Output:      true
  * Explanation: Keeping only alphanumeric characters and lowercasing produces
- *              "amanaplanacanalpanama", which reads the same forward and backward.
+ * "amanaplanacanalpanama", which reads the same forward and backward.
  *
  * Input:       s = "race a car"
  * Output:      false
  * Explanation: After stripping spaces and lowercasing to "raceacar", two pointers match
- *              'r', 'a', 'c' from both ends, then 'e' (idx 3) != 'a' (idx 4).
- * </pre>
+ * 'r', 'a', 'c' from both ends, then 'e' (idx 3) != 'a' (idx 4).
  *
- * <p>Technique practised: Running from both ends of an array — Checking if a String is a Palindrome
- * (see {@code TwoPointers.md}).
+ * Technique practised: Running from both ends of an array — Checking if a String is a Palindrome
+ * (see TwoPointers.md).
  */
 public class ValidPalindrome {
 
     /**
-     * Checks whether {@code s} is a palindrome considering only alphanumeric characters and ignoring case.
+     * Checks whether s is a palindrome considering only alphanumeric characters and ignoring case.
      *
      * @param s the input string
-     * @return {@code true} if {@code s} is a valid palindrome, {@code false} otherwise
+     * @return true if s is a valid palindrome, false otherwise
      */
     public static boolean isPalindrome(String s) {
         // TODO: Implement using two pointers moving inward while skipping non-alphanumeric characters.

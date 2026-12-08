@@ -3,18 +3,15 @@ package com.example.coding.datastructures.hashtable.exercises.optional;
 /**
  * Valid Anagram.
  *
- * <p>Given two strings {@code s} and {@code t}, return {@code true} if {@code t} is an anagram of
- * {@code s}, and {@code false} otherwise. An anagram is formed by rearranging the letters of a
+ * Given two strings s and t, return true if t is an anagram of
+ * s, and false otherwise. An anagram is formed by rearranging the letters of a
  * different word or phrase, using all the original letters exactly once.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= s.length, t.length &lt;= 5 * 10^4</li>
- *   <li>{@code s} and {@code t} consist of lowercase English letters (or Unicode characters).</li>
- * </ul>
+ * Constraints:
+ * - 0 <= s.length, t.length <= 5 * 10^4
+ * - s and t consist of lowercase English letters (or Unicode characters).
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: s = "anagram", t = "nagaram"
  * Output: true
  * Explanation: Both strings have identical character frequencies: a:3, g:1, m:1, n:1, r:1.
@@ -23,9 +20,8 @@ package com.example.coding.datastructures.hashtable.exercises.optional;
  * Output: false
  * Explanation: Both have length 3, but "rat" contains 't' (count 1) and no 'c', whereas
  * "car" contains 'c' (count 1) and no 't'.
- * </pre>
  *
- * <p>Technique: 1. Frequency Counting (HashTable.md).
+ * Technique: 1. Frequency Counting (HashTable.md).
  */
 public class ValidAnagram {
 

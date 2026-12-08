@@ -3,20 +3,17 @@ package com.example.coding.graphs.exercises.optional;
 /**
  * Number of Islands
  *
- * <p>Given an {@code m x n} 2D binary grid {@code grid} which represents a map of
- * {@code '1'}s (land) and {@code '0'}s (water), return the number of islands.
+ * Given an m x n 2D binary grid grid which represents a map of
+ * '1's (land) and '0's (water), return the number of islands.
  * An island is surrounded by water and is formed by connecting adjacent lands
  * horizontally or vertically. You may assume all four edges of the grid are
  * surrounded by water.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= m, n &lt;= 300</li>
- *   <li>{@code grid[i][j]} is {@code '0'} or {@code '1'}.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= m, n <= 300
+ * - grid[i][j] is '0' or '1'.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: grid = [['1','1','0'],['1','1','0'],['0','0','1']]
  * Output: 2
  * Explanation: The top-left 2x2 block of '1's forms one island, and the isolated '1' at
@@ -26,9 +23,8 @@ package com.example.coding.graphs.exercises.optional;
  * Output: 0
  * Explanation: Every cell in the grid is '0' (water), so there are no land components
  * to form an island.
- * </pre>
  *
- * <p>Technique: Graph Traversal (DFS / BFS connected components on an implicit grid graph).
+ * Technique: Graph Traversal (DFS / BFS connected components on an implicit grid graph).
  * (Graphs.md: "# Traversal")
  */
 public class NumberOfIslands {

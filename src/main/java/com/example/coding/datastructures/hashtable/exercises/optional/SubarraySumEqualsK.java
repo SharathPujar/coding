@@ -3,18 +3,15 @@ package com.example.coding.datastructures.hashtable.exercises.optional;
 /**
  * Subarray Sum Equals K.
  *
- * <p>Given an array of integers {@code nums} and an integer {@code k}, return the total number of
- * contiguous subarrays whose sum equals {@code k}.
+ * Given an array of integers nums and an integer k, return the total number of
+ * contiguous subarrays whose sum equals k.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= nums.length &lt;= 2 * 10^4</li>
- *   <li>-1000 &lt;= nums[i] &lt;= 1000</li>
- *   <li>-10^7 &lt;= k &lt;= 10^7</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 2 * 10^4
+ * - -1000 <= nums[i] <= 1000
+ * - -10^7 <= k <= 10^7
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 1, 1], k = 2
  * Output: 2
  * Explanation: Two contiguous subarrays sum to 2: [1, 1] at indices 0..1 and [1, 1] at
@@ -24,9 +21,8 @@ package com.example.coding.datastructures.hashtable.exercises.optional;
  * Output: 2
  * Explanation: Two contiguous subarrays sum to 3: [1, 2] (indices 0..1) and [3] (index 2)
  * (prefix sums: 0, 1, 3, 6).
- * </pre>
  *
- * <p>Technique: 3. Prefix Sum + HashMap (HashTable.md).
+ * Technique: 3. Prefix Sum + HashMap (HashTable.md).
  */
 public class SubarraySumEqualsK {
 

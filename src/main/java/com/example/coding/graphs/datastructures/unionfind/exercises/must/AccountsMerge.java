@@ -7,35 +7,31 @@ import java.util.List;
 /**
  * Accounts Merge.
  *
- * <p>Problem: Given a list of {@code accounts} where each element {@code accounts[i]} is a list of strings,
- * the first element {@code accounts[i][0]} is a name, and the rest of the elements are emails representing
+ * Problem: Given a list of accounts where each element accounts[i] is a list of strings,
+ * the first element accounts[i][0] is a name, and the rest of the elements are emails representing
  * emails of that account. Two accounts definitely belong to the same person if there is some common email
  * to both accounts (accounts of the same person always have the same name). After merging the accounts,
  * return the accounts in the format: first element is the name, and the rest of the elements are distinct
  * emails in sorted order. The accounts themselves can be returned in any order.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= accounts.length <= 1000}</li>
- *   <li>{@code 2 <= accounts[i].length <= 10}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= accounts.length <= 1000
+ * - 2 <= accounts[i].length <= 10
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: accounts = [["John","johnsmith@mail.com","john_newyork@mail.com"],["John","johnsmith@mail.com","john00@mail.com"],["Mary","mary@mail.com"],["John","johnnybravo@mail.com"]]
  * Output: [["John","john00@mail.com","john_newyork@mail.com","johnsmith@mail.com"],["Mary","mary@mail.com"],["John","johnnybravo@mail.com"]]
  * Explanation: Accounts 0 and 1 share "johnsmith@mail.com", so they merge and their emails are sorted.
  * Accounts 2 ("Mary") and 3 ("John" with "johnnybravo@mail.com") share no emails with others and stay separate.
- * </pre>
  *
- * <p>Technique: Usages &gt; Checking Equivalence Relations.
+ * Technique: Usages > Checking Equivalence Relations.
  */
 public class AccountsMerge {
 
     /**
      * Merges accounts sharing at least one common email into sorted equivalence classes.
      *
-     * @param accounts list of accounts {@code [name, email1, email2, ...]}
+     * @param accounts list of accounts [name, email1, email2, ...]
      * @return merged accounts with distinct sorted emails per account
      */
     public static List<List<String>> accountsMerge(List<List<String>> accounts) {

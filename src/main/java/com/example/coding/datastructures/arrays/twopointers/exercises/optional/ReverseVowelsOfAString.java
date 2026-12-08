@@ -3,36 +3,32 @@ package com.example.coding.datastructures.arrays.twopointers.exercises.optional;
 /**
  * Reverse Vowels of a String.
  *
- * <p>Given a string {@code s}, reverse only all the vowels in the string and return it.
- * The vowels are {@code 'a'}, {@code 'e'}, {@code 'i'}, {@code 'o'}, and {@code 'u'},
+ * Given a string s, reverse only all the vowels in the string and return it.
+ * The vowels are 'a', 'e', 'i', 'o', and 'u',
  * and they can appear in both lower and upper cases.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= s.length() <= 3 * 10^5}</li>
- *   <li>{@code s} consists of printable ASCII characters.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= s.length() <= 3 * 10^5
+ * - s consists of printable ASCII characters.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:       s = "IceCreAm"
  * Output:      "AceCreIm"
  * Explanation: The vowels are 'I' (idx 0), 'e' (idx 2), 'e' (idx 5), and 'A' (idx 6).
- *              Swapping outer pair ('I', 'A') and inner pair ('e', 'e') yields "AceCreIm".
+ * Swapping outer pair ('I', 'A') and inner pair ('e', 'e') yields "AceCreIm".
  *
  * Input:       s = "leetcode"
  * Output:      "leotcede"
  * Explanation: The vowels are 'e' (idx 1), 'e' (idx 2), 'o' (idx 5), and 'e' (idx 7).
- *              Swapping ('e' at 1, 'e' at 7) and ('e' at 2, 'o' at 5) yields "leotcede".
- * </pre>
+ * Swapping ('e' at 1, 'e' at 7) and ('e' at 2, 'o' at 5) yields "leotcede".
  *
- * <p>Technique practised: Running from both ends of an array — Reverse an Array or String
- * (see {@code TwoPointers.md}).
+ * Technique practised: Running from both ends of an array — Reverse an Array or String
+ * (see TwoPointers.md).
  */
 public class ReverseVowelsOfAString {
 
     /**
-     * Reverses only the vowels in the input string {@code s}.
+     * Reverses only the vowels in the input string s.
      *
      * @param s the input string
      * @return a new string with only its vowels reversed

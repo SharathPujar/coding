@@ -3,23 +3,18 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.optional;
 /**
  * Number of Ways to Split Array (LeetCode 2270).
  *
- * <p>Given a 0-indexed integer array {@code nums} of length {@code n}, {@code nums}
- * contains a valid split at index {@code i} ({@code 0 <= i < n - 1}) if:
- * <ul>
- *   <li>The sum of the first {@code i + 1} elements is greater than or equal to
- *       the sum of the last {@code n - i - 1} elements.</li>
- *   <li>There is at least one element to the right of {@code i}.</li>
- * </ul>
- * Return the number of valid splits in {@code nums}.
+ * Given a 0-indexed integer array nums of length n, nums
+ * contains a valid split at index i (0 <= i < n - 1) if:
+ * - The sum of the first i + 1 elements is greater than or equal to
+ * the sum of the last n - i - 1 elements.
+ * - There is at least one element to the right of i.
+ * Return the number of valid splits in nums.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 2 <= nums.length <= 10^5}</li>
- *   <li>{@code -10^5 <= nums[i] <= 10^5} (watch for 32-bit overflow in sums)</li>
- * </ul>
+ * Constraints:
+ * - 2 <= nums.length <= 10^5
+ * - -10^5 <= nums[i] <= 10^5 (watch for 32-bit overflow in sums)
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [10, 4, -8, 7]
  * Output: 2
  * Explanation: Total sum is 13; split i=0 gives 10 >= 3 (valid), i=1 gives 14 >= -1 (valid), and i=2 gives 6 >= 7 (invalid), totaling 2 valid splits.
@@ -27,10 +22,9 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.optional;
  * Input: nums = [2, 3, 1, 0]
  * Output: 2
  * Explanation: Total sum is 6; split i=0 gives 2 >= 4 (invalid), i=1 gives 5 >= 1 (valid), and i=2 gives 6 >= 0 (valid), totaling 2 valid splits.
- * </pre>
  *
- * <p>Technique: Prefix vs Suffix sum comparison using total sum
- * ({@code PrefixSum.md} section: "Basic > Checking Equilibrium Index").
+ * Technique: Prefix vs Suffix sum comparison using total sum
+ * (PrefixSum.md section: "Basic > Checking Equilibrium Index").
  */
 public class WaysToSplitArray {
 

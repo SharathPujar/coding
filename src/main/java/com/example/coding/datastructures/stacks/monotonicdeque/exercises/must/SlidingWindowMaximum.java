@@ -5,33 +5,29 @@ import java.util.Arrays;
 /**
  * Problem: Sliding Window Maximum (LeetCode 239)
  *
- * <p>Given an integer array {@code nums} and an integer window size {@code k}, a sliding window of
- * size {@code k} moves from the very left of the array to the very right, advancing one position at
- * a time. Return an array containing the maximum element in each window. If {@code nums} is null or
- * empty (or {@code k <= 0}), return an empty array.
+ * Given an integer array nums and an integer window size k, a sliding window of
+ * size k moves from the very left of the array to the very right, advancing one position at
+ * a time. Return an array containing the maximum element in each window. If nums is null or
+ * empty (or k <= 0), return an empty array.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 10^5}</li>
- *   <li>{@code -10^4 <= nums[i] <= 10^4}</li>
- *   <li>{@code 1 <= k <= nums.length}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 10^5
+ * - -10^4 <= nums[i] <= 10^4
+ * - 1 <= k <= nums.length
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  nums = [1, 3, -1, -3, 5, 3, 6, 7], k = 3
  * Output: [3, 3, 5, 5, 6, 7]
  * Explanation: The 6 windows of size 3 have maxima: [1, 3, -1] -> 3, [3, -1, -3] -> 3,
- *              [-1, -3, 5] -> 5, [-3, 5, 3] -> 5, [5, 3, 6] -> 6, and [3, 6, 7] -> 7.
+ * [-1, -3, 5] -> 5, [-3, 5, 3] -> 5, [5, 3, 6] -> 6, and [3, 6, 7] -> 7.
  *
  * Input:  nums = [1], k = 1
  * Output: [1]
  * Explanation: With window size k = 1 on a 1-element array, the sole window [1] has
- *              maximum 1.
- * </pre>
+ * maximum 1.
  *
- * <p>Technique: Monotonic Deque — "Sliding Window Maximum" section of {@code MonotonicDeque.md}
- * (maintaining a decreasing deque of indices within the current window of size {@code k}).
+ * Technique: Monotonic Deque — "Sliding Window Maximum" section of MonotonicDeque.md
+ * (maintaining a decreasing deque of indices within the current window of size k).
  */
 public class SlidingWindowMaximum {
 

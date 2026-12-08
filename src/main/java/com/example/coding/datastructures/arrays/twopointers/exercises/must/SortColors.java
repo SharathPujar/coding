@@ -5,37 +5,33 @@ import java.util.Arrays;
 /**
  * Sort Colors (Dutch National Flag Problem).
  *
- * <p>Given an array {@code nums} with {@code n} objects colored red, white, or blue, sort them
+ * Given an array nums with n objects colored red, white, or blue, sort them
  * in-place so that objects of the same color are adjacent, with the colors in the order red,
- * white, and blue. We use the integers {@code 0}, {@code 1}, and {@code 2} to represent red,
+ * white, and blue. We use the integers 0, 1, and 2 to represent red,
  * white, and blue, respectively. Solve this in one pass using constant extra space.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= nums.length <= 300}</li>
- *   <li>{@code nums[i]} is {@code 0}, {@code 1}, or {@code 2}.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 300
+ * - nums[i] is 0, 1, or 2.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:       nums = [2, 0, 2, 1, 1, 0]
  * Output:      [0, 0, 1, 1, 2, 2]
  * Explanation: Partitioning groups the two 0s (indices 1, 5) at the front, the two 1s
- *              (indices 3, 4) in the middle, and the two 2s (indices 0, 2) at the end.
+ * (indices 3, 4) in the middle, and the two 2s (indices 0, 2) at the end.
  *
  * Input:       nums = [2, 0, 1]
  * Output:      [0, 1, 2]
  * Explanation: Swapping 2 (idx 0) with 0 (idx 1) gives [0, 2, 1], then swapping 2 (idx 1)
- *              with 1 (idx 2) yields [0, 1, 2].
- * </pre>
+ * with 1 (idx 2) yields [0, 1, 2].
  *
- * <p>Technique practised: Split &amp; Merge of an array/Divide and Conquer — Partitioning an Array
- * (Dutch National Flag Problem) (see {@code TwoPointers.md}).
+ * Technique practised: Split & Merge of an array/Divide and Conquer — Partitioning an Array
+ * (Dutch National Flag Problem) (see TwoPointers.md).
  */
 public class SortColors {
 
     /**
-     * Sorts an array containing only {@code 0}, {@code 1}, and {@code 2} in-place in a single pass.
+     * Sorts an array containing only 0, 1, and 2 in-place in a single pass.
      *
      * @param nums the array of color codes to sort in-place
      */

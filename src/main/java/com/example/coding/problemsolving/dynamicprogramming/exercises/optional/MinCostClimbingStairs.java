@@ -5,20 +5,17 @@ import java.util.Arrays;
 /**
  * Min Cost Climbing Stairs
  *
- * <p>You are given an integer array {@code cost} where {@code cost[i]} is the cost of the
- * {@code i}-th step on a staircase. Once you pay the cost, you can either climb one or two steps.
- * You can either start from the step with index {@code 0}, or the step with index {@code 1}.
+ * You are given an integer array cost where cost[i] is the cost of the
+ * i-th step on a staircase. Once you pay the cost, you can either climb one or two steps.
+ * You can either start from the step with index 0, or the step with index 1.
  * Return the minimum cost to reach the top of the floor (past the last step, at index
- * {@code cost.length}).
+ * cost.length).
  *
- * <p>Constraints:
- * <ul>
- *   <li>2 &lt;= cost.length &lt;= 1000</li>
- *   <li>0 &lt;= cost[i] &lt;= 999</li>
- * </ul>
+ * Constraints:
+ * - 2 <= cost.length <= 1000
+ * - 0 <= cost[i] <= 999
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: cost = [10, 15, 20]
  * Output: 15
  * Explanation: Starting at index 1 (cost 15) and jumping 2 steps directly reaches the top
@@ -28,10 +25,9 @@ import java.util.Arrays;
  * Output: 6
  * Explanation: Stepping on indices 0 -> 2 -> 4 -> 6 -> 7 -> 9 -> top skips every 100-cost
  * step with jumps of 1 or 2, paying 1 + 1 + 1 + 1 + 1 + 1 = 6.
- * </pre>
  *
- * <p>Technique: Optimization problems (determining the minimum solution) — see
- * {@code DynamicProgramming.md} section "Categories -&gt; Optimization problems".
+ * Technique: Optimization problems (determining the minimum solution) — see
+ * DynamicProgramming.md section "Categories -> Optimization problems".
  */
 public class MinCostClimbingStairs {
 

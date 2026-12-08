@@ -5,19 +5,16 @@ import java.util.Arrays;
 /**
  * House Robber
  *
- * <p>You are a professional robber planning to rob houses along a street. Each house has a
- * certain amount of money stashed ({@code nums[i]}). Adjacent houses have security systems
+ * You are a professional robber planning to rob houses along a street. Each house has a
+ * certain amount of money stashed (nums[i]). Adjacent houses have security systems
  * connected, so the police will be alerted if two adjacent houses are broken into on the same
  * night. Return the maximum amount of money you can rob tonight without alerting the police.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= nums.length &lt;= 100</li>
- *   <li>0 &lt;= nums[i] &lt;= 400</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 100
+ * - 0 <= nums[i] <= 400
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 2, 3, 1]
  * Output: 4
  * Explanation: Evaluating right-to-left gives dp[3] = 1, dp[2] = 3, dp[1] = 3, and
@@ -27,11 +24,10 @@ import java.util.Arrays;
  * Output: 12
  * Explanation: Evaluating right-to-left gives dp[4] = 1, dp[3] = 3, dp[2] = 10, dp[1] = 10,
  * and dp[0] = max(2 + 10, 10) = 12 by robbing indices 0, 2, and 4 (2 + 9 + 1 = 12).
- * </pre>
  *
- * <p>Technique: Right-to-left looping with backward dependencies ({@code dp[i]} depends on
- * future states {@code dp[i+1]} and {@code dp[i+2]}) — see {@code DynamicProgramming.md} section
- * "Observations -&gt; 2. Order of looping in dynamic programming -&gt; When to Loop Right to Left".
+ * Technique: Right-to-left looping with backward dependencies (dp[i] depends on
+ * future states dp[i+1] and dp[i+2]) — see DynamicProgramming.md section
+ * "Observations -> 2. Order of looping in dynamic programming -> When to Loop Right to Left".
  */
 public class HouseRobber {
 

@@ -3,40 +3,36 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.bi
 /**
  * Minimum XOR Sum of Two Arrays
  *
- * <p>You are given two integer arrays {@code nums1} and {@code nums2} of length {@code n}.
- * The XOR sum of the two integer arrays is {@code (nums1[0] XOR nums2[0]) + (nums1[1] XOR nums2[1]) + ... + (nums1[n - 1] XOR nums2[n - 1])}.
+ * You are given two integer arrays nums1 and nums2 of length n.
+ * The XOR sum of the two integer arrays is (nums1[0] XOR nums2[0]) + (nums1[1] XOR nums2[1]) + ... + (nums1[n - 1] XOR nums2[n - 1]).
  *
- * <p>Rearrange the elements of {@code nums2} such that the resulting XOR sum is minimized, and
+ * Rearrange the elements of nums2 such that the resulting XOR sum is minimized, and
  * return that minimum XOR sum.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code n == nums1.length == nums2.length}</li>
- *   <li>{@code 1 <= n <= 14}</li>
- *   <li>{@code 0 <= nums1[i], nums2[i] <= 10^7}</li>
- * </ul>
+ * Constraints:
+ * - n == nums1.length == nums2.length
+ * - 1 <= n <= 14
+ * - 0 <= nums1[i], nums2[i] <= 10^7
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums1 = [1, 2], nums2 = [2, 3]
  * Output: 2
  * Explanation: Rearranging nums2 to [3, 2] gives (1 XOR 3) + (2 XOR 2) = 2 + 0 = 2,
- *   which beats [2, 3] with (1 XOR 2) + (2 XOR 3) = 3 + 1 = 4.
+ * which beats [2, 3] with (1 XOR 2) + (2 XOR 3) = 3 + 1 = 4.
  *
  * Input: nums1 = [1, 0, 3], nums2 = [5, 3, 4]
  * Output: 8
  * Explanation: Rearranging nums2 to [5, 4, 3] gives (1 XOR 5) + (0 XOR 4) + (3 XOR 3)
- *   = 4 + 4 + 0 = 8, which is minimal across all 6 permutations of nums2.
- * </pre>
+ * = 4 + 4 + 0 = 8, which is minimal across all 6 permutations of nums2.
  *
- * <p>Technique: Pattern A — DP over subsets / assignment problem (BitmaskDP.md — Section 3:
- * {@code dp[mask]} = minimum cost pairing the first {@code Integer.bitCount(mask)} elements of
- * {@code nums1} with the elements of {@code nums2} in {@code mask}).
+ * Technique: Pattern A — DP over subsets / assignment problem (BitmaskDP.md — Section 3:
+ * dp[mask] = minimum cost pairing the first Integer.bitCount(mask) elements of
+ * nums1 with the elements of nums2 in mask).
  */
 public class MinimumXorSumOfTwoArrays {
 
     /**
-     * Returns the minimum possible XOR sum after rearranging {@code nums2}.
+     * Returns the minimum possible XOR sum after rearranging nums2.
      *
      * @param nums1 first integer array
      * @param nums2 second integer array to rearrange

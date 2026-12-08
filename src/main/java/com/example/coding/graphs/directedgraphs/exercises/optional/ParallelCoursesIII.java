@@ -5,40 +5,36 @@ import java.util.Arrays;
 /**
  * Parallel Courses III
  *
- * <p>You are given an integer {@code n}, indicating there are {@code n} courses labeled from
- * {@code 1} to {@code n}. You are also given a 2D integer array {@code relations} where
- * {@code relations[j] = [prevCourse, nextCourse]} denotes that {@code prevCourse} must be completed
- * before {@code nextCourse} (forming a DAG). Furthermore, you are given a 0-indexed integer array
- * {@code time} where {@code time[i]} indicates how many months it takes to complete the
- * {@code (i + 1)}-th course.
+ * You are given an integer n, indicating there are n courses labeled from
+ * 1 to n. You are also given a 2D integer array relations where
+ * relations[j] = [prevCourse, nextCourse] denotes that prevCourse must be completed
+ * before nextCourse (forming a DAG). Furthermore, you are given a 0-indexed integer array
+ * time where time[i] indicates how many months it takes to complete the
+ * (i + 1)-th course.
  *
- * <p>You may start taking a course at any time if all its prerequisites have been completed, and any
+ * You may start taking a course at any time if all its prerequisites have been completed, and any
  * number of courses can be taken concurrently. Return the minimum number of months needed to
  * complete all the courses.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n <= 5 * 10^4}</li>
- *   <li>{@code 0 <= relations.length <= min(n * (n - 1) / 2, 5 * 10^4)}</li>
- *   <li>{@code time.length == n}, {@code 1 <= time[i] <= 10^4}</li>
- *   <li>The directed graph is guaranteed to be a DAG.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 5 * 10^4
+ * - 0 <= relations.length <= min(n * (n - 1) / 2, 5 * 10^4)
+ * - time.length == n, 1 <= time[i] <= 10^4
+ * - The directed graph is guaranteed to be a DAG.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  n = 3, relations = [[1, 3], [2, 3]], time = [3, 2, 5]
  * Output: 8
  * Explanation: Courses 1 and 2 start at month 0 and finish at months 3 and 2.
- *              Course 3 starts at month 3 and finishes at month 3 + 5 = 8.
+ * Course 3 starts at month 3 and finishes at month 3 + 5 = 8.
  *
  * Input:  n = 5, relations = [[1, 5], [2, 5], [3, 5], [3, 4], [4, 5]], time = [1, 2, 3, 4, 5]
  * Output: 12
  * Explanation: Courses 1, 2, 3 finish at months 1, 2, 3; course 4 waits for 3 and finishes at 3 + 4 = 7.
- *              Course 5 waits for max(1, 2, 3, 7) = 7 and finishes at 7 + 5 = 12.
- * </pre>
+ * Course 5 waits for max(1, 2, 3, 7) = 7 and finishes at 7 + 5 = 12.
  *
- * <p>Technique: Dynamic Programming on a DAG (Longest Weighted Path over Topological Order) — see
- * {@code DirectedGraphs.md} section "Dynamic Programming".
+ * Technique: Dynamic Programming on a DAG (Longest Weighted Path over Topological Order) — see
+ * DirectedGraphs.md section "Dynamic Programming".
  */
 public class ParallelCoursesIII {
 

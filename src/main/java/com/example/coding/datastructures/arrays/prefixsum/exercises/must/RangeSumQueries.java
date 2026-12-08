@@ -5,20 +5,17 @@ import java.util.Arrays;
 /**
  * Range Sum Queries (LeetCode 303 style).
  *
- * <p>Given an integer array {@code nums} and an array of inclusive index pairs
- * {@code queries} where {@code queries[i] = [left, right]}, return an array
- * {@code result} such that {@code result[i]} is the sum of elements in
- * {@code nums} from index {@code left} to {@code right} inclusive.
+ * Given an integer array nums and an array of inclusive index pairs
+ * queries where queries[i] = [left, right], return an array
+ * result such that result[i] is the sum of elements in
+ * nums from index left to right inclusive.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 10^4}</li>
- *   <li>{@code -10^5 <= nums[i] <= 10^5}</li>
- *   <li>{@code 0 <= left <= right < nums.length}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 10^4
+ * - -10^5 <= nums[i] <= 10^5
+ * - 0 <= left <= right < nums.length
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [-2, 0, 3, -5, 2, -1], queries = [[0, 2], [2, 5], [0, 5]]
  * Output: [1, -1, -3]
  * Explanation: Sums are (-2 + 0 + 3) = 1 for [0, 2], (3 - 5 + 2 - 1) = -1 for [2, 5], and (-2 + 0 + 3 - 5 + 2 - 1) = -3 for [0, 5].
@@ -26,10 +23,9 @@ import java.util.Arrays;
  * Input: nums = [5], queries = [[0, 0]]
  * Output: [5]
  * Explanation: Query [0, 0] spans only nums[0], giving sum 5.
- * </pre>
  *
- * <p>Technique: Basic Prefix Sum — Range Sum Queries
- * ({@code PrefixSum.md} section: "Basic > Range Queries > Range Sum Queries").
+ * Technique: Basic Prefix Sum — Range Sum Queries
+ * (PrefixSum.md section: "Basic > Range Queries > Range Sum Queries").
  */
 public class RangeSumQueries {
 

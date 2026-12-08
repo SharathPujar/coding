@@ -7,38 +7,34 @@ import java.util.List;
 /**
  * Find Eventual Safe States
  *
- * <p>There is a directed graph of {@code n} nodes with each node labeled from {@code 0} to
- * {@code n - 1}. The graph is represented by a 0-indexed 2D integer array {@code graph} where
- * {@code graph[i]} is an array of nodes adjacent to node {@code i}, meaning there is a directed
- * edge from node {@code i} to each node in {@code graph[i]}.
+ * There is a directed graph of n nodes with each node labeled from 0 to
+ * n - 1. The graph is represented by a 0-indexed 2D integer array graph where
+ * graph[i] is an array of nodes adjacent to node i, meaning there is a directed
+ * edge from node i to each node in graph[i].
  *
- * <p>A node is a <em>terminal node</em> if there are no outgoing edges. A node is a
- * <em>safe node</em> if every possible path starting from that node leads to a terminal node
+ * A node is a terminal node if there are no outgoing edges. A node is a
+ * safe node if every possible path starting from that node leads to a terminal node
  * (or another safe node) — equivalently, no path starting from it can enter a cycle.
  *
- * <p>Return a list containing all the safe nodes of the graph, sorted in ascending order.
+ * Return a list containing all the safe nodes of the graph, sorted in ascending order.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= graph.length <= 10^4}</li>
- *   <li>{@code 0 <= graph[i].length <= n}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= graph.length <= 10^4
+ * - 0 <= graph[i].length <= n
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  graph = [[1, 2], [2, 3], [5], [0], [5], [], []]
  * Output: [2, 4, 5, 6]
  * Explanation: Nodes 5 and 6 are terminal. Paths from 2 and 4 only reach 5.
- *              Nodes 0, 1, 3 can enter the cycle 0 -> 1 -> 3 -> 0.
+ * Nodes 0, 1, 3 can enter the cycle 0 -> 1 -> 3 -> 0.
  *
  * Input:  graph = [[1, 2, 3, 4], [1, 2], [3, 4], [0, 4], []]
  * Output: [4]
  * Explanation: Only node 4 is terminal. Node 1 has self-loop 1 -> 1, while nodes 0, 2, and 3
- *              can reach the cycle 0 -> 2 -> 3 -> 0 (or 0 -> 3 -> 0), leaving only [4] safe.
- * </pre>
+ * can reach the cycle 0 -> 2 -> 3 -> 0 (or 0 -> 3 -> 0), leaving only [4] safe.
  *
- * <p>Technique: Cycle Detection in Directed Graphs (3-state DFS / {@code visited} + {@code inStack}
- * or reverse-graph Kahn's topological sort) — see {@code DirectedGraphs.md} section
+ * Technique: Cycle Detection in Directed Graphs (3-state DFS / visited + inStack
+ * or reverse-graph Kahn's topological sort) — see DirectedGraphs.md section
  * "Topological Sort -> Cycle detection".
  */
 public class FindEventualSafeStates {

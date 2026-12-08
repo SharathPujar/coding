@@ -3,29 +3,25 @@ package com.example.coding.datastructures.linkedlist.exercises.optional;
 /**
  * Problem: Intersection of Two Linked Lists
  *
- * <p>Given the heads of two singly linked lists {@code headA} and {@code headB}, return the node
+ * Given the heads of two singly linked lists headA and headB, return the node
  * at which the two lists intersect (by reference identity). If the two linked lists have no
- * intersection at all, return {@code null}.
+ * intersection at all, return null.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes in list A and list B is in the range [1, 3 * 10^4]</li>
- *   <li>1 <= Node.val <= 10^5</li>
- *   <li>The linked lists must retain their original structure after the function returns</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes in list A and list B is in the range [1, 3 * 10^4]
+ * - 1 <= Node.val <= 10^5
+ * - The linked lists must retain their original structure after the function returns
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: listA = [4, 1, 8, 4, 5], listB = [5, 6, 1, 8, 4, 5] sharing [8, 4, 5]<br>
- *       Output: Node(8)<br>
- *       Explanation: The nodes with value 1 in listA (index 1) and listB (index 2) are distinct node objects; the first shared reference is Node(8), reached after 2 steps in A and 3 steps in B.</li>
- *   <li>Input: listA = [2, 6, 4], listB = [1, 5] (disjoint)<br>
- *       Output: null<br>
- *       Explanation: List A (2 -> 6 -> 4) and list B (1 -> 5) share no node references, so traversal reaches the end of both lists and returns null.</li>
- * </ul>
+ * Examples:
+ * - Input: listA = [4, 1, 8, 4, 5], listB = [5, 6, 1, 8, 4, 5] sharing [8, 4, 5]
+ * Output: Node(8)
+ * Explanation: The nodes with value 1 in listA (index 1) and listB (index 2) are distinct node objects; the first shared reference is Node(8), reached after 2 steps in A and 3 steps in B.
+ * - Input: listA = [2, 6, 4], listB = [1, 5] (disjoint)
+ * Output: null
+ * Explanation: List A (2 -> 6 -> 4) and list B (1 -> 5) share no node references, so traversal reaches the end of both lists and returns null.
  *
- * <p>Technique practised: Finding Intersection — HashSet Reference Lookup or Two-Pointer Switching
- * (see {@code LinkedList.md}, section "Patterns > Finding Intersection > Intersection of Two Linked Lists").
+ * Technique practised: Finding Intersection — HashSet Reference Lookup or Two-Pointer Switching
+ * (see LinkedList.md, section "Patterns > Finding Intersection > Intersection of Two Linked Lists").
  */
 public class IntersectionOfTwoLinkedLists {
 
@@ -39,11 +35,11 @@ public class IntersectionOfTwoLinkedLists {
     }
 
     /**
-     * Returns the intersection node of two singly linked lists, or {@code null} if they do not intersect.
+     * Returns the intersection node of two singly linked lists, or null if they do not intersect.
      *
      * @param headA the head of the first list
      * @param headB the head of the second list
-     * @return the shared intersection {@code ListNode}, or {@code null}
+     * @return the shared intersection ListNode, or null
      */
     public static ListNode getIntersectionNode(ListNode headA, ListNode headB) {
         // TODO: Use a HashSet of node references or two pointers switching heads upon reaching null

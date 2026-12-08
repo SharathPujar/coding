@@ -5,20 +5,17 @@ import java.util.Arrays;
 /**
  * XOR Queries of a Subarray (LeetCode 1310).
  *
- * <p>You are given an array {@code arr} of positive integers and an array
- * {@code queries} where {@code queries[i] = [left, right]}. For each query
- * {@code i}, compute the XOR of elements from {@code left} to {@code right}
- * inclusive: {@code arr[left] ^ arr[left + 1] ^ ... ^ arr[right]}.
+ * You are given an array arr of positive integers and an array
+ * queries where queries[i] = [left, right]. For each query
+ * i, compute the XOR of elements from left to right
+ * inclusive: arr[left] ^ arr[left + 1] ^ ... ^ arr[right].
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= arr.length, queries.length <= 3 * 10^4}</li>
- *   <li>{@code 0 <= arr[i] <= 10^9}</li>
- *   <li>{@code 0 <= left <= right < arr.length}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= arr.length, queries.length <= 3 * 10^4
+ * - 0 <= arr[i] <= 10^9
+ * - 0 <= left <= right < arr.length
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: arr = [1, 3, 4, 8], queries = [[0, 1], [1, 2], [0, 3], [3, 3]]
  * Output: [2, 7, 14, 8]
  * Explanation: Query XORs are 1^3 = 2 for [0, 1], 3^4 = 7 for [1, 2], 1^3^4^8 = 14 for [0, 3], and 8 for [3, 3].
@@ -26,10 +23,9 @@ import java.util.Arrays;
  * Input: arr = [4, 8, 2, 10], queries = [[2, 3], [1, 3], [0, 0], [0, 3]]
  * Output: [8, 0, 4, 4]
  * Explanation: Query XORs are 2^10 = 8 for [2, 3], 8^2^10 = 0 for [1, 3], 4 for [0, 0], and 4^8^2^10 = 4 for [0, 3].
- * </pre>
  *
- * <p>Technique: Prefix XOR Array — Range XOR Queries
- * ({@code PrefixSum.md} section: "Basic > Range Queries > Range XOR Queries").
+ * Technique: Prefix XOR Array — Range XOR Queries
+ * (PrefixSum.md section: "Basic > Range Queries > Range XOR Queries").
  */
 public class XorQueriesOfASubarray {
 

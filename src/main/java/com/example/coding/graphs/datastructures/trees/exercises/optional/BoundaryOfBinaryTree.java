@@ -5,38 +5,32 @@ import java.util.List;
 import java.util.Objects;
 
 /**
- * Given the {@code root} of a binary tree, return the values of its boundary in anti-clockwise
+ * Given the root of a binary tree, return the values of its boundary in anti-clockwise
  * direction starting from the root.
  *
- * <p>The boundary consists of (without duplicates):
- * <ol>
- *   <li>The root (if the tree is non-empty).</li>
- *   <li>The left boundary (top-down from {@code root.left}, preferring {@code left} else
- *       {@code right}), excluding leaf nodes; empty if {@code root.left == null}.</li>
- *   <li>All leaf nodes from left to right (excluding the root if it is a single-node tree).</li>
- *   <li>The right boundary (bottom-up from {@code root.right}, preferring {@code right} else
- *       {@code left}), excluding leaf nodes; empty if {@code root.right == null}.</li>
- * </ol>
+ * The boundary consists of (without duplicates):
+ * - The root (if the tree is non-empty).
+ * - The left boundary (top-down from root.left, preferring left else
+ * right), excluding leaf nodes; empty if root.left == null.
+ * - All leaf nodes from left to right (excluding the root if it is a single-node tree).
+ * - The right boundary (bottom-up from root.right, preferring right else
+ * left), excluding leaf nodes; empty if root.right == null.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes in the tree is in the range [0, 10^4].</li>
- *   <li>-1000 &lt;= Node.val &lt;= 1000</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes in the tree is in the range [0, 10^4].
+ * - -1000 <= Node.val <= 1000
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: root = [1, null, 2, 3, 4]<br>
- *       Output: [1, 3, 4, 2]<br>
- *       Explanation: Root is 1; left boundary is empty since root.left is null; leaves
- *       left-to-right are [3, 4]; bottom-up right boundary (excluding leaf 4) is [2].</li>
- *   <li>Input: root = [1, 2, 3, 4, 5, 6, null, null, null, 7, 8, 9, 10]<br>
- *       Output: [1, 2, 4, 7, 8, 9, 10, 6, 3]<br>
- *       Explanation: Root is 1, left boundary (excluding leaf 4) is [2], leaves left-to-right
- *       are [4, 7, 8, 9, 10], and bottom-up right boundary (3 -&gt; 6, excluding leaf 10) is [6, 3].</li>
- * </ul>
+ * Examples:
+ * - Input: root = [1, null, 2, 3, 4]
+ * Output: [1, 3, 4, 2]
+ * Explanation: Root is 1; left boundary is empty since root.left is null; leaves
+ * left-to-right are [3, 4]; bottom-up right boundary (excluding leaf 4) is [2].
+ * - Input: root = [1, 2, 3, 4, 5, 6, null, null, null, 7, 8, 9, 10]
+ * Output: [1, 2, 4, 7, 8, 9, 10, 6, 3]
+ * Explanation: Root is 1, left boundary (excluding leaf 4) is [2], leaves left-to-right
+ * are [4, 7, 8, 9, 10], and bottom-up right boundary (3 -> 6, excluding leaf 10) is [6, 3].
  *
- * <p>Technique: Boundary Traversal Anticlockwise (root + left boundary + leaves + reverse right
+ * Technique: Boundary Traversal Anticlockwise (root + left boundary + leaves + reverse right
  * boundary), from Trees.md section "Side Views of Binary Tree".
  */
 public class BoundaryOfBinaryTree {

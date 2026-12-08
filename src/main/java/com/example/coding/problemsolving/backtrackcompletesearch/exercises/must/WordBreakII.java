@@ -7,19 +7,16 @@ import java.util.List;
 /**
  * Word Break II (LeetCode 140).
  *
- * <p>Given a string {@code s} and a dictionary of strings {@code wordDict}, add spaces in {@code s}
+ * Given a string s and a dictionary of strings wordDict, add spaces in s
  * to construct a sentence where each word is a valid dictionary word. Return all such possible
  * sentences in any order. The same word in the dictionary may be reused multiple times.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= s.length <= 20}</li>
- *   <li>{@code 1 <= wordDict.length <= 1000}</li>
- *   <li>All strings in {@code wordDict} are unique.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= s.length <= 20
+ * - 1 <= wordDict.length <= 1000
+ * - All strings in wordDict are unique.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: s = "catsanddog", wordDict = ["cat", "cats", "and", "sand", "dog"]
  * Output: ["cat sand dog", "cats and dog"]
  * Explanation: From index 0, "cat" (0..2) leaves "sanddog" -> "sand" (3..6) + "dog" (7..9),
@@ -29,10 +26,9 @@ import java.util.List;
  * Output: []
  * Explanation: Matching "cat" + "sand" or "cats" + "and" both end at index 7 leaving "og",
  * which is not in wordDict (the 'd' cannot be reused by "dog").
- * </pre>
  *
- * <p>Technique practised: String partitioning backtracking using prefix dictionary checks
- * ({@code BacktrackCompleteSearch.md}, section "Backtracking" — Palindrome Partitioning pattern).
+ * Technique practised: String partitioning backtracking using prefix dictionary checks
+ * (BacktrackCompleteSearch.md, section "Backtracking" — Palindrome Partitioning pattern).
  */
 public class WordBreakII {
 

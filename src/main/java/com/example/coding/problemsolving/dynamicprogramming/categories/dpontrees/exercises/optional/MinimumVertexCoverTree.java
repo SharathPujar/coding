@@ -3,33 +3,27 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.dpontree
 /**
  * Minimum Vertex Cover on a Tree.
  *
- * <p>Given an undirected tree with {@code n} vertices labeled {@code 0} to {@code n - 1}
- * and {@code n - 1} edges, find the minimum size of a vertex cover. A vertex cover is
+ * Given an undirected tree with n vertices labeled 0 to n - 1
+ * and n - 1 edges, find the minimum size of a vertex cover. A vertex cover is
  * a subset of vertices such that every edge in the tree has at least one endpoint in
- * the subset.</p>
+ * the subset.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= n &lt;= 10^5</li>
- *   <li>edges.length == n - 1</li>
- * </ul>
- * </p>
+ * Constraints:
+ * - 1 <= n <= 10^5
+ * - edges.length == n - 1
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  n = 4, edges = [[0, 1], [1, 2], [2, 3]]
  * Output: 2
  * Explanation: This is a path 0 - 1 - 2 - 3 with 3 edges; no single vertex touches all 3 edges.
- *              Selecting {1, 2} (or {0, 2} / {1, 3}) covers every edge [0,1], [1,2], and [2,3] with minimum size 2.
+ * Selecting {1, 2} (or {0, 2} / {1, 3}) covers every edge [0,1], [1,2], and [2,3] with minimum size 2.
  *
  * Input:  n = 5, edges = [[0, 1], [0, 2], [0, 3], [0, 4]]
  * Output: 1
  * Explanation: Node 0 is the center of a star graph and an endpoint of every edge [0,1], [0,2], [0,3], [0,4], so {0} covers all edges.
- * </pre>
- * </p>
  *
- * <p>Technique: Pattern 2 - Take or skip (flag = is this node chosen)
- * (see {@code DPOnTrees.md}, section "Pattern 2: Take or skip (flag = is this node chosen)").</p>
+ * Technique: Pattern 2 - Take or skip (flag = is this node chosen)
+ * (see DPOnTrees.md, section "Pattern 2: Take or skip (flag = is this node chosen)").
  */
 public class MinimumVertexCoverTree {
 

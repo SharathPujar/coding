@@ -5,31 +5,27 @@ import java.util.Objects;
 /**
  * Remove K Digits
  *
- * <p>Given a string {@code num} representing a non-negative integer, and an integer {@code k},
- * return the smallest possible integer after removing {@code k} digits from {@code num}.
- * The result must not contain leading zeros (except for {@code "0"} itself).
+ * Given a string num representing a non-negative integer, and an integer k,
+ * return the smallest possible integer after removing k digits from num.
+ * The result must not contain leading zeros (except for "0" itself).
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= k <= num.length <= 10^5} (or {@code k == 0})</li>
- *   <li>{@code num} consists of only digits and has no leading zeros except possibly {@code "0"}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= k <= num.length <= 10^5 (or k == 0)
+ * - num consists of only digits and has no leading zeros except possibly "0"
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: num = "1432219", k = 3
  * Output: "1219"
  * Explanation: Scan left to right popping larger preceding digits while k > 0:
- *              '3' pops '4' (k=2), '2' pops '3' (k=1), and '1' pops one '2' (k=0), leaving "1219".
+ * '3' pops '4' (k=2), '2' pops '3' (k=1), and '1' pops one '2' (k=0), leaving "1219".
  *
  * Input: num = "10200", k = 1
  * Output: "200"
  * Explanation: '0' at index 1 pops the larger leading '1' (using k = 1), leaving "0200";
- *              stripping the leading zero produces "200".
- * </pre>
+ * stripping the leading zero produces "200".
  *
- * <p>Technique: Monotonic Increasing Stack + Greedy — greedily pop larger preceding digits
- * whenever a smaller digit is encountered while removal budget {@code k} remains
+ * Technique: Monotonic Increasing Stack + Greedy — greedily pop larger preceding digits
+ * whenever a smaller digit is encountered while removal budget k remains
  * (see MonotonicStack.md section: "Patterns > with Greedy").
  */
 public class RemoveKDigits {

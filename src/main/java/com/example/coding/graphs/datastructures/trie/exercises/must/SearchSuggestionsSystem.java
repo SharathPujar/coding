@@ -6,40 +6,36 @@ import java.util.Objects;
 /**
  * Search Suggestions System.
  *
- * <p>Given an array of distinct product names {@code products} and a string {@code searchWord},
+ * Given an array of distinct product names products and a string searchWord,
  * design an autocomplete system that suggests at most three product names after each character
- * of {@code searchWord} is typed. Suggested products must share the current typed prefix and,
+ * of searchWord is typed. Suggested products must share the current typed prefix and,
  * if more than three match, return the three lexicographically smallest names.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= products.length <= 1000}</li>
- *   <li>{@code 0 <= searchWord.length() <= 1000}</li>
- *   <li>All strings consist of lowercase English letters.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= products.length <= 1000
+ * - 0 <= searchWord.length() <= 1000
+ * - All strings consist of lowercase English letters.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * products   = ["mobile", "mouse", "moneypot", "monitor", "mousepad"]
  * searchWord = "mouse"
  * Output: [
- *   ["mobile", "moneypot", "monitor"],
- *   ["mobile", "moneypot", "monitor"],
- *   ["mouse", "mousepad"],
- *   ["mouse", "mousepad"],
- *   ["mouse", "mousepad"]
+ * ["mobile", "moneypot", "monitor"],
+ * ["mobile", "moneypot", "monitor"],
+ * ["mouse", "mousepad"],
+ * ["mouse", "mousepad"],
+ * ["mouse", "mousepad"]
  * ]
  * Explanation: For prefixes "m" and "mo", all 5 products match and the 3 smallest lexicographically
- *   are ["mobile", "moneypot", "monitor"]. For "mou", "mous", and "mouse", only ["mouse", "mousepad"] match.
+ * are ["mobile", "moneypot", "monitor"]. For "mou", "mous", and "mouse", only ["mouse", "mousepad"] match.
  *
  * products   = ["havana"]
  * searchWord = "tatiana"
  * Output: [[], [], [], [], [], [], []]
  * Explanation: No product starts with "t", so all 7 typed prefixes ("t" through "tatiana")
- *   produce empty suggestion lists.
- * </pre>
+ * produce empty suggestion lists.
  *
- * <p>Technique: Prefix Subtree Traversal / Sorted Prefix Caching in a Trie (Trie.md - Usages: Autocomplete Systems).
+ * Technique: Prefix Subtree Traversal / Sorted Prefix Caching in a Trie (Trie.md - Usages: Autocomplete Systems).
  */
 public class SearchSuggestionsSystem {
 

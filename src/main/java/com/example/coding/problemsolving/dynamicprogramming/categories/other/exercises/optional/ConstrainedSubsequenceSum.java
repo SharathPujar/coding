@@ -5,40 +5,35 @@ import java.util.Arrays;
 /**
  * Constrained Subsequence Sum
  *
- * <p>Given an integer array {@code nums} and an integer {@code k}, return the maximum sum of a
+ * Given an integer array nums and an integer k, return the maximum sum of a
  * non-empty subsequence of that array such that for every two consecutive integers in the
- * subsequence, {@code nums[i]} and {@code nums[j]} with {@code i < j}, the condition
- * {@code j - i <= k} holds.
+ * subsequence, nums[i] and nums[j] with i < j, the condition
+ * j - i <= k holds.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= k &lt;= nums.length &lt;= 10^5</li>
- *   <li>-10^4 &lt;= nums[i] &lt;= 10^4</li>
- * </ul>
+ * Constraints:
+ * - 1 <= k <= nums.length <= 10^5
+ * - -10^4 <= nums[i] <= 10^4
  *
- * <p>Examples:
- * <ul>
- *   <li>
- *     Input: nums = [10, 2, -10, 5, 20], k = 2<br>
- *     Output: 37<br>
- *     Explanation: The optimal subsequence is [10, 2, 5, 20] at indices [0, 1, 3, 4] (consecutive
- *     index gaps are 1, 2, 1, all &lt;= 2), yielding 10 + 2 + 5 + 20 = 37.
- *   </li>
- *   <li>
- *     Input: nums = [-1, -2, -3], k = 1<br>
- *     Output: -1<br>
- *     Explanation: All elements are negative and the subsequence must be non-empty, so picking the
- *     single largest element [-1] at index 0 gives the maximum sum -1.
- *   </li>
- * </ul>
+ * Examples:
+ * -
+ * Input: nums = [10, 2, -10, 5, 20], k = 2
+ * Output: 37
+ * Explanation: The optimal subsequence is [10, 2, 5, 20] at indices [0, 1, 3, 4] (consecutive
+ * index gaps are 1, 2, 1, all <= 2), yielding 10 + 2 + 5 + 20 = 37.
  *
- * <p>Technique: DP with data structures and tricks (Other.md: "DP with data structures and tricks" -
+ * -
+ * Input: nums = [-1, -2, -3], k = 1
+ * Output: -1
+ * Explanation: All elements are negative and the subsequence must be non-empty, so picking the
+ * single largest element [-1] at index 0 gives the maximum sum -1.
+ *
+ * Technique: DP with data structures and tricks (Other.md: "DP with data structures and tricks" -
  * sliding window maximum over DP states using a monotonic deque).
  */
 public class ConstrainedSubsequenceSum {
 
     /**
-     * Computes the maximum constrained subsequence sum with index gap at most {@code k}.
+     * Computes the maximum constrained subsequence sum with index gap at most k.
      *
      * @param nums input array
      * @param k    maximum allowed index distance between consecutive chosen elements

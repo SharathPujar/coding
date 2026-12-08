@@ -5,35 +5,31 @@ import java.util.Arrays;
 /**
  * Move Zeroes.
  *
- * <p>Given an integer array {@code nums}, move all {@code 0}s to the end of it while
+ * Given an integer array nums, move all 0s to the end of it while
  * maintaining the relative order of the non-zero elements.
  * Note that you must do this in-place without making a copy of the array.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= nums.length <= 10^4}</li>
- *   <li>{@code -2^31 <= nums[i] <= 2^31 - 1}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 10^4
+ * - -2^31 <= nums[i] <= 2^31 - 1
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:       nums = [0, 1, 0, 3, 12]
  * Output:      [1, 3, 12, 0, 0]
  * Explanation: Non-zero elements 1 (idx 1), 3 (idx 3), and 12 (idx 4) compact to indices 0..2
- *              in their original order, while the two 0s move to indices 3 and 4.
+ * in their original order, while the two 0s move to indices 3 and 4.
  *
  * Input:       nums = [0]
  * Output:      [0]
  * Explanation: There is only one element and it is 0, so the array stays [0].
- * </pre>
  *
- * <p>Technique practised: Slow &amp; Fast Pointers — In-place array compaction
- * (see {@code TwoPointers.md}, Slow &amp; Fast Pointers / Removing Duplicates from a Sorted Array).
+ * Technique practised: Slow & Fast Pointers — In-place array compaction
+ * (see TwoPointers.md, Slow & Fast Pointers / Removing Duplicates from a Sorted Array).
  */
 public class MoveZeroes {
 
     /**
-     * Moves all zeroes in {@code nums} to the end in-place while preserving non-zero relative order.
+     * Moves all zeroes in nums to the end in-place while preserving non-zero relative order.
      *
      * @param nums the array to modify in-place
      */

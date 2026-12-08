@@ -6,30 +6,26 @@ import java.util.List;
 import java.util.Queue;
 
 /**
- * Given two integer arrays {@code preorder} and {@code inorder} where {@code preorder} is the
- * preorder traversal of a binary tree and {@code inorder} is the inorder traversal of the same
+ * Given two integer arrays preorder and inorder where preorder is the
+ * preorder traversal of a binary tree and inorder is the inorder traversal of the same
  * tree, construct and return the binary tree.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= preorder.length &lt;= 3000</li>
- *   <li>inorder.length == preorder.length</li>
- *   <li>All values in {@code preorder} and {@code inorder} are unique.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= preorder.length <= 3000
+ * - inorder.length == preorder.length
+ * - All values in preorder and inorder are unique.
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: preorder = [3, 9, 20, 15, 7], inorder = [9, 3, 15, 20, 7]<br>
- *       Output: [3, 9, 20, null, null, 15, 7]<br>
- *       Explanation: preorder[0] = 3 is the root and splits inorder at index 1 into left [9] and
- *       right [15, 20, 7]; recursively, 20 splits [15, 20, 7] into left leaf 15 and right leaf 7.</li>
- *   <li>Input: preorder = [-1], inorder = [-1]<br>
- *       Output: [-1]<br>
- *       Explanation: preorder[0] = -1 is the root with empty left and right partitions in inorder,
- *       producing a single-node tree [-1].</li>
- * </ul>
+ * Examples:
+ * - Input: preorder = [3, 9, 20, 15, 7], inorder = [9, 3, 15, 20, 7]
+ * Output: [3, 9, 20, null, null, 15, 7]
+ * Explanation: preorder[0] = 3 is the root and splits inorder at index 1 into left [9] and
+ * right [15, 20, 7]; recursively, 20 splits [15, 20, 7] into left leaf 15 and right leaf 7.
+ * - Input: preorder = [-1], inorder = [-1]
+ * Output: [-1]
+ * Explanation: preorder[0] = -1 is the root with empty left and right partitions in inorder,
+ * producing a single-node tree [-1].
  *
- * <p>Technique: Preorder and Inorder DFS Traversal (using preorder roots to partition inorder
+ * Technique: Preorder and Inorder DFS Traversal (using preorder roots to partition inorder
  * subtrees recursively), from Trees.md section "Traversal".
  */
 public class ConstructBinaryTreeFromPreorderAndInorder {

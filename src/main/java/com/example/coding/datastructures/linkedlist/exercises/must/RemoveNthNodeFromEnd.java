@@ -7,28 +7,24 @@ import java.util.Objects;
 /**
  * Problem: Remove Nth Node From End of List
  *
- * <p>Given the head of a linked list, remove the {@code n}-th node from the end of the list and
+ * Given the head of a linked list, remove the n-th node from the end of the list and
  * return its head. Solve this in one pass.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes sz is in the range [1, 30]</li>
- *   <li>0 <= Node.val <= 100</li>
- *   <li>1 <= n <= sz</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes sz is in the range [1, 30]
+ * - 0 <= Node.val <= 100
+ * - 1 <= n <= sz
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: head = [1, 2, 3, 4, 5], n = 2<br>
- *       Output: [1, 2, 3, 5]<br>
- *       Explanation: Counting from the tail (5 is 1st, 4 is 2nd), the 2nd node from the end is 4; linking 3 -> 5 removes 4 and yields [1, 2, 3, 5].</li>
- *   <li>Input: head = [1], n = 1<br>
- *       Output: []<br>
- *       Explanation: In a 1-node list, the 1st node from the end is the sole node 1; unlinking it from the dummy head leaves [].</li>
- * </ul>
+ * Examples:
+ * - Input: head = [1, 2, 3, 4, 5], n = 2
+ * Output: [1, 2, 3, 5]
+ * Explanation: Counting from the tail (5 is 1st, 4 is 2nd), the 2nd node from the end is 4; linking 3 -> 5 removes 4 and yields [1, 2, 3, 5].
+ * - Input: head = [1], n = 1
+ * Output: []
+ * Explanation: In a 1-node list, the 1st node from the end is the sole node 1; unlinking it from the dummy head leaves [].
  *
- * <p>Technique practised: Deletion Problems — Fixed-Gap Two Pointers with Dummy Head
- * (see {@code LinkedList.md}, section "Patterns > Deletion Problems > Remove Nth Node from End").
+ * Technique practised: Deletion Problems — Fixed-Gap Two Pointers with Dummy Head
+ * (see LinkedList.md, section "Patterns > Deletion Problems > Remove Nth Node from End").
  */
 public class RemoveNthNodeFromEnd {
 
@@ -42,7 +38,7 @@ public class RemoveNthNodeFromEnd {
     }
 
     /**
-     * Removes the {@code n}-th node from the end of the list and returns the updated head.
+     * Removes the n-th node from the end of the list and returns the updated head.
      *
      * @param head the head of the singly linked list
      * @param n    1-based position from the end to remove

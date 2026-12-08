@@ -3,17 +3,14 @@ package com.example.coding.datastructures.hashtable.exercises.optional;
 /**
  * Contains Duplicate.
  *
- * <p>Given an integer array {@code nums}, return {@code true} if any value appears at least twice
- * in the array, and return {@code false} if every element is distinct.
+ * Given an integer array nums, return true if any value appears at least twice
+ * in the array, and return false if every element is distinct.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= nums.length &lt;= 10^5</li>
- *   <li>-10^9 &lt;= nums[i] &lt;= 10^9</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 10^5
+ * - -10^9 <= nums[i] <= 10^9
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 2, 3, 1]
  * Output: true
  * Explanation: The value 1 appears twice, at indices 0 and 3.
@@ -21,9 +18,8 @@ package com.example.coding.datastructures.hashtable.exercises.optional;
  * Input: nums = [1, 2, 3, 4]
  * Output: false
  * Explanation: All four elements (1, 2, 3, 4) are distinct, so no value repeats.
- * </pre>
  *
- * <p>Technique: 5. Existence Check (HashSet) (HashTable.md).
+ * Technique: 5. Existence Check (HashSet) (HashTable.md).
  */
 public class ContainsDuplicate {
 

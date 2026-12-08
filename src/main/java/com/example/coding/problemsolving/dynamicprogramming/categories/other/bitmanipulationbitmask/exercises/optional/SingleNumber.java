@@ -5,33 +5,29 @@ import java.util.Arrays;
 /**
  * Single Number
  *
- * <p>Given a non-empty array of integers {@code nums}, every element appears twice except for one.
+ * Given a non-empty array of integers nums, every element appears twice except for one.
  * Find and return that single element.
  *
- * <p>You must implement a solution with linear runtime complexity {@code O(n)} and constant
- * extra space {@code O(1)}.
+ * You must implement a solution with linear runtime complexity O(n) and constant
+ * extra space O(1).
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 3 * 10^4}</li>
- *   <li>{@code -3 * 10^4 <= nums[i] <= 3 * 10^4}</li>
- *   <li>Each element in the array appears twice except for one element which appears once.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 3 * 10^4
+ * - -3 * 10^4 <= nums[i] <= 3 * 10^4
+ * - Each element in the array appears twice except for one element which appears once.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [2, 2, 1]
  * Output: 1
  * Explanation: XORing all elements gives 2 ^ 2 ^ 1 = 0 ^ 1 = 1, since identical pairs
- *              cancel out (a ^ a = 0).
+ * cancel out (a ^ a = 0).
  *
  * Input: nums = [4, 1, 2, 1, 2]
  * Output: 4
  * Explanation: Pairs 1 and 2 cancel out via XOR: 4 ^ (1 ^ 1) ^ (2 ^ 2) = 4 ^ 0 ^ 0 = 4.
- * </pre>
  *
- * <p>Technique practised: Bit Manipulation using bitwise XOR ({@code ^}) properties
- * (see {@code BitManipulationBitmask.md} - "Key Concepts: Bit Manipulation").
+ * Technique practised: Bit Manipulation using bitwise XOR (^) properties
+ * (see BitManipulationBitmask.md - "Key Concepts: Bit Manipulation").
  */
 public class SingleNumber {
 

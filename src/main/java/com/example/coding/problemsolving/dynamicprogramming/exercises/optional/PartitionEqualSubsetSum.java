@@ -5,18 +5,15 @@ import java.util.Arrays;
 /**
  * Partition Equal Subset Sum
  *
- * <p>Given a non-empty integer array {@code nums} containing only positive integers, determine if
+ * Given a non-empty integer array nums containing only positive integers, determine if
  * the array can be partitioned into two subsets such that the sum of the elements in both subsets
  * is equal.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= nums.length &lt;= 200</li>
- *   <li>1 &lt;= nums[i] &lt;= 100</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 200
+ * - 1 <= nums[i] <= 100
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 5, 11, 5]
  * Output: true
  * Explanation: Total sum is 22, so target subset sum is 11; subset {1, 5, 5} (indices 0, 1, 3)
@@ -26,10 +23,9 @@ import java.util.Arrays;
  * Output: false
  * Explanation: Total sum is 11, which is odd, so the array cannot be split into two integer
  * subsets of equal sum (11 / 2 = 5.5).
- * </pre>
  *
- * <p>Technique: Possibility problems (determining if a solution exists / subset sum reachability)
- * — see {@code DynamicProgramming.md} section "Categories -&gt; Possibility problems".
+ * Technique: Possibility problems (determining if a solution exists / subset sum reachability)
+ * — see DynamicProgramming.md section "Categories -> Possibility problems".
  */
 public class PartitionEqualSubsetSum {
 

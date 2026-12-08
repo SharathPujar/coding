@@ -5,26 +5,22 @@ import java.util.Arrays;
 /**
  * Maximum Subarray
  *
- * <p>Given an integer array {@code nums}, find the contiguous subarray (containing at least one
+ * Given an integer array nums, find the contiguous subarray (containing at least one
  * number) which has the largest sum and return its sum.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= nums.length &lt;= 10^5</li>
- *   <li>-10^4 &lt;= nums[i] &lt;= 10^4</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 10^5
+ * - -10^4 <= nums[i] <= 10^4
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]<br>
- *       Output: 6<br>
- *       Explanation: Kadane's running max sums ending at each index are [-2, 1, -2, 4, 3, 5, 6, 1, 5], peaking at 6 for subarray [4, -1, 2, 1] (indices 3..6).</li>
- *   <li>Input: nums = [5, 4, -1, 7, 8]<br>
- *       Output: 23<br>
- *       Explanation: Running max sums are [5, 9, 8, 15, 23]; because the prefix stays positive throughout, the entire array [5, 4, -1, 7, 8] gives the maximum sum 23.</li>
- * </ul>
+ * Examples:
+ * - Input: nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]
+ * Output: 6
+ * Explanation: Kadane's running max sums ending at each index are [-2, 1, -2, 4, 3, 5, 6, 1, 5], peaking at 6 for subarray [4, -1, 2, 1] (indices 3..6).
+ * - Input: nums = [5, 4, -1, 7, 8]
+ * Output: 23
+ * Explanation: Running max sums are [5, 9, 8, 15, 23]; because the prefix stays positive throughout, the entire array [5, 4, -1, 7, 8] gives the maximum sum 23.
  *
- * <p>Technique: Kadane's algorithm (Classic.md - "Kadane's algorithm").
+ * Technique: Kadane's algorithm (Classic.md - "Kadane's algorithm").
  */
 public class MaximumSubarray {
 

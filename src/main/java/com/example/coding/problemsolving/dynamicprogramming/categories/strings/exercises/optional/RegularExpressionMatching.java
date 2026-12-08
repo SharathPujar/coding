@@ -3,40 +3,34 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
 /**
  * Regular Expression Matching
  *
- * <p>Given an input string {@code s} and a pattern {@code p}, implement regular expression
- * matching with support for {@code '.'} and {@code '*'} where:
- * <ul>
- *   <li>{@code '.'} matches any single character.</li>
- *   <li>{@code '*'} matches zero or more of the preceding element.</li>
- * </ul>
- * The matching must cover the entire input string {@code s} (not partial).
+ * Given an input string s and a pattern p, implement regular expression
+ * matching with support for '.' and '*' where:
+ * - '.' matches any single character.
+ * - '*' matches zero or more of the preceding element.
+ * The matching must cover the entire input string s (not partial).
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= s.length(), p.length() <= 20}</li>
- *   <li>{@code '*'} is guaranteed to have a valid preceding character.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= s.length(), p.length() <= 20
+ * - '*' is guaranteed to have a valid preceding character.
  *
- * <p>Examples:
- * <pre>
- *   Input:  s = "aa", p = "a"
- *   Output: false
- *   Explanation: Pattern "a" has no '*' and matches only a single 'a' (length 1), so it
- *     cannot match the entire 2-character string "aa".
+ * Examples:
+ * Input:  s = "aa", p = "a"
+ * Output: false
+ * Explanation: Pattern "a" has no '*' and matches only a single 'a' (length 1), so it
+ * cannot match the entire 2-character string "aa".
  *
- *   Input:  s = "aa", p = "a*"
- *   Output: true
- *   Explanation: '*' matches zero or more of the preceding 'a'; choosing 2 repetitions of
- *     'a' covers "aa".
+ * Input:  s = "aa", p = "a*"
+ * Output: true
+ * Explanation: '*' matches zero or more of the preceding 'a'; choosing 2 repetitions of
+ * 'a' covers "aa".
  *
- *   Input:  s = "ab", p = ".*"
- *   Output: true
- *   Explanation: ".*" matches zero or more of '.' (any character); two occurrences match
- *     'a' followed by 'b'.
- * </pre>
+ * Input:  s = "ab", p = ".*"
+ * Output: true
+ * Explanation: ".*" matches zero or more of '.' (any character); two occurrences match
+ * 'a' followed by 'b'.
  *
- * <p>Technique: Template 2 — Two-string prefix DP
- * (see {@code Strings.md}, section "Template 2: Two-string prefix DP").
+ * Technique: Template 2 — Two-string prefix DP
+ * (see Strings.md, section "Template 2: Two-string prefix DP").
  */
 public class RegularExpressionMatching {
 

@@ -3,37 +3,32 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
 /**
  * Allocate Mailboxes (1D k-Medians / Post Office Problem)
  *
- * <p>Given an integer array {@code houses} where {@code houses[i]} is the coordinate of the
- * {@code i}-th house along a street and an integer {@code k}, place {@code k} mailboxes along the
+ * Given an integer array houses where houses[i] is the coordinate of the
+ * i-th house along a street and an integer k, place k mailboxes along the
  * street to minimize the total distance between each house and its nearest mailbox.
  *
- * <p>After sorting {@code houses}, the optimal cost for serving a contiguous group {@code [l..r]}
- * with one mailbox is achieved at the median, and the transition {@code dp[m][i] = min_{j < i}
- * (dp[m - 1][j] + cost(j, i - 1))} has monotonic optimal split points, enabling Divide and Conquer DP.
+ * After sorting houses, the optimal cost for serving a contiguous group [l..r]
+ * with one mailbox is achieved at the median, and the transition dp[m][i] = min_{j < i}
+ * (dp[m - 1][j] + cost(j, i - 1)) has monotonic optimal split points, enabling Divide and Conquer DP.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= k <= houses.length <= 1000}</li>
- *   <li>{@code 1 <= houses[i] <= 10^4}, all values distinct</li>
- * </ul>
+ * Constraints:
+ * - 1 <= k <= houses.length <= 1000
+ * - 1 <= houses[i] <= 10^4, all values distinct
  *
- * <p>Examples:
- * <ul>
- *   <li>
- *     Input: {@code houses = [1, 4, 8, 10, 20], k = 3}<br>
- *     Output: {@code 5}<br>
- *     Explanation: Place mailboxes at positions 4 (serving [1, 4]), 9 (serving [8, 10]), and 20
- *     (serving [20]); distances are (|1 - 4| + |4 - 4|) + (|8 - 9| + |10 - 9|) + |20 - 20| = 3 + 2 + 0 = 5.
- *   </li>
- *   <li>
- *     Input: {@code houses = [2, 3, 5, 12, 18], k = 2}<br>
- *     Output: {@code 9}<br>
- *     Explanation: Place mailboxes at positions 3 (serving [2, 3, 5]) and 15 (serving [12, 18]);
- *     distances are (|2 - 3| + |3 - 3| + |5 - 3|) + (|12 - 15| + |18 - 15|) = 3 + 6 = 9.
- *   </li>
- * </ul>
+ * Examples:
+ * -
+ * Input: houses = [1, 4, 8, 10, 20], k = 3
+ * Output: 5
+ * Explanation: Place mailboxes at positions 4 (serving [1, 4]), 9 (serving [8, 10]), and 20
+ * (serving [20]); distances are (|1 - 4| + |4 - 4|) + (|8 - 9| + |10 - 9|) + |20 - 20| = 3 + 2 + 0 = 5.
  *
- * <p>Technique practised: <b>Divide and Conquer DP (DP with Monotonicity)</b> (Optimizations.md, Section 5).
+ * -
+ * Input: houses = [2, 3, 5, 12, 18], k = 2
+ * Output: 9
+ * Explanation: Place mailboxes at positions 3 (serving [2, 3, 5]) and 15 (serving [12, 18]);
+ * distances are (|2 - 3| + |3 - 3| + |5 - 3|) + (|12 - 15| + |18 - 15|) = 3 + 6 = 9.
+ *
+ * Technique practised: Divide and Conquer DP (DP with Monotonicity) (Optimizations.md, Section 5).
  */
 public class AllocateMailboxes {
 

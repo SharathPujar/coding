@@ -5,30 +5,26 @@ import java.util.Objects;
 /**
  * Remove Duplicate Letters
  *
- * <p>Given a string {@code s} of lowercase English letters, remove duplicate letters so that every
+ * Given a string s of lowercase English letters, remove duplicate letters so that every
  * letter appears once and only once. You must make sure your result is the smallest in
  * lexicographical order among all possible results.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= s.length <= 10^4}</li>
- *   <li>{@code s} consists of lowercase English letters</li>
- * </ul>
+ * Constraints:
+ * - 0 <= s.length <= 10^4
+ * - s consists of lowercase English letters
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: s = "bcabc"
  * Output: "abc"
  * Explanation: Stack builds "bc", then 'a' pops 'c' and 'b' (both appear again later) to leave ['a'];
- *              appending the later 'b' and 'c' yields the smallest unique subsequence "abc".
+ * appending the later 'b' and 'c' yields the smallest unique subsequence "abc".
  *
  * Input: s = "cbacdcbc"
  * Output: "acdb"
  * Explanation: 'a' pops earlier 'c' and 'b' (both recur later), then 'c' and 'd' are pushed ("acd");
- *              at the second 'b', 'd' has no later occurrence so 'd' stays, giving "acdb".
- * </pre>
+ * at the second 'b', 'd' has no later occurrence so 'd' stays, giving "acdb".
  *
- * <p>Technique: Monotonic Increasing Stack + Greedy — greedily pop a larger character from the
+ * Technique: Monotonic Increasing Stack + Greedy — greedily pop a larger character from the
  * stack when a smaller unvisited character arrives, provided the popped character still appears
  * later in the string
  * (see MonotonicStack.md section: "Patterns > with Greedy").

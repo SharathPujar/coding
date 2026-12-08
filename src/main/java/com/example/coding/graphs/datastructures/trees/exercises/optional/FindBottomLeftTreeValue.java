@@ -1,26 +1,22 @@
 package com.example.coding.graphs.datastructures.trees.exercises.optional;
 
 /**
- * Given the {@code root} of a binary tree, return the leftmost value in the last row of the tree.
+ * Given the root of a binary tree, return the leftmost value in the last row of the tree.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes in the tree is in the range [1, 10^4].</li>
- *   <li>-2^31 &lt;= Node.val &lt;= 2^31 - 1</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes in the tree is in the range [1, 10^4].
+ * - -2^31 <= Node.val <= 2^31 - 1
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: root = [2, 1, 3]<br>
- *       Output: 1<br>
- *       Explanation: The last row (depth 1) contains nodes [1, 3], and its leftmost value is 1.</li>
- *   <li>Input: root = [1, 2, 3, 4, null, 5, 6, null, null, 7]<br>
- *       Output: 7<br>
- *       Explanation: Level-by-level rows are [1], [2, 3], [4, 5, 6], and [7]; the last row
- *       (depth 3) consists of node 7 (left child of 5), so the leftmost value is 7.</li>
- * </ul>
+ * Examples:
+ * - Input: root = [2, 1, 3]
+ * Output: 1
+ * Explanation: The last row (depth 1) contains nodes [1, 3], and its leftmost value is 1.
+ * - Input: root = [1, 2, 3, 4, null, 5, 6, null, null, 7]
+ * Output: 7
+ * Explanation: Level-by-level rows are [1], [2, 3], [4, 5, 6], and [7]; the last row
+ * (depth 3) consists of node 7 (left child of 5), so the leftmost value is 7.
  *
- * <p>Technique: Left Side View using Level Order BFS (last element of the left view) or
+ * Technique: Left Side View using Level Order BFS (last element of the left view) or
  * level-tracking DFS, from Trees.md section "Side Views of Binary Tree".
  */
 public class FindBottomLeftTreeValue {

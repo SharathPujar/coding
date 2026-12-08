@@ -5,19 +5,16 @@ import java.util.Arrays;
 /**
  * Rod Cutting
  *
- * <p>Given a rod of length {@code n = prices.length} and an array {@code prices} where
- * {@code prices[i]} is the price of a piece of length {@code i + 1}, determine the maximum
+ * Given a rod of length n = prices.length and an array prices where
+ * prices[i] is the price of a piece of length i + 1, determine the maximum
  * revenue obtainable by cutting up the rod and selling the pieces. Any piece length may be used
  * multiple times.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= prices.length <= 10^3}</li>
- *   <li>{@code prices[i] >= 0}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= prices.length <= 10^3
+ * - prices[i] >= 0
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: prices = [1, 5, 8, 9, 10, 17, 17, 20]
  * Output: 22
  * Explanation: Cutting the length-8 rod into lengths 2 (prices[1] = 5) and 6 (prices[5] = 17) yields 5 + 17 = 22, beating uncut prices[7] = 20.
@@ -25,9 +22,8 @@ import java.util.Arrays;
  * Input: prices = [3, 5, 8, 9, 10, 17, 17, 20]
  * Output: 24
  * Explanation: Length-1 pieces give 3 per unit (higher than any longer piece's price-to-length ratio), so eight length-1 pieces yield 8 * 3 = 24.
- * </pre>
  *
- * <p>Technique: Unbounded Knapsack (see {@code Knapsack.md} section "Unbounded Knapsack").
+ * Technique: Unbounded Knapsack (see Knapsack.md section "Unbounded Knapsack").
  */
 public class RodCutting {
 

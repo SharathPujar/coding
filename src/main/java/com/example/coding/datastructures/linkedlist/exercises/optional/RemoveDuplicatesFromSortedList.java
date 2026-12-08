@@ -7,28 +7,24 @@ import java.util.Objects;
 /**
  * Problem: Remove Duplicates from Sorted List
  *
- * <p>Given the head of a sorted singly linked list, delete all duplicates such that each element
+ * Given the head of a sorted singly linked list, delete all duplicates such that each element
  * appears only once. Return the linked list sorted as well.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes is in the range [0, 300]</li>
- *   <li>-100 <= Node.val <= 100</li>
- *   <li>The list is guaranteed to be sorted in ascending order</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes is in the range [0, 300]
+ * - -100 <= Node.val <= 100
+ * - The list is guaranteed to be sorted in ascending order
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: head = [1, 1, 2]<br>
- *       Output: [1, 2]<br>
- *       Explanation: At the first 1, the next node also has value 1, so the duplicate is unlinked (1 -> 2), leaving [1, 2].</li>
- *   <li>Input: head = [1, 1, 2, 3, 3]<br>
- *       Output: [1, 2, 3]<br>
- *       Explanation: Consecutive duplicates are skipped in place—the second 1 (index 1) and the second 3 (index 4)—leaving unique sorted values [1, 2, 3].</li>
- * </ul>
+ * Examples:
+ * - Input: head = [1, 1, 2]
+ * Output: [1, 2]
+ * Explanation: At the first 1, the next node also has value 1, so the duplicate is unlinked (1 -> 2), leaving [1, 2].
+ * - Input: head = [1, 1, 2, 3, 3]
+ * Output: [1, 2, 3]
+ * Explanation: Consecutive duplicates are skipped in place—the second 1 (index 1) and the second 3 (index 4)—leaving unique sorted values [1, 2, 3].
  *
- * <p>Technique practised: Basic Operations — Sequential Traversal and In-Place Node Deletion
- * (see {@code LinkedList.md}, section "Patterns > Basic Operations > Traversal/Insertion/Deletion/Searching").
+ * Technique practised: Basic Operations — Sequential Traversal and In-Place Node Deletion
+ * (see LinkedList.md, section "Patterns > Basic Operations > Traversal/Insertion/Deletion/Searching").
  */
 public class RemoveDuplicatesFromSortedList {
 

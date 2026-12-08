@@ -3,32 +3,28 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.strings.
 /**
  * Edit Distance
  *
- * <p>Given two strings {@code word1} and {@code word2}, return the minimum number of operations
- * required to convert {@code word1} to {@code word2}. You have three operations permitted on a
+ * Given two strings word1 and word2, return the minimum number of operations
+ * required to convert word1 to word2. You have three operations permitted on a
  * word: insert a character, delete a character, or replace a character.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= word1.length(), word2.length() <= 500}</li>
- *   <li>{@code word1} and {@code word2} consist of lowercase English letters.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= word1.length(), word2.length() <= 500
+ * - word1 and word2 consist of lowercase English letters.
  *
- * <p>Examples:
- * <pre>
- *   Input:  word1 = "horse", word2 = "ros"
- *   Output: 3
- *   Explanation: "horse" -> "rorse" (replace 'h' with 'r') -> "rose" (delete 'r') ->
- *     "ros" (delete 'e'). Fewer than 3 edits is impossible since LCS("horse", "ros") is 2.
+ * Examples:
+ * Input:  word1 = "horse", word2 = "ros"
+ * Output: 3
+ * Explanation: "horse" -> "rorse" (replace 'h' with 'r') -> "rose" (delete 'r') ->
+ * "ros" (delete 'e'). Fewer than 3 edits is impossible since LCS("horse", "ros") is 2.
  *
- *   Input:  word1 = "intention", word2 = "execution"
- *   Output: 5
- *   Explanation: Aligning 'e' and suffix "tion" leaves 5 edits: "intention" -> "inention"
- *     (delete 't') -> "enention" ('i'->'e') -> "exention" ('n'->'x') -> "exection" ('n'->'c')
- *     -> "execution" (insert 'u').
- * </pre>
+ * Input:  word1 = "intention", word2 = "execution"
+ * Output: 5
+ * Explanation: Aligning 'e' and suffix "tion" leaves 5 edits: "intention" -> "inention"
+ * (delete 't') -> "enention" ('i'->'e') -> "exention" ('n'->'x') -> "exection" ('n'->'c')
+ * -> "execution" (insert 'u').
  *
- * <p>Technique: Template 2 — Two-string prefix DP
- * (see {@code Strings.md}, section "Template 2: Two-string prefix DP").
+ * Technique: Template 2 — Two-string prefix DP
+ * (see Strings.md, section "Template 2: Two-string prefix DP").
  */
 public class EditDistance {
 

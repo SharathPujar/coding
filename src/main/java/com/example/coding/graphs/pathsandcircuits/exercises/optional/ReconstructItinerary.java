@@ -6,47 +6,43 @@ import java.util.List;
 /**
  * Reconstruct Itinerary (Classic Directed Eulerian Path).
  *
- * <p>Problem: You are given a list of airline {@code tickets} where
- * {@code tickets.get(i) = [from_i, to_i]} represents the departure and arrival airports of one
+ * Problem: You are given a list of airline tickets where
+ * tickets.get(i) = [from_i, to_i] represents the departure and arrival airports of one
  * flight. Reconstruct the itinerary in order and return it.
  *
- * <p>All of the tickets belong to a person who departs from {@code "JFK"}, so the itinerary must
- * begin with {@code "JFK"}. If there are multiple valid itineraries, you should return the
+ * All of the tickets belong to a person who departs from "JFK", so the itinerary must
+ * begin with "JFK". If there are multiple valid itineraries, you should return the
  * itinerary that has the smallest lexical order when read as a single list.
  * You may assume all tickets form at least one valid itinerary, and you must use all tickets once
  * and only once.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= tickets.size() <= 300}</li>
- *   <li>{@code from_i.length() == 3}, {@code to_i.length() == 3}, uppercase English letters</li>
- *   <li>{@code from_i != to_i}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= tickets.size() <= 300
+ * - from_i.length() == 3, to_i.length() == 3, uppercase English letters
+ * - from_i != to_i
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  tickets = [["MUC","LHR"],["JFK","MUC"],["SFO","SJC"],["LHR","SFO"]]
  * Output: ["JFK","MUC","LHR","SFO","SJC"]
  * Explanation: Starting at "JFK", each airport has at most one outgoing ticket, forcing
- *              the unique chain "JFK" -> "MUC" -> "LHR" -> "SFO" -> "SJC" using all 4 tickets.
+ * the unique chain "JFK" -> "MUC" -> "LHR" -> "SFO" -> "SJC" using all 4 tickets.
  *
  * Input:  tickets = [["JFK","SFO"],["JFK","ATL"],["SFO","ATL"],["ATL","JFK"],["ATL","SFO"]]
  * Output: ["JFK","ATL","JFK","SFO","ATL","SFO"]
  * Explanation: Valid 5-ticket routes include ["JFK","ATL","JFK","SFO","ATL","SFO"],
- *              ["JFK","ATL","SFO","ATL","JFK","SFO"], and ["JFK","SFO","ATL","JFK","ATL","SFO"].
- *              Choosing "ATL" over "SFO" at JFK and then "JFK" over "SFO" at ATL gives the lexically smallest one.
- * </pre>
+ * ["JFK","ATL","SFO","ATL","JFK","SFO"], and ["JFK","SFO","ATL","JFK","ATL","SFO"].
+ * Choosing "ATL" over "SFO" at JFK and then "JFK" over "SFO" at ATL gives the lexically smallest one.
  *
- * <p>Technique practised: Directed Eulerian Path using Hierholzer's algorithm with a min-heap /
- * sorted adjacency list for lexicographically smallest traversal (from {@code PathsAndCircuits.md},
+ * Technique practised: Directed Eulerian Path using Hierholzer's algorithm with a min-heap /
+ * sorted adjacency list for lexicographically smallest traversal (from PathsAndCircuits.md,
  * section "Eulerian Path -> Implementation").
  */
 public class ReconstructItinerary {
 
     /**
-     * Reconstructs the lexicographically smallest itinerary starting from {@code "JFK"} using all tickets.
+     * Reconstructs the lexicographically smallest itinerary starting from "JFK" using all tickets.
      *
-     * @param tickets list of {@code [from, to]} pairs
+     * @param tickets list of [from, to] pairs
      * @return ordered list of airport codes representing the complete itinerary
      */
     public static List<String> findItinerary(List<List<String>> tickets) {

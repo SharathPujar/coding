@@ -5,17 +5,14 @@ import java.util.Arrays;
 /**
  * Top K Frequent Elements.
  *
- * <p>Given an integer array {@code nums} and an integer {@code k}, return the {@code k} most
+ * Given an integer array nums and an integer k, return the k most
  * frequent elements. You may return the answer in any order.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= nums.length &lt;= 10^5</li>
- *   <li>0 &lt;= k &lt;= number of unique elements in {@code nums}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 10^5
+ * - 0 <= k <= number of unique elements in nums
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 1, 1, 2, 2, 3], k = 2
  * Output: [1, 2]
  * Explanation: Frequencies are 1 -> 3, 2 -> 2, and 3 -> 1; the 2 most frequent elements
@@ -24,9 +21,8 @@ import java.util.Arrays;
  * Input: nums = [1], k = 1
  * Output: [1]
  * Explanation: Only element 1 is present (frequency 1), so the top 1 element is [1].
- * </pre>
  *
- * <p>Technique: 8. Map + Heap Pattern (HashTable.md).
+ * Technique: 8. Map + Heap Pattern (HashTable.md).
  */
 public class TopKFrequentElements {
 

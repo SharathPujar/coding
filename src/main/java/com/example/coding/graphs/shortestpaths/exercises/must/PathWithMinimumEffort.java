@@ -3,36 +3,32 @@ package com.example.coding.graphs.shortestpaths.exercises.must;
 /**
  * Path With Minimum Effort (LeetCode 1631).
  *
- * <p>You are a hiker preparing for an upcoming hike. You are given {@code heights}, a 2D array of
- * size {@code rows x columns}, where {@code heights[row][col]} represents the height of cell
- * {@code (row, col)}. You start at the top-left cell {@code (0, 0)} and want to reach the
- * bottom-right cell {@code (rows - 1, columns - 1)}, moving up, down, left, or right.
+ * You are a hiker preparing for an upcoming hike. You are given heights, a 2D array of
+ * size rows x columns, where heights[row][col] represents the height of cell
+ * (row, col). You start at the top-left cell (0, 0) and want to reach the
+ * bottom-right cell (rows - 1, columns - 1), moving up, down, left, or right.
  *
- * <p>A route's effort is the maximum absolute difference in heights between two consecutive cells
+ * A route's effort is the maximum absolute difference in heights between two consecutive cells
  * of the route. Return the minimum effort required to travel from the top-left cell to the
  * bottom-right cell.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= rows, columns <= 100}</li>
- *   <li>{@code 1 <= heights[i][j] <= 10^6}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= rows, columns <= 100
+ * - 1 <= heights[i][j] <= 10^6
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: heights = [[1,2,2],[3,8,2],[5,3,5]]
  * Output: 2
  * Explanation: Route (0,0)->(1,0)->(2,0)->(2,1)->(2,2) visits heights [1, 3, 5, 3, 5]
- *              with step differences [2, 2, 2, 2], giving max effort 2 (better than 3 via top-right).
+ * with step differences [2, 2, 2, 2], giving max effort 2 (better than 3 via top-right).
  *
  * Input: heights = [[1,2,3],[3,8,4],[5,3,5]]
  * Output: 1
  * Explanation: Route (0,0)->(0,1)->(0,2)->(1,2)->(2,2) visits heights [1, 2, 3, 4, 5]
- *              with step differences [1, 1, 1, 1], giving a minimum possible max effort of 1.
- * </pre>
+ * with step differences [1, 1, 1, 1], giving a minimum possible max effort of 1.
  *
- * <p>Technique: Dijkstra's algorithm on a grid (min-max path relaxation with priority queue) — see
- * {@code ShortestPaths.md}, section "Dijkstra's".
+ * Technique: Dijkstra's algorithm on a grid (min-max path relaxation with priority queue) — see
+ * ShortestPaths.md, section "Dijkstra's".
  */
 public class PathWithMinimumEffort {
 

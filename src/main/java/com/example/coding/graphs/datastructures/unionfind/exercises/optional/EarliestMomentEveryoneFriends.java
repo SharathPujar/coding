@@ -5,21 +5,18 @@ import java.util.Arrays;
 /**
  * The Earliest Moment When Everyone Become Friends.
  *
- * <p>Problem: There are {@code n} people in a social group labeled from {@code 0} to {@code n - 1}.
- * You are given an array {@code logs} where {@code logs[i] = [timestamp, xi, yi]} indicates that
- * {@code xi} and {@code yi} will be friends at the time {@code timestamp} (logs may be unsorted).
+ * Problem: There are n people in a social group labeled from 0 to n - 1.
+ * You are given an array logs where logs[i] = [timestamp, xi, yi] indicates that
+ * xi and yi will be friends at the time timestamp (logs may be unsorted).
  * Friendship is symmetric and acquaintance is transitive. Return the earliest time for which every
- * person became acquainted with every other person, or {@code -1} if there is no such earliest time.
+ * person became acquainted with every other person, or -1 if there is no such earliest time.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 2 <= n <= 100}</li>
- *   <li>{@code 0 <= logs.length <= 10^4}</li>
- *   <li>All {@code timestamp} values are distinct non-negative integers</li>
- * </ul>
+ * Constraints:
+ * - 2 <= n <= 100
+ * - 0 <= logs.length <= 10^4
+ * - All timestamp values are distinct non-negative integers
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: logs = [[9,0,3],[0,2,0],[3,1,2]], n = 4
  * Output: 9
  * Explanation: Sorted by time: t=0 unions (2,0) (3 groups), t=3 unions (1,2) (2 groups),
@@ -29,18 +26,17 @@ import java.util.Arrays;
  * Output: -1
  * Explanation: After t=1 and t=2, two separate groups {0,1} and {2,3} remain, so not everyone
  * becomes acquainted.
- * </pre>
  *
- * <p>Technique: Usages &gt; Dynamic Connectivity.
+ * Technique: Usages > Dynamic Connectivity.
  */
 public class EarliestMomentEveryoneFriends {
 
     /**
      * Finds the earliest timestamp at which all n people belong to a single connected component.
      *
-     * @param logs friendship logs {@code [timestamp, x, y]}
+     * @param logs friendship logs [timestamp, x, y]
      * @param n    number of people
-     * @return earliest timestamp or {@code -1}
+     * @return earliest timestamp or -1
      */
     public static int earliestAcq(int[][] logs, int n) {
         // TODO: Sort logs by timestamp and union friends until component count reaches 1.

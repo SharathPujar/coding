@@ -5,20 +5,17 @@ import java.util.Arrays;
 /**
  * Graph Valid Tree.
  *
- * <p>Problem: You have a graph of {@code n} nodes labeled from {@code 0} to {@code n - 1}.
- * You are given an integer {@code n} and a list of undirected {@code edges} where
- * {@code edges[i] = [ai, bi]}. Return {@code true} if the edges of the given graph make up
- * a valid tree (acyclic and fully connected), and {@code false} otherwise.
+ * Problem: You have a graph of n nodes labeled from 0 to n - 1.
+ * You are given an integer n and a list of undirected edges where
+ * edges[i] = [ai, bi]. Return true if the edges of the given graph make up
+ * a valid tree (acyclic and fully connected), and false otherwise.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n <= 2000}</li>
- *   <li>{@code 0 <= edges.length <= 5000}</li>
- *   <li>{@code 0 <= ai, bi < n}, {@code ai != bi}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 2000
+ * - 0 <= edges.length <= 5000
+ * - 0 <= ai, bi < n, ai != bi
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 5, edges = [[0,1],[0,2],[0,3],[1,4]]
  * Output: true
  * Explanation: There are n - 1 = 4 edges and each union merges distinct components, leaving 1 connected
@@ -28,9 +25,8 @@ import java.util.Arrays;
  * Output: false
  * Explanation: After [0,1], [1,2], and [2,3], nodes 1 and 3 are already in the same component,
  * so edge [1,3] closes a cycle 1-2-3-1 (and 5 edges exceed n - 1 = 4).
- * </pre>
  *
- * <p>Technique: Usages &gt; Cycle Detection in Graphs.
+ * Technique: Usages > Cycle Detection in Graphs.
  */
 public class GraphValidTree {
 
@@ -39,7 +35,7 @@ public class GraphValidTree {
      *
      * @param n     number of nodes
      * @param edges undirected edges
-     * @return {@code true} if acyclic and single connected component; {@code false} otherwise
+     * @return true if acyclic and single connected component; false otherwise
      */
     public static boolean validTree(int n, int[][] edges) {
         // TODO: Verify edge count == n - 1 and use Union-Find to detect cycles and connectivity.

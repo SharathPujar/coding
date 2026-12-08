@@ -5,31 +5,27 @@ import java.util.Arrays;
 /**
  * Find Peak Element.
  *
- * <p>A peak element is an element that is strictly greater than its neighbors. Given a 0-indexed
- * integer array {@code nums}, find a peak element and return its index. If the array contains
+ * A peak element is an element that is strictly greater than its neighbors. Given a 0-indexed
+ * integer array nums, find a peak element and return its index. If the array contains
  * multiple peaks, return the index to any of the peaks. You may imagine that
- * {@code nums[-1] = nums[n] = -infinity}. Your algorithm must run in {@code O(log n)} time.
+ * nums[-1] = nums[n] = -infinity. Your algorithm must run in O(log n) time.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 1000}</li>
- *   <li>{@code -2^31 <= nums[i] <= 2^31 - 1}</li>
- *   <li>{@code nums[i] != nums[i + 1]} for all valid {@code i}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 1000
+ * - -2^31 <= nums[i] <= 2^31 - 1
+ * - nums[i] != nums[i + 1] for all valid i
  *
- * <p>Examples:
- * <pre>
- *   Input: nums = [1, 2, 3, 1]
- *   Output: 2
- *   Explanation: nums[2] = 3 is strictly greater than both neighbors (nums[1] = 2 and nums[3] = 1).
+ * Examples:
+ * Input: nums = [1, 2, 3, 1]
+ * Output: 2
+ * Explanation: nums[2] = 3 is strictly greater than both neighbors (nums[1] = 2 and nums[3] = 1).
  *
- *   Input: nums = [1, 2, 1, 3, 5, 6, 4]
- *   Output: 1 or 5
- *   Explanation: Both index 1 (nums[1] = 2 > 1, 1) and index 5 (nums[5] = 6 > 5, 4) are strictly greater than their neighbors.
- * </pre>
+ * Input: nums = [1, 2, 1, 3, 5, 6, 4]
+ * Output: 1 or 5
+ * Explanation: Both index 1 (nums[1] = 2 > 1, 1) and index 5 (nums[5] = 6 > 5, 4) are strictly greater than their neighbors.
  *
- * <p>Technique: Lower Bound Binary Search on Local Slope Predicate ({@code nums[i] > nums[i + 1]})
- * (see {@code BinarySearch.md} — section "Binary Search", "Find Peak Element").
+ * Technique: Lower Bound Binary Search on Local Slope Predicate (nums[i] > nums[i + 1])
+ * (see BinarySearch.md — section "Binary Search", "Find Peak Element").
  */
 public class FindPeakElement {
 

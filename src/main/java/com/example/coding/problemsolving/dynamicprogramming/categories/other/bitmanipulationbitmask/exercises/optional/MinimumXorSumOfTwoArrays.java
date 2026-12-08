@@ -5,32 +5,28 @@ import java.util.Arrays;
 /**
  * Minimum XOR Sum of Two Arrays
  *
- * <p>You are given two integer arrays {@code nums1} and {@code nums2} of length {@code n}. The XOR
- * sum of the two integer arrays is {@code (nums1[0] ^ nums2[0]) + (nums1[1] ^ nums2[1]) + ... +
- * (nums1[n - 1] ^ nums2[n - 1])}. Rearrange the elements of {@code nums2} such that the resulting
+ * You are given two integer arrays nums1 and nums2 of length n. The XOR
+ * sum of the two integer arrays is (nums1[0] ^ nums2[0]) + (nums1[1] ^ nums2[1]) + ... +
+ * (nums1[n - 1] ^ nums2[n - 1]). Rearrange the elements of nums2 such that the resulting
  * XOR sum is minimized, and return that minimum XOR sum.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n <= 14}</li>
- *   <li>{@code 0 <= nums1[i], nums2[i] <= 10^7}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 14
+ * - 0 <= nums1[i], nums2[i] <= 10^7
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums1 = [1, 2], nums2 = [2, 3]
  * Output: 2
  * Explanation: Rearranging nums2 to [3, 2] gives (1 ^ 3) + (2 ^ 2) = 2 + 0 = 2,
- *              which beats keeping [2, 3] ((1 ^ 2) + (2 ^ 3) = 3 + 1 = 4).
+ * which beats keeping [2, 3] ((1 ^ 2) + (2 ^ 3) = 3 + 1 = 4).
  *
  * Input: nums1 = [1, 0, 3], nums2 = [5, 3, 4]
  * Output: 8
  * Explanation: Rearranging nums2 to [5, 4, 3] pairs 1 with 5, 0 with 4, and 3 with 3,
- *              yielding the minimum XOR sum (1 ^ 5) + (0 ^ 4) + (3 ^ 3) = 4 + 4 + 0 = 8.
- * </pre>
+ * yielding the minimum XOR sum (1 ^ 5) + (0 ^ 4) + (3 ^ 3) = 4 + 4 + 0 = 8.
  *
- * <p>Technique practised: Assignment / Permutation Bitmask DP using {@code Integer.bitCount(mask)}
- * (see {@code BitManipulationBitmask.md} - "Minimum XOR Sum of Two Arrays - Bitmask DP").
+ * Technique practised: Assignment / Permutation Bitmask DP using Integer.bitCount(mask)
+ * (see BitManipulationBitmask.md - "Minimum XOR Sum of Two Arrays - Bitmask DP").
  */
 public class MinimumXorSumOfTwoArrays {
 

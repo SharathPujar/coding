@@ -5,20 +5,17 @@ import java.util.Arrays;
 /**
  * Minimum Index Sum of Two Lists.
  *
- * <p>Given two arrays of unique strings {@code list1} and {@code list2}, find all common strings
- * with the least index sum {@code i + j} where {@code list1[i].equals(list2[j])}. Return the
+ * Given two arrays of unique strings list1 and list2, find all common strings
+ * with the least index sum i + j where list1[i].equals(list2[j]). Return the
  * result in any order, or an empty array if there are no common strings.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= list1.length, list2.length &lt;= 1000</li>
- *   <li>All strings in {@code list1} are unique; all strings in {@code list2} are unique.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= list1.length, list2.length <= 1000
+ * - All strings in list1 are unique; all strings in list2 are unique.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: list1 = ["Shogun", "Tapioca Express", "Burger King", "KFC"],
- *        list2 = ["KFC", "Shogun", "Burger King"]
+ * list2 = ["KFC", "Shogun", "Burger King"]
  * Output: ["Shogun"]
  * Explanation: Common strings have index sums "Shogun" = 0 + 1 = 1, "KFC" = 3 + 0 = 3, and
  * "Burger King" = 2 + 2 = 4; the smallest sum is 1 for "Shogun".
@@ -27,9 +24,8 @@ import java.util.Arrays;
  * Output: ["sad", "happy"]
  * Explanation: Index sums are "sad" = 1 + 0 = 1, "happy" = 0 + 1 = 1, and "good" = 2 + 2 = 4;
  * both "sad" and "happy" tie for the minimum sum 1.
- * </pre>
  *
- * <p>Technique: 6. Index Mapping (HashTable.md).
+ * Technique: 6. Index Mapping (HashTable.md).
  */
 public class MinimumIndexSumOfTwoLists {
 

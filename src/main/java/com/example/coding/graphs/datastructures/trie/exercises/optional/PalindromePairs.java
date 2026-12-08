@@ -8,31 +8,27 @@ import java.util.Objects;
 /**
  * Palindrome Pairs.
  *
- * <p>Given a 0-indexed array of unique strings {@code words}, return all pairs of distinct
- * indices {@code [i, j]} (in any order) such that {@code 0 <= i, j < words.length},
- * {@code i != j}, and the concatenation {@code words[i] + words[j]} is a palindrome.
+ * Given a 0-indexed array of unique strings words, return all pairs of distinct
+ * indices [i, j] (in any order) such that 0 <= i, j < words.length,
+ * i != j, and the concatenation words[i] + words[j] is a palindrome.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= words.length <= 5000}</li>
- *   <li>{@code 0 <= words[i].length() <= 300}</li>
- *   <li>Strings consist of lowercase English letters.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= words.length <= 5000
+ * - 0 <= words[i].length() <= 300
+ * - Strings consist of lowercase English letters.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * words = ["abcd", "dcba", "lls", "s", "sssll"]
  * Output: [[0, 1], [1, 0], [2, 4], [3, 2]]
  * Explanation: The concatenations "abcd"+"dcba" ("abcddcba"), "dcba"+"abcd" ("dcbaabcd"),
- *   "lls"+"sssll" ("llssssll"), and "s"+"lls" ("slls") are all palindromes.
+ * "lls"+"sssll" ("llssssll"), and "s"+"lls" ("slls") are all palindromes.
  *
  * words = ["bat", "tab", "cat"]
  * Output: [[0, 1], [1, 0]]
  * Explanation: Only "bat"+"tab" ("battab") and "tab"+"bat" ("tabbat") form palindromes;
- *   "cat" forms no palindrome with any other word.
- * </pre>
+ * "cat" forms no palindrome with any other word.
  *
- * <p>Technique: Reversed-Word Trie with Palindrome Suffix Metadata (Trie.md - Usages: Palindrome Pair Detection).
+ * Technique: Reversed-Word Trie with Palindrome Suffix Metadata (Trie.md - Usages: Palindrome Pair Detection).
  */
 public class PalindromePairs {
 

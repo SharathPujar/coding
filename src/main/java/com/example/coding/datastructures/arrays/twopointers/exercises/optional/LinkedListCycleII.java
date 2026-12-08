@@ -3,29 +3,25 @@ package com.example.coding.datastructures.arrays.twopointers.exercises.optional;
 /**
  * Linked List Cycle II.
  *
- * <p>Given the {@code head} of a singly linked list, return the node where the cycle begins.
- * If there is no cycle, return {@code null}. Do not modify the linked list.
+ * Given the head of a singly linked list, return the node where the cycle begins.
+ * If there is no cycle, return null. Do not modify the linked list.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes is in the range {@code [0, 10^4]}</li>
- *   <li>{@code -10^5 <= Node.val <= 10^5}</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes is in the range [0, 10^4]
+ * - -10^5 <= Node.val <= 10^5
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:       head = [3, 2, 0, -4] with tail connected to index 1
  * Output:      node with val 2
  * Explanation: Nodes link as 3 (idx 0) -> 2 (idx 1) -> 0 (idx 2) -> -4 (idx 3) -> 2 (idx 1),
- *              so the cycle starts at the node at index 1 (val 2).
+ * so the cycle starts at the node at index 1 (val 2).
  *
  * Input:       head = [1] with no cycle
  * Output:      null
  * Explanation: The single node has next == null, so the list terminates with no cycle.
- * </pre>
  *
- * <p>Technique practised: Slow &amp; Fast Pointers — Two Pointers on Linked Lists (Floyd's Cycle Detection)
- * (see {@code TwoPointers.md}).
+ * Technique practised: Slow & Fast Pointers — Two Pointers on Linked Lists (Floyd's Cycle Detection)
+ * (see TwoPointers.md).
  */
 public class LinkedListCycleII {
 
@@ -42,10 +38,10 @@ public class LinkedListCycleII {
     }
 
     /**
-     * Finds the entry node of the cycle in a linked list, or {@code null} if no cycle exists.
+     * Finds the entry node of the cycle in a linked list, or null if no cycle exists.
      *
      * @param head the head of the linked list
-     * @return the node where the cycle begins, or {@code null} if acyclic
+     * @return the node where the cycle begins, or null if acyclic
      */
     public static ListNode detectCycle(ListNode head) {
         // TODO: Detect meeting point with slow/fast pointers, then reset one pointer to head to find cycle start.

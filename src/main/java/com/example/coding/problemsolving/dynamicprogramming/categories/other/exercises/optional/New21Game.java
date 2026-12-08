@@ -3,40 +3,35 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.ex
 /**
  * New 21 Game
  *
- * <p>Alice plays a game starting with {@code 0} points and draws numbers while she has fewer than
- * {@code k} points. On each draw, she gains an integer uniformly at random from {@code [1, maxPts]}.
- * She stops drawing once she reaches {@code k} or more points. Return the probability that she ends
- * with {@code n} or fewer points.
+ * Alice plays a game starting with 0 points and draws numbers while she has fewer than
+ * k points. On each draw, she gains an integer uniformly at random from [1, maxPts].
+ * She stops drawing once she reaches k or more points. Return the probability that she ends
+ * with n or fewer points.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= k &lt;= n &lt;= 10^4</li>
- *   <li>1 &lt;= maxPts &lt;= 10^4</li>
- * </ul>
+ * Constraints:
+ * - 0 <= k <= n <= 10^4
+ * - 1 <= maxPts <= 10^4
  *
- * <p>Examples:
- * <ul>
- *   <li>
- *     Input: n = 10, k = 1, maxPts = 10<br>
- *     Output: 1.00000<br>
- *     Explanation: Starting at 0 (&lt; k = 1), Alice draws once from [1, 10], stops immediately
- *     with score &gt;= 1, and every outcome (1..10) is &lt;= n = 10, giving probability 10/10 = 1.00000.
- *   </li>
- *   <li>
- *     Input: n = 6, k = 1, maxPts = 10<br>
- *     Output: 0.60000<br>
- *     Explanation: Starting at 0 (&lt; k = 1), Alice draws once uniformly from [1, 10] and stops;
- *     6 of the 10 equally likely outcomes (1..6) are &lt;= n = 6, giving probability 6/10 = 0.60000.
- *   </li>
- *   <li>
- *     Input: n = 21, k = 17, maxPts = 10<br>
- *     Output: 0.73278<br>
- *     Explanation: Terminal states have dp[17..21] = 1 and dp[22..26] = 0. Applying
- *     dp[x] = sum(dp[x+1..x+10]) / 10 backward yields dp[16] = 0.5, dp[15] = 0.55, and dp[0] ≈ 0.73278.
- *   </li>
- * </ul>
+ * Examples:
+ * -
+ * Input: n = 10, k = 1, maxPts = 10
+ * Output: 1.00000
+ * Explanation: Starting at 0 (< k = 1), Alice draws once from [1, 10], stops immediately
+ * with score >= 1, and every outcome (1..10) is <= n = 10, giving probability 10/10 = 1.00000.
  *
- * <p>Technique: DP on Probabilities (Other.md: "DP on Probabilities" - sliding-window probability
+ * -
+ * Input: n = 6, k = 1, maxPts = 10
+ * Output: 0.60000
+ * Explanation: Starting at 0 (< k = 1), Alice draws once uniformly from [1, 10] and stops;
+ * 6 of the 10 equally likely outcomes (1..6) are <= n = 6, giving probability 6/10 = 0.60000.
+ *
+ * -
+ * Input: n = 21, k = 17, maxPts = 10
+ * Output: 0.73278
+ * Explanation: Terminal states have dp[17..21] = 1 and dp[22..26] = 0. Applying
+ * dp[x] = sum(dp[x+1..x+10]) / 10 backward yields dp[16] = 0.5, dp[15] = 0.55, and dp[0] ≈ 0.73278.
+ *
+ * Technique: DP on Probabilities (Other.md: "DP on Probabilities" - sliding-window probability
  * transition).
  */
 public class New21Game {
@@ -44,7 +39,7 @@ public class New21Game {
     private static final double EPSILON = 1e-5;
 
     /**
-     * Computes the probability of ending with at most {@code n} points.
+     * Computes the probability of ending with at most n points.
      *
      * @param n      maximum winning point total
      * @param k      threshold at which Alice stops drawing

@@ -5,29 +5,25 @@ import java.util.Arrays;
 /**
  * Continuous Subarray Sum
  *
- * <p>Given an integer array {@code nums} and an integer {@code k}, return {@code true} if
- * {@code nums} has a good subarray or {@code false} otherwise. A good subarray is a contiguous
+ * Given an integer array nums and an integer k, return true if
+ * nums has a good subarray or false otherwise. A good subarray is a contiguous
  * subarray where its length is at least two, and the sum of the elements of the subarray is a
- * multiple of {@code k} (note that {@code 0} is always a multiple of {@code k}).
+ * multiple of k (note that 0 is always a multiple of k).
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= nums.length &lt;= 10^5</li>
- *   <li>0 &lt;= nums[i] &lt;= 10^9</li>
- *   <li>1 &lt;= k &lt;= 2^31 - 1</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 10^5
+ * - 0 <= nums[i] <= 10^9
+ * - 1 <= k <= 2^31 - 1
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: nums = [23, 2, 4, 6, 7], k = 6<br>
- *       Output: true<br>
- *       Explanation: Subarray [2, 4] (indices 1..2, length 2) sums to 6 (1 * 6); prefix sums mod 6 are 5 at index 0 and 5 again at index 2 (distance 2 &gt;= 2).</li>
- *   <li>Input: nums = [23, 2, 6, 4, 7], k = 13<br>
- *       Output: false<br>
- *       Explanation: Prefix sums mod 13 are [10, 12, 5, 9, 3], all non-zero and distinct, so no contiguous subarray of length at least 2 sums to a multiple of 13.</li>
- * </ul>
+ * Examples:
+ * - Input: nums = [23, 2, 4, 6, 7], k = 6
+ * Output: true
+ * Explanation: Subarray [2, 4] (indices 1..2, length 2) sums to 6 (1 * 6); prefix sums mod 6 are 5 at index 0 and 5 again at index 2 (distance 2 >= 2).
+ * - Input: nums = [23, 2, 6, 4, 7], k = 13
+ * Output: false
+ * Explanation: Prefix sums mod 13 are [10, 12, 5, 9, 3], all non-zero and distinct, so no contiguous subarray of length at least 2 sums to a multiple of 13.
  *
- * <p>Technique: Prefix Sum modulo k + HashMap storing earliest index
+ * Technique: Prefix Sum modulo k + HashMap storing earliest index
  * (Classic.md - "HashMap (sub-array)").
  */
 public class ContinuousSubarraySum {

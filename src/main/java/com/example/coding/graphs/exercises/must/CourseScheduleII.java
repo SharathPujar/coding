@@ -5,23 +5,20 @@ import java.util.Arrays;
 /**
  * Course Schedule II
  *
- * <p>There are a total of {@code numCourses} courses you have to take, labeled from
- * {@code 0} to {@code numCourses - 1}. You are given an array {@code prerequisites}
- * where {@code prerequisites[i] = [ai, bi]} indicates that you must take course {@code bi}
- * first if you want to take course {@code ai}.
+ * There are a total of numCourses courses you have to take, labeled from
+ * 0 to numCourses - 1. You are given an array prerequisites
+ * where prerequisites[i] = [ai, bi] indicates that you must take course bi
+ * first if you want to take course ai.
  * Return the ordering of courses you should take to finish all courses. If there are many
  * valid answers, return any of them. If it is impossible to finish all courses, return an
  * empty array.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= numCourses &lt;= 2000</li>
- *   <li>0 &lt;= prerequisites.length &lt;= numCourses * (numCourses - 1)</li>
- *   <li>All pairs {@code [ai, bi]} are distinct.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= numCourses <= 2000
+ * - 0 <= prerequisites.length <= numCourses * (numCourses - 1)
+ * - All pairs [ai, bi] are distinct.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: numCourses = 2, prerequisites = [[1,0]]
  * Output: [0,1]
  * Explanation: Course 0 has in-degree 0 and must be taken before course 1 (prerequisite [1,0]),
@@ -31,9 +28,8 @@ import java.util.Arrays;
  * Output: []
  * Explanation: Courses 0 and 1 mutually depend on each other (cycle 0 -> 1 -> 0), so no valid
  * topological ordering exists and an empty array is returned.
- * </pre>
  *
- * <p>Technique: Topological Sort in a Directed Acyclic Graph (Kahn's BFS or DFS post-order).
+ * Technique: Topological Sort in a Directed Acyclic Graph (Kahn's BFS or DFS post-order).
  * (Graphs.md: "# Directed Graphs")
  */
 public class CourseScheduleII {

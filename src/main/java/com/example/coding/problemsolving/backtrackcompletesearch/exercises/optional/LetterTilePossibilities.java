@@ -3,18 +3,15 @@ package com.example.coding.problemsolving.backtrackcompletesearch.exercises.opti
 /**
  * Letter Tile Possibilities (LeetCode 1079).
  *
- * <p>You have {@code n} tiles, where each tile has one letter {@code tiles[i]} printed on it.
+ * You have n tiles, where each tile has one letter tiles[i] printed on it.
  * Return the number of possible non-empty sequences of letters you can make using the letters
  * printed on those tiles.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= tiles.length <= 7}</li>
- *   <li>{@code tiles} consists of uppercase English letters.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= tiles.length <= 7
+ * - tiles consists of uppercase English letters.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: tiles = "AAB"
  * Output: 8
  * Explanation: With counts {A: 2, B: 1}, deduplicating per position yields 2 length-1 ("A", "B"),
@@ -24,10 +21,9 @@ package com.example.coding.problemsolving.backtrackcompletesearch.exercises.opti
  * Output: 188
  * Explanation: With counts {A: 3, B: 2, C: 1}, summing distinct arrangements across lengths 1..6
  * gives 3 + 8 + 19 + 38 + 60 + 60 = 188 unique non-empty sequences.
- * </pre>
  *
- * <p>Technique practised: Permutation backtracking with duplicate handling across variable-length
- * sequences ({@code BacktrackCompleteSearch.md}, section "Backtracking" — Permutations II pattern).
+ * Technique practised: Permutation backtracking with duplicate handling across variable-length
+ * sequences (BacktrackCompleteSearch.md, section "Backtracking" — Permutations II pattern).
  */
 public class LetterTilePossibilities {
 

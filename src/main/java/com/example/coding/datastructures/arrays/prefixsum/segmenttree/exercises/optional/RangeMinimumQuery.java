@@ -5,39 +5,33 @@ import java.util.Arrays;
 /**
  * Range Minimum Query with Point Updates
  *
- * <p>Given an integer array {@code nums} and a sequence of {@code operations}, process each
+ * Given an integer array nums and a sequence of operations, process each
  * operation in order:
- * <ul>
- *   <li>{@code {0, index, val}}: update {@code nums[index]} to {@code val}.</li>
- *   <li>{@code {1, left, right}}: find the minimum value in {@code nums[left..right]} inclusive.</li>
- * </ul>
- * Return an array containing the results of all type-{@code 1} query operations in order.
+ * - {0, index, val}: update nums[index] to val.
+ * - {1, left, right}: find the minimum value in nums[left..right] inclusive.
+ * Return an array containing the results of all type-1 query operations in order.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= nums.length <= 10^5}</li>
- *   <li>{@code Integer.MIN_VALUE <= nums[i], val <= Integer.MAX_VALUE}</li>
- *   <li>{@code 0 <= index < nums.length}</li>
- *   <li>{@code 0 <= left <= right < nums.length}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 10^5
+ * - Integer.MIN_VALUE <= nums[i], val <= Integer.MAX_VALUE
+ * - 0 <= index < nums.length
+ * - 0 <= left <= right < nums.length
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  nums = [2, 5, 1, 4, 9, 3],
- *         operations = [[1, 0, 5], [1, 0, 1], [0, 2, 8], [1, 0, 5]]
+ * operations = [[1, 0, 5], [1, 0, 1], [0, 2, 8], [1, 0, 5]]
  * Output: [1, 2, 2]
  * Explanation: Query [0..5] -> min(2,5,1,4,9,3) = 1; query [0..1] -> min(2,5) = 2; update nums[2] = 8
- *              gives [2, 5, 8, 4, 9, 3]; query [0..5] -> min(2,5,8,4,9,3) = 2.
+ * gives [2, 5, 8, 4, 9, 3]; query [0..5] -> min(2,5,8,4,9,3) = 2.
  *
  * Input:  nums = [42], operations = [[1, 0, 0], [0, 0, 7], [1, 0, 0]]
  * Output: [42, 7]
  * Explanation: Query [0..0] returns 42; updating nums[0] to 7 changes nums to [7];
- *              query [0..0] then returns 7.
- * </pre>
+ * query [0..0] then returns 7.
  *
- * <p>Technique practised: Segment Tree — Concept (minimum queries in O(log n)) and
- * Implementation (Build tree, Process range query with identity {@code Integer.MAX_VALUE},
- * and Updating a Value by recomputing {@code min} along ancestors; see {@code SegmentTree.md},
+ * Technique practised: Segment Tree — Concept (minimum queries in O(log n)) and
+ * Implementation (Build tree, Process range query with identity Integer.MAX_VALUE,
+ * and Updating a Value by recomputing min along ancestors; see SegmentTree.md,
  * sections "Concept" and "Implementation (Sum)").
  */
 public class RangeMinimumQuery {

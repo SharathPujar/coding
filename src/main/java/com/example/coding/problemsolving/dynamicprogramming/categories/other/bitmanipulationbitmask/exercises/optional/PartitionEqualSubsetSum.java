@@ -5,32 +5,28 @@ import java.util.Arrays;
 /**
  * Partition Equal Subset Sum
  *
- * <p>Given an integer array {@code nums} of positive integers, return {@code true} if you can
+ * Given an integer array nums of positive integers, return true if you can
  * partition the array into two subsets such that the sum of the elements in both subsets is equal,
- * or {@code false} otherwise.
+ * or false otherwise.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 200}</li>
- *   <li>{@code 1 <= nums[i] <= 100}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 200
+ * - 1 <= nums[i] <= 100
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 5, 11, 5]
  * Output: true
  * Explanation: Total sum is 22 (target 11 per subset); the array splits into
- *              [1, 5, 5] (sum 11) and [11] (sum 11).
+ * [1, 5, 5] (sum 11) and [11] (sum 11).
  *
  * Input: nums = [1, 2, 3, 5]
  * Output: false
  * Explanation: Total sum is 1 + 2 + 3 + 5 = 11, which is odd, so the array cannot
- *              be partitioned into two subsets of equal integer sum.
- * </pre>
+ * be partitioned into two subsets of equal integer sum.
  *
- * <p>Technique practised: Bitset / Shift-OR Bitmask DP ({@code dp |= (dp << num)}, using
- * {@code BigInteger} or a {@code long[]} bitset for sums exceeding 31)
- * (see {@code BitManipulationBitmask.md} - "Partition Equal Subset Sum - Bitmask DP").
+ * Technique practised: Bitset / Shift-OR Bitmask DP (dp |= (dp << num), using
+ * BigInteger or a long[] bitset for sums exceeding 31)
+ * (see BitManipulationBitmask.md - "Partition Equal Subset Sum - Bitmask DP").
  */
 public class PartitionEqualSubsetSum {
 

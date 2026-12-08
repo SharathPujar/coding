@@ -3,34 +3,30 @@ package com.example.coding.graphs.strongconnectivity.exercises.optional;
 /**
  * Problem: Count Strongly Connected Components
  *
- * <p>Given {@code n} vertices labeled {@code 0} to {@code n - 1} and a list of directed
- * {@code edges} where {@code edges[i] = [u, v]} represents a directed edge from {@code u} to
- * {@code v}, return the number of strongly connected components (SCCs) in the graph. A strongly
+ * Given n vertices labeled 0 to n - 1 and a list of directed
+ * edges where edges[i] = [u, v] represents a directed edge from u to
+ * v, return the number of strongly connected components (SCCs) in the graph. A strongly
  * connected component is a maximal subset of vertices in which every vertex is reachable from
- * every other vertex in the subset.</p>
+ * every other vertex in the subset.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n <= 10^4}</li>
- *   <li>{@code 0 <= edges.length <= 10^5}</li>
- *   <li>{@code 0 <= u, v < n} (self-loops and parallel edges may be present)</li>
- * </ul></p>
+ * Constraints:
+ * - 1 <= n <= 10^4
+ * - 0 <= edges.length <= 10^5
+ * - 0 <= u, v < n (self-loops and parallel edges may be present)
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  n = 5, edges = [[1, 0], [0, 2], [2, 1], [0, 3], [3, 4]]
  * Output: 3  (components: {0, 1, 2}, {3}, {4})
  * Explanation: Vertices 0, 1, and 2 form a cycle (0 -> 2 -> 1 -> 0), while edges
- *              0 -> 3 -> 4 are one-way only, giving 3 SCCs: {0, 1, 2}, {3}, and {4}.
+ * 0 -> 3 -> 4 are one-way only, giving 3 SCCs: {0, 1, 2}, {3}, and {4}.
  *
  * Input:  n = 3, edges = [[0, 1], [1, 2], [2, 0]]
  * Output: 1
  * Explanation: The edges form a single directed cycle 0 -> 1 -> 2 -> 0 visiting all
- *              3 vertices, so every vertex reaches every other and there is 1 SCC.
- * </pre></p>
+ * 3 vertices, so every vertex reaches every other and there is 1 SCC.
  *
- * <p>Technique: Kosaraju's Algorithm — two DFS passes using finishing times and the reversed graph
- * (see StrongConnectivity.md: "Kosaraju's Algorithm" / "Implementation").</p>
+ * Technique: Kosaraju's Algorithm — two DFS passes using finishing times and the reversed graph
+ * (see StrongConnectivity.md: "Kosaraju's Algorithm" / "Implementation").
  */
 public class CountStronglyConnectedComponents {
 

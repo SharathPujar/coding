@@ -7,26 +7,22 @@ import java.util.Objects;
 /**
  * Problem: Reverse Linked List
  *
- * <p>Given the head of a singly linked list, reverse the list in-place, and return the new head.
+ * Given the head of a singly linked list, reverse the list in-place, and return the new head.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes is in the range [0, 5000]</li>
- *   <li>-5000 <= Node.val <= 5000</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes is in the range [0, 5000]
+ * - -5000 <= Node.val <= 5000
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: head = [1, 2, 3, 4, 5]<br>
- *       Output: [5, 4, 3, 2, 1]<br>
- *       Explanation: Reversing each next pointer (null <- 1 <- 2 <- 3 <- 4 <- 5) makes 5 the new head and produces [5, 4, 3, 2, 1].</li>
- *   <li>Input: head = [1, 2]<br>
- *       Output: [2, 1]<br>
- *       Explanation: Redirecting 1.next = null and 2.next = 1 reverses the two-node chain to [2, 1].</li>
- * </ul>
+ * Examples:
+ * - Input: head = [1, 2, 3, 4, 5]
+ * Output: [5, 4, 3, 2, 1]
+ * Explanation: Reversing each next pointer (null <- 1 <- 2 <- 3 <- 4 <- 5) makes 5 the new head and produces [5, 4, 3, 2, 1].
+ * - Input: head = [1, 2]
+ * Output: [2, 1]
+ * Explanation: Redirecting 1.next = null and 2.next = 1 reverses the two-node chain to [2, 1].
  *
- * <p>Technique practised: Reversal Problems — Three-Pointer Iterative Reversal
- * (see {@code LinkedList.md}, section "Patterns > Reversal Problems > Reverse the Entire Linked List").
+ * Technique practised: Reversal Problems — Three-Pointer Iterative Reversal
+ * (see LinkedList.md, section "Patterns > Reversal Problems > Reverse the Entire Linked List").
  */
 public class ReverseLinkedList {
 

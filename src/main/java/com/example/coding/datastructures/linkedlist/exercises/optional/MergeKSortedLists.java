@@ -7,28 +7,24 @@ import java.util.Objects;
 /**
  * Problem: Merge k Sorted Lists
  *
- * <p>You are given an array of {@code k} linked-lists {@code lists}, where each linked-list is
+ * You are given an array of k linked-lists lists, where each linked-list is
  * sorted in ascending order. Merge all the linked-lists into one sorted linked-list and return it.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 <= k <= 10^4</li>
- *   <li>0 <= lists[i].length <= 500</li>
- *   <li>-10^4 <= lists[i][j] <= 10^4</li>
- * </ul>
+ * Constraints:
+ * - 0 <= k <= 10^4
+ * - 0 <= lists[i].length <= 500
+ * - -10^4 <= lists[i][j] <= 10^4
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: lists = [[1, 4, 5], [1, 3, 4], [2, 6]]<br>
- *       Output: [1, 1, 2, 3, 4, 4, 5, 6]<br>
- *       Explanation: Repeatedly pop the smallest active list head: from {1, 1, 2} take 1, then {4, 1, 2} take 1, then {4, 3, 2} take 2, followed by 3, 4, 4, 5, and 6.</li>
- *   <li>Input: lists = []<br>
- *       Output: []<br>
- *       Explanation: With k = 0 input lists, there are no nodes to merge, so the result is empty ([]).</li>
- * </ul>
+ * Examples:
+ * - Input: lists = [[1, 4, 5], [1, 3, 4], [2, 6]]
+ * Output: [1, 1, 2, 3, 4, 4, 5, 6]
+ * Explanation: Repeatedly pop the smallest active list head: from {1, 1, 2} take 1, then {4, 1, 2} take 1, then {4, 3, 2} take 2, followed by 3, 4, 4, 5, and 6.
+ * - Input: lists = []
+ * Output: []
+ * Explanation: With k = 0 input lists, there are no nodes to merge, so the result is empty ([]).
  *
- * <p>Technique practised: Merging and Splitting — Min-Heap (PriorityQueue) Multi-Way Merge
- * (see {@code LinkedList.md}, section "Patterns > Merging and Splitting > Merge k Sorted Linked Lists").
+ * Technique practised: Merging and Splitting — Min-Heap (PriorityQueue) Multi-Way Merge
+ * (see LinkedList.md, section "Patterns > Merging and Splitting > Merge k Sorted Linked Lists").
  */
 public class MergeKSortedLists {
 

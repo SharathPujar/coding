@@ -5,31 +5,27 @@ import java.util.Arrays;
 /**
  * Find First and Last Position of Element in Sorted Array.
  *
- * <p>Given an array of integers {@code nums} sorted in non-decreasing order, find the starting and
- * ending position of a given {@code target} value. If {@code target} is not found in the array,
- * return {@code [-1, -1]}. Your algorithm must run in {@code O(log n)} runtime complexity.
+ * Given an array of integers nums sorted in non-decreasing order, find the starting and
+ * ending position of a given target value. If target is not found in the array,
+ * return [-1, -1]. Your algorithm must run in O(log n) runtime complexity.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= nums.length <= 10^5}</li>
- *   <li>{@code -10^9 <= nums[i], target <= 10^9}</li>
- *   <li>{@code nums} is a non-decreasing array</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 10^5
+ * - -10^9 <= nums[i], target <= 10^9
+ * - nums is a non-decreasing array
  *
- * <p>Examples:
- * <pre>
- *   Input: nums = [5, 7, 7, 8, 8, 10], target = 8
- *   Output: [3, 4]
- *   Explanation: 8 first appears at index 3 (nums[3] = 8) and last appears at index 4 (nums[4] = 8).
+ * Examples:
+ * Input: nums = [5, 7, 7, 8, 8, 10], target = 8
+ * Output: [3, 4]
+ * Explanation: 8 first appears at index 3 (nums[3] = 8) and last appears at index 4 (nums[4] = 8).
  *
- *   Input: nums = [5, 7, 7, 8, 8, 10], target = 6
- *   Output: [-1, -1]
- *   Explanation: 6 does not exist in nums (falls between nums[0] = 5 and nums[1] = 7), so [-1, -1] is returned.
- * </pre>
+ * Input: nums = [5, 7, 7, 8, 8, 10], target = 6
+ * Output: [-1, -1]
+ * Explanation: 6 does not exist in nums (falls between nums[0] = 5 and nums[1] = 7), so [-1, -1] is returned.
  *
- * <p>Technique: Lower Bound and Upper Bound Binary Search on Sorted Arrays
- * (see {@code BinarySearch.md} — section "Binary Search", lower bound {@code arr[mid] >= target}
- * and upper bound {@code arr[mid] > target}).
+ * Technique: Lower Bound and Upper Bound Binary Search on Sorted Arrays
+ * (see BinarySearch.md — section "Binary Search", lower bound arr[mid] >= target
+ * and upper bound arr[mid] > target).
  */
 public class FindFirstAndLastPosition {
 

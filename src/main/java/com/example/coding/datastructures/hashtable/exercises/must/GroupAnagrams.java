@@ -8,18 +8,15 @@ import java.util.List;
 /**
  * Group Anagrams.
  *
- * <p>Given an array of strings {@code strs}, group the anagrams together. You can return the answer
+ * Given an array of strings strs, group the anagrams together. You can return the answer
  * in any order, and the strings within each group can also be in any order.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= strs.length &lt;= 10^4</li>
- *   <li>0 &lt;= strs[i].length &lt;= 100</li>
- *   <li>{@code strs[i]} consists of lowercase English letters.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= strs.length <= 10^4
+ * - 0 <= strs[i].length <= 100
+ * - strs[i] consists of lowercase English letters.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: strs = ["eat", "tea", "tan", "ate", "nat", "bat"]
  * Output: [["bat"], ["nat", "tan"], ["ate", "eat", "tea"]]
  * Explanation: Grouping by sorted letters gives "abt" -> ["bat"], "ant" -> ["nat", "tan"],
@@ -28,9 +25,8 @@ import java.util.List;
  * Input: strs = [""]
  * Output: [[""]]
  * Explanation: The single empty string "" forms one group containing itself.
- * </pre>
  *
- * <p>Technique: 4. Grouping Pattern (HashTable.md).
+ * Technique: 4. Grouping Pattern (HashTable.md).
  */
 public class GroupAnagrams {
 

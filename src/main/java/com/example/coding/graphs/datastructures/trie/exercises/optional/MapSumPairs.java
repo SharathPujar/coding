@@ -6,32 +6,26 @@ import java.util.Objects;
 /**
  * Map Sum Pairs.
  *
- * <p>Design a prefix-indexed key-value store supporting two operations:
- * <ul>
- *   <li>{@code "insert"}: Inserts the pair {@code (keys[i], values[i])}. If {@code keys[i]}
- *       already existed, its value is overwritten by {@code values[i]}.</li>
- *   <li>{@code "sum"}: Computes the sum of all stored values whose keys start with the prefix
- *       {@code keys[i]}.</li>
- * </ul>
- * Collect and return the integer results of all {@code "sum"} operations in order.
+ * Design a prefix-indexed key-value store supporting two operations:
+ * - "insert": Inserts the pair (keys[i], values[i]). If keys[i]
+ * already existed, its value is overwritten by values[i].
+ * - "sum": Computes the sum of all stored values whose keys start with the prefix
+ * keys[i].
+ * Collect and return the integer results of all "sum" operations in order.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code operations.length == keys.length == values.length}</li>
- *   <li>Keys and prefixes consist of lowercase English letters (and may be empty).</li>
- * </ul>
+ * Constraints:
+ * - operations.length == keys.length == values.length
+ * - Keys and prefixes consist of lowercase English letters (and may be empty).
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * operations = ["insert", "sum", "insert", "sum"]
  * keys       = ["apple",  "ap",  "app",    "ap"]
  * values     = [3,        0,     2,        0]
  * Output: [3, 5]
  * Explanation: insert("apple", 3) stores 3, so sum("ap") returns 3. Next, insert("app", 2) adds
- *   another key under prefix "ap", so sum("ap") returns 3 + 2 = 5.
- * </pre>
+ * another key under prefix "ap", so sum("ap") returns 3 + 2 = 5.
  *
- * <p>Technique: Prefix-Indexed Trie with Aggregated Node Weights (Trie.md - Usages: Search Engine Indexing).
+ * Technique: Prefix-Indexed Trie with Aggregated Node Weights (Trie.md - Usages: Search Engine Indexing).
  */
 public class MapSumPairs {
 

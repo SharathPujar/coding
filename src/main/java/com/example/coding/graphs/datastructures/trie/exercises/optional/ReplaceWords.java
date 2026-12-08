@@ -6,35 +6,31 @@ import java.util.Objects;
 /**
  * Replace Words.
  *
- * <p>In English, we have a concept called {@code root}, which can be followed by some other
- * word to form a longer word (a {@code derivative}). Given a {@code dictionary} consisting of
- * many roots and a {@code sentence} consisting of space-separated words, replace all
+ * In English, we have a concept called root, which can be followed by some other
+ * word to form a longer word (a derivative). Given a dictionary consisting of
+ * many roots and a sentence consisting of space-separated words, replace all
  * derivatives in the sentence with the root forming it. If a derivative can be replaced by
  * more than one root, replace it with the root that has the shortest length.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= dictionary.size() <= 1000}</li>
- *   <li>{@code sentence} words are separated by a single space with no leading/trailing spaces.</li>
- *   <li>All words consist of lowercase English letters.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= dictionary.size() <= 1000
+ * - sentence words are separated by a single space with no leading/trailing spaces.
+ * - All words consist of lowercase English letters.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * dictionary = ["cat", "bat", "rat"]
  * sentence   = "the cattle was rattled by the battery"
  * Output: "the cat was rat by the bat"
  * Explanation: "cattle" -> "cat", "rattled" -> "rat", and "battery" -> "bat";
- *   "the", "was", and "by" have no matching root in dictionary and remain unchanged.
+ * "the", "was", and "by" have no matching root in dictionary and remain unchanged.
  *
  * dictionary = ["a", "b", "c"]
  * sentence   = "aadsfasf absbs bbab cadsfafs"
  * Output: "a a b c"
  * Explanation: "aadsfasf" and "absbs" start with root "a", "bbab" starts with "b",
- *   and "cadsfafs" starts with "c", so each word is replaced by its 1-letter root.
- * </pre>
+ * and "cadsfafs" starts with "c", so each word is replaced by its 1-letter root.
  *
- * <p>Technique: Dictionary Root Lookup Stopping at First Word-End Node (Trie.md - Usages: Spell Checkers).
+ * Technique: Dictionary Root Lookup Stopping at First Word-End Node (Trie.md - Usages: Spell Checkers).
  */
 public class ReplaceWords {
 

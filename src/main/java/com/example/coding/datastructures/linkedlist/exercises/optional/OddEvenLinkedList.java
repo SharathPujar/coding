@@ -7,29 +7,25 @@ import java.util.Objects;
 /**
  * Problem: Odd Even Linked List
  *
- * <p>Given the head of a singly linked list, group all the nodes with odd 1-based indices together
+ * Given the head of a singly linked list, group all the nodes with odd 1-based indices together
  * followed by the nodes with even indices, and return the reordered list. The relative order inside
  * both the odd and even groups should remain as it was in the input. Solve in O(1) extra space and
  * O(n) time complexity.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes is in the range [0, 10^4]</li>
- *   <li>-10^6 <= Node.val <= 10^6</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes is in the range [0, 10^4]
+ * - -10^6 <= Node.val <= 10^6
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: head = [1, 2, 3, 4, 5]<br>
- *       Output: [1, 3, 5, 2, 4]<br>
- *       Explanation: Odd 1-based positions (1, 3, 5) form [1, 3, 5] and even positions (2, 4) form [2, 4]; connecting odd tail (5) to even head (2) gives [1, 3, 5, 2, 4].</li>
- *   <li>Input: head = [2, 1, 3, 5, 6, 4, 7]<br>
- *       Output: [2, 3, 6, 7, 1, 5, 4]<br>
- *       Explanation: Odd positions (1, 3, 5, 7) collect [2, 3, 6, 7] and even positions (2, 4, 6) collect [1, 5, 4]; linking 7 to 1 produces [2, 3, 6, 7, 1, 5, 4].</li>
- * </ul>
+ * Examples:
+ * - Input: head = [1, 2, 3, 4, 5]
+ * Output: [1, 3, 5, 2, 4]
+ * Explanation: Odd 1-based positions (1, 3, 5) form [1, 3, 5] and even positions (2, 4) form [2, 4]; connecting odd tail (5) to even head (2) gives [1, 3, 5, 2, 4].
+ * - Input: head = [2, 1, 3, 5, 6, 4, 7]
+ * Output: [2, 3, 6, 7, 1, 5, 4]
+ * Explanation: Odd positions (1, 3, 5, 7) collect [2, 3, 6, 7] and even positions (2, 4, 6) collect [1, 5, 4]; linking 7 to 1 produces [2, 3, 6, 7, 1, 5, 4].
  *
- * <p>Technique practised: Reordering Linked Lists — Dual-Chain Partitioning (Odd/Even Pointers)
- * (see {@code LinkedList.md}, section "Patterns > Reordering Linked Lists > Odd-Even Linked List").
+ * Technique practised: Reordering Linked Lists — Dual-Chain Partitioning (Odd/Even Pointers)
+ * (see LinkedList.md, section "Patterns > Reordering Linked Lists > Odd-Even Linked List").
  */
 public class OddEvenLinkedList {
 

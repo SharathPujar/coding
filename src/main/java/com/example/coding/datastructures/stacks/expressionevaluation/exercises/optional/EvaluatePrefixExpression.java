@@ -5,32 +5,28 @@ import java.util.*;
 /**
  * Evaluate a Prefix Expression.
  *
- * <p>Given a valid space-separated prefix (Polish notation) arithmetic expression string
- * containing integers (possibly negative) and binary operators {@code "+"}, {@code "-"},
- * {@code "*"}, {@code "/"}, evaluate the expression and return its integer result.
+ * Given a valid space-separated prefix (Polish notation) arithmetic expression string
+ * containing integers (possibly negative) and binary operators "+", "-",
+ * "*", "/", evaluate the expression and return its integer result.
  * Division between two integers truncates toward zero.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= expression.length() <= 10^4}</li>
- *   <li>Tokens are separated by single spaces.</li>
- *   <li>The expression is always valid and division by zero never occurs.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= expression.length() <= 10^4
+ * - Tokens are separated by single spaces.
+ * - The expression is always valid and division by zero never occurs.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  "+ 3 * 5 2"
  * Output: 13
  * Explanation: Scanning right-to-left pushes 2, 5; '*' pops 5 and 2 to push
- *              5 * 2 = 10; then '+' pops 3 and 10 to produce 3 + 10 = 13.
+ * 5 * 2 = 10; then '+' pops 3 and 10 to produce 3 + 10 = 13.
  *
  * Input:  "- - 10 3 2"
  * Output: 5
  * Explanation: Right-to-left pushes 2, 3, 10; inner '-' pops 10 then 3
- *              (10 - 3 = 7), and outer '-' pops 7 then 2 (7 - 2 = 5).
- * </pre>
+ * (10 - 3 = 7), and outer '-' pops 7 then 2 (7 - 2 = 5).
  *
- * <p>Technique: Right-to-left traversal with an operand stack
+ * Technique: Right-to-left traversal with an operand stack
  * (see ExpressionEvaluation.md: "Intermediate Expression Evaluation — Evaluate a Prefix Expression").
  */
 public class EvaluatePrefixExpression {

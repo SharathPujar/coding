@@ -5,36 +5,31 @@ import java.util.Arrays;
 /**
  * Activity Selection (N Meetings in One Room).
  *
- * <p>Given {@code n} activities with start times {@code start[i]} and end times {@code end[i]},
+ * Given n activities with start times start[i] and end times end[i],
  * find the maximum number of non-overlapping activities that can be performed by a single person
- * (or in a single meeting room). Two activities {@code i} and {@code j} do not overlap if
- * {@code start[j] >= end[i]} (when {@code i} finishes before or at the start of {@code j}).
+ * (or in a single meeting room). Two activities i and j do not overlap if
+ * start[j] >= end[i] (when i finishes before or at the start of j).
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= start.length == end.length <= 10^5}</li>
- *   <li>{@code 0 <= start[i] < end[i] <= 10^9}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= start.length == end.length <= 10^5
+ * - 0 <= start[i] < end[i] <= 10^9
  *
- * <p>Examples:
- * <ul>
- *   <li>
- *       Input: {@code start = [1, 3, 0, 5, 8, 5]}, {@code end = [2, 4, 6, 7, 9, 9]}<br>
- *       Output: {@code 4}<br>
- *       Explanation: Sort by end time: {@code [1,2], [3,4], [0,6], [5,7], [8,9], [5,9]}. Pick
- *       {@code [1,2]} (end=2), pick {@code [3,4]} (3 &gt;= 2, end=4), skip {@code [0,6]} (0 &lt; 4),
- *       pick {@code [5,7]} (5 &gt;= 4, end=7), pick {@code [8,9]} (8 &gt;= 7, end=9), skip {@code [5,9]}.
- *   </li>
- *   <li>
- *       Input: {@code start = [10, 12, 20]}, {@code end = [20, 25, 30]}<br>
- *       Output: {@code 2}<br>
- *       Explanation: Already sorted by end time: {@code [10,20], [12,25], [20,30]}. Pick
- *       {@code [10,20]} (end=20), skip {@code [12,25]} (12 &lt; 20), and pick {@code [20,30]}
- *       (20 &gt;= 20, touching endpoints do not overlap).
- *   </li>
- * </ul>
+ * Examples:
+ * -
+ * Input: start = [1, 3, 0, 5, 8, 5], end = [2, 4, 6, 7, 9, 9]
+ * Output: 4
+ * Explanation: Sort by end time: [1,2], [3,4], [0,6], [5,7], [8,9], [5,9]. Pick
+ * [1,2] (end=2), pick [3,4] (3 >= 2, end=4), skip [0,6] (0 < 4),
+ * pick [5,7] (5 >= 4, end=7), pick [8,9] (8 >= 7, end=9), skip [5,9].
  *
- * <p>Technique: Greedy Sorting by Finish Time — "1. Selection &amp; Scheduling Problems" in
+ * -
+ * Input: start = [10, 12, 20], end = [20, 25, 30]
+ * Output: 2
+ * Explanation: Already sorted by end time: [10,20], [12,25], [20,30]. Pick
+ * [10,20] (end=20), skip [12,25] (12 < 20), and pick [20,30]
+ * (20 >= 20, touching endpoints do not overlap).
+ *
+ * Technique: Greedy Sorting by Finish Time — "1. Selection & Scheduling Problems" in
  * GreedyAlgorithms.md.
  */
 public class ActivitySelection {

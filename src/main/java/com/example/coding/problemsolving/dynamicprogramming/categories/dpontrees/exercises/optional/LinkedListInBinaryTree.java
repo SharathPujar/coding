@@ -6,21 +6,17 @@ import java.util.Queue;
 /**
  * Linked List in Binary Tree (LeetCode 1367).
  *
- * <p>Given a binary tree {@code root} and a linked list with {@code head} as the first node,
- * return {@code true} if all the elements in the linked list starting from {@code head}
- * correspond to some downward path connected in the binary tree, and {@code false} otherwise.
- * A downward path means a path that starts at some node and goes downwards (parent to child).</p>
+ * Given a binary tree root and a linked list with head as the first node,
+ * return true if all the elements in the linked list starting from head
+ * correspond to some downward path connected in the binary tree, and false otherwise.
+ * A downward path means a path that starts at some node and goes downwards (parent to child).
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes in the tree is in the range [0, 2500].</li>
- *   <li>Number of nodes in the list is in the range [1, 100].</li>
- *   <li>1 &lt;= Node.val &lt;= 100</li>
- * </ul>
- * </p>
+ * Constraints:
+ * - Number of nodes in the tree is in the range [0, 2500].
+ * - Number of nodes in the list is in the range [1, 100].
+ * - 1 <= Node.val <= 100
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  head = [4, 2, 8], root = [1, 4, 4, null, 2, 2, null, 1, null, 6, 8, null, null, null, null, 1, 3]
  * Output: true
  * Explanation: Starting at root.right (4), the downward path 4 -> 2 (left) -> 8 (right) matches [4, 2, 8].
@@ -28,11 +24,9 @@ import java.util.Queue;
  * Input:  head = [1, 4, 2, 6, 8], root = [1, 4, 4, null, 2, 2, null, 1, null, 6, 8, null, null, null, null, 1, 3]
  * Output: false
  * Explanation: On the right branch (1 -> 4 -> 2), nodes 6 and 8 are sibling children of 2, so no single downward path visits both 6 and 8.
- * </pre>
- * </p>
  *
- * <p>Technique: Pattern 7 - Extra dimension in the state (count or position)
- * (see {@code DPOnTrees.md}, section "Pattern 7: Extra dimension in the state (count or position)").</p>
+ * Technique: Pattern 7 - Extra dimension in the state (count or position)
+ * (see DPOnTrees.md, section "Pattern 7: Extra dimension in the state (count or position)").
  */
 public class LinkedListInBinaryTree {
 

@@ -5,32 +5,28 @@ import java.util.Arrays;
 /**
  * Count of Smaller Numbers After Self
  *
- * <p>Given an integer array {@code nums}, return an integer array {@code counts} where
- * {@code counts[i]} is the number of smaller elements to the right of {@code nums[i]}
- * (i.e., indices {@code j > i} with {@code nums[j] < nums[i]}).
+ * Given an integer array nums, return an integer array counts where
+ * counts[i] is the number of smaller elements to the right of nums[i]
+ * (i.e., indices j > i with nums[j] < nums[i]).
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= nums.length <= 10^5}</li>
- *   <li>{@code -10^4 <= nums[i] <= 10^4}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 10^5
+ * - -10^4 <= nums[i] <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  nums = [5, 2, 6, 1]
  * Output: [2, 1, 1, 0]
  * Explanation: To the right of 5 (idx 0) are 2 and 1 (2 smaller); to the right of 2 (idx 1) is 1 (1 smaller);
- *              to the right of 6 (idx 2) is 1 (1 smaller); 1 (idx 3) has no elements to its right (0 smaller).
+ * to the right of 6 (idx 2) is 1 (1 smaller); 1 (idx 3) has no elements to its right (0 smaller).
  *
  * Input:  nums = [2, 0, 1, 2, 0]
  * Output: [3, 0, 1, 1, 0]
  * Explanation: To the right of idx 0 (2) are [0, 1, 0] (3 smaller, equal 2 excluded); idx 1 (0) has none (0);
- *              idx 2 (1) has [0] (1); idx 3 (2) has [0] (1); idx 4 (0) has no elements to its right (0).
- * </pre>
+ * idx 2 (1) has [0] (1); idx 3 (2) has [0] (1); idx 4 (0) has no elements to its right (0).
  *
- * <p>Technique practised: Segment Tree — Process range query and Updating a Value on a
+ * Technique practised: Segment Tree — Process range query and Updating a Value on a
  * coordinate-compressed frequency tree (traverse right-to-left, query prefix sum
- * {@code [0, rank - 1]}, then point-update {@code rank} by {@code +1}; see {@code SegmentTree.md},
+ * [0, rank - 1], then point-update rank by +1; see SegmentTree.md,
  * sections "2. Process range query" and "3. Updating a Value").
  */
 public class CountOfSmallerNumbersAfterSelf {

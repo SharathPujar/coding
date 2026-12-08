@@ -5,41 +5,37 @@ import java.util.Arrays;
 /**
  * Square Matrix Multiplication (Divide and Conquer / Strassen's Algorithm).
  *
- * <p>Given two {@code n x n} integer matrices {@code a} and {@code b}, compute and
- * return their matrix product {@code c = a * b}. Implement using recursive submatrix
- * decomposition (standard 8-product D&amp;C or Strassen's 7-product algorithm, padding
- * to the next power of two when {@code n} is not a power of two).
+ * Given two n x n integer matrices a and b, compute and
+ * return their matrix product c = a * b. Implement using recursive submatrix
+ * decomposition (standard 8-product D&C or Strassen's 7-product algorithm, padding
+ * to the next power of two when n is not a power of two).
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code a} and {@code b} are both {@code n x n} matrices ({@code 0 <= n <= 256})</li>
- * </ul>
+ * Constraints:
+ * - a and b are both n x n matrices (0 <= n <= 256)
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: {@code a = [[1, 2], [3, 4]]}, {@code b = [[5, 6], [7, 8]]}<br>
- *       Output: {@code [[19, 22], [43, 50]]}<br>
- *       Explanation: Row-by-column dot products give {@code c[0][0] = 1*5 + 2*7 = 19},
- *       {@code c[0][1] = 1*6 + 2*8 = 22}, {@code c[1][0] = 3*5 + 4*7 = 43}, and
- *       {@code c[1][1] = 3*6 + 4*8 = 50}.</li>
- *   <li>Input: {@code a = [[3]]}, {@code b = [[-4]]}<br>
- *       Output: {@code [[-12]]}<br>
- *       Explanation: Base case of {@code 1 x 1} matrices multiplies the single entries directly:
- *       {@code c[0][0] = 3 * (-4) = -12}.</li>
- * </ul>
+ * Examples:
+ * - Input: a = [[1, 2], [3, 4]], b = [[5, 6], [7, 8]]
+ * Output: [[19, 22], [43, 50]]
+ * Explanation: Row-by-column dot products give c[0][0] = 1*5 + 2*7 = 19,
+ * c[0][1] = 1*6 + 2*8 = 22, c[1][0] = 3*5 + 4*7 = 43, and
+ * c[1][1] = 3*6 + 4*8 = 50.
+ * - Input: a = [[3]], b = [[-4]]
+ * Output: [[-12]]
+ * Explanation: Base case of 1 x 1 matrices multiplies the single entries directly:
+ * c[0][0] = 3 * (-4) = -12.
  *
- * <p>Technique practised: Strassen's Matrix Multiplication — recursively split matrices
+ * Technique practised: Strassen's Matrix Multiplication — recursively split matrices
  * into quadrant submatrices, compute submatrix products, and combine quadrants
- * (see {@code DivideAndConquer.md}, section "Classic Problems -> 4. Strassen's Matrix Multiplication").
+ * (see DivideAndConquer.md, section "Classic Problems -> 4. Strassen's Matrix Multiplication").
  */
 public class MatrixMultiplication {
 
     /**
-     * Multiplies two {@code n x n} square matrices {@code a} and {@code b}.
+     * Multiplies two n x n square matrices a and b.
      *
-     * @param a first {@code n x n} matrix
-     * @param b second {@code n x n} matrix
-     * @return product matrix {@code a * b}
+     * @param a first n x n matrix
+     * @param b second n x n matrix
+     * @return product matrix a * b
      */
     public static int[][] multiply(int[][] a, int[][] b) {
         // TODO: implement recursive divide-and-conquer / Strassen's matrix multiplication

@@ -3,43 +3,39 @@ package com.example.coding.graphs.spanningtrees.exercises.optional;
 /**
  * Minimum Spanning Tree Cost (Adjacency List / Prim's Algorithm).
  *
- * <p>Given an undirected weighted graph with {@code n} vertices labeled {@code 0} to {@code n - 1}
- * and a list of weighted edges {@code edges}, where {@code edges[i] = [u, v, w]} represents an
- * undirected edge between {@code u} and {@code v} of weight {@code w}, return the total weight of a
+ * Given an undirected weighted graph with n vertices labeled 0 to n - 1
+ * and a list of weighted edges edges, where edges[i] = [u, v, w] represents an
+ * undirected edge between u and v of weight w, return the total weight of a
  * Minimum Spanning Tree (MST) of the graph. If the graph is not connected and no spanning tree
- * exists, return {@code -1}.
+ * exists, return -1.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n <= 10^4}</li>
- *   <li>{@code 0 <= edges.length <= 10^5}</li>
- *   <li>{@code 0 <= u, v < n}, {@code 0 <= w <= 10^4}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 10^4
+ * - 0 <= edges.length <= 10^5
+ * - 0 <= u, v < n, 0 <= w <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 4, edges = [[0,1,10],[0,2,6],[0,3,5],[1,3,15],[2,3,4]]
  * Output: 19
  * Explanation: Pick (2,3) weight 4 and (0,3) weight 5 to connect {0,2,3} (skipping (0,2)
- *              weight 6), then (0,1) weight 10 over (1,3) weight 15; total = 4 + 5 + 10 = 19.
+ * weight 6), then (0,1) weight 10 over (1,3) weight 15; total = 4 + 5 + 10 = 19.
  *
  * Input: n = 3, edges = [[0,1,5],[1,2,3],[0,2,1]]
  * Output: 4
  * Explanation: Pick the two cheapest edges (0,2) weight 1 and (1,2) weight 3 to span vertices
- *              {0,1,2} (skipping (0,1) weight 5), giving total weight 1 + 3 = 4.
- * </pre>
+ * {0,1,2} (skipping (0,1) weight 5), giving total weight 1 + 3 = 4.
  *
- * <p>Technique: Prim's Algorithm using adjacency lists, {@code weight[]}, {@code visited[]}, and a
- * min-heap {@code PriorityQueue} (see {@code SpanningTrees.md} -> "Prim’s Algorithm").
+ * Technique: Prim's Algorithm using adjacency lists, weight[], visited[], and a
+ * min-heap PriorityQueue (see SpanningTrees.md -> "Prim’s Algorithm").
  */
 public class MinimumSpanningTreeCost {
 
     /**
-     * Computes the total weight of the Minimum Spanning Tree, or {@code -1} if disconnected.
+     * Computes the total weight of the Minimum Spanning Tree, or -1 if disconnected.
      *
-     * @param n number of vertices {@code 0..n-1}
-     * @param edges undirected weighted edges {@code [u, v, w]}
-     * @return total weight of the MST, or {@code -1} if the graph is not connected
+     * @param n number of vertices 0..n-1
+     * @param edges undirected weighted edges [u, v, w]
+     * @return total weight of the MST, or -1 if the graph is not connected
      */
     public static int spanningTreeCost(int n, int[][] edges) {
         // TODO: Build adjacency list and implement Prim's algorithm with a PriorityQueue.

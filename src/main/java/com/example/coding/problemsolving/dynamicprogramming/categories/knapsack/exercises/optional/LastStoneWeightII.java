@@ -5,23 +5,20 @@ import java.util.Arrays;
 /**
  * Last Stone Weight II
  *
- * <p>You are given an array of integers {@code stones} where {@code stones[i]} is the weight of
- * the {@code i}-th stone. On each turn, you choose any two stones and smash them together: if
- * they have weights {@code x <= y}, both are destroyed if {@code x == y}, or they leave a stone
- * of weight {@code y - x}. Return the smallest possible weight of the left stone (or {@code 0}
+ * You are given an array of integers stones where stones[i] is the weight of
+ * the i-th stone. On each turn, you choose any two stones and smash them together: if
+ * they have weights x <= y, both are destroyed if x == y, or they leave a stone
+ * of weight y - x. Return the smallest possible weight of the left stone (or 0
  * if no stones remain).
  *
- * <p>Hint: Smashing stones corresponds to partitioning them into two subsets with sums as close
- * to {@code totalSum / 2} as possible, returning {@code totalSum - 2 * bestSubsetSum}.
+ * Hint: Smashing stones corresponds to partitioning them into two subsets with sums as close
+ * to totalSum / 2 as possible, returning totalSum - 2 * bestSubsetSum.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= stones.length <= 30}</li>
- *   <li>{@code 1 <= stones[i] <= 100}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= stones.length <= 30
+ * - 1 <= stones[i] <= 100
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: stones = [2, 7, 4, 1, 8, 1]
  * Output: 1
  * Explanation: Total sum is 23; partitioning into [7, 4] (sum 11) and [2, 1, 8, 1] (sum 12) gives minimum difference 12 - 11 = 1.
@@ -29,10 +26,9 @@ import java.util.Arrays;
  * Input: stones = [31, 26, 33, 21, 40]
  * Output: 5
  * Explanation: Total sum is 151; the closest subset sum <= 75 is 73 ([33, 40]), leaving [31, 26, 21] (sum 78) and difference 78 - 73 = 5.
- * </pre>
  *
- * <p>Technique: Partition Equal Subset Sum / Minimum Subset Sum Difference (see
- * {@code Knapsack.md} section "Partition Equal Subset Sum").
+ * Technique: Partition Equal Subset Sum / Minimum Subset Sum Difference (see
+ * Knapsack.md section "Partition Equal Subset Sum").
  */
 public class LastStoneWeightII {
 

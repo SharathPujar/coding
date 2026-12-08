@@ -3,39 +3,35 @@ package com.example.coding.graphs.flowsandcuts.exercises.optional;
 /**
  * Problem: Project Selection Maximum Profit
  *
- * <p>You are given {@code n} candidate projects labeled {@code 0} to {@code n - 1}. Each project
- * {@code i} has an integer profit {@code profits[i]}, which may be positive (net revenue) or
- * negative (net cost). You are also given prerequisite pairs {@code dependencies[k] = [a, b]},
- * meaning that if you select project {@code a}, you must also select project {@code b}.
+ * You are given n candidate projects labeled 0 to n - 1. Each project
+ * i has an integer profit profits[i], which may be positive (net revenue) or
+ * negative (net cost). You are also given prerequisite pairs dependencies[k] = [a, b],
+ * meaning that if you select project a, you must also select project b.
  *
- * <p>Choose a valid subset of projects (possibly empty, which yields profit {@code 0}) to
+ * Choose a valid subset of projects (possibly empty, which yields profit 0) to
  * maximize the sum of profits of the selected projects.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= n <= 200}</li>
- *   <li>{@code -10^4 <= profits[i] <= 10^4}</li>
- *   <li>{@code 0 <= a, b < n}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= n <= 200
+ * - -10^4 <= profits[i] <= 10^4
+ * - 0 <= a, b < n
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Example 1:
- *   profits = [10, -4, -3]
- *   dependencies = [[0, 1], [0, 2]]
- *   Output: 3
- *   Explanation: Selecting project 0 (+10) requires selecting both prerequisites 1 (-4) and
- *     2 (-3); picking {0, 1, 2} yields 10 - 4 - 3 = 3, beating the empty set (0).
+ * profits = [10, -4, -3]
+ * dependencies = [[0, 1], [0, 2]]
+ * Output: 3
+ * Explanation: Selecting project 0 (+10) requires selecting both prerequisites 1 (-4) and
+ * 2 (-3); picking {0, 1, 2} yields 10 - 4 - 3 = 3, beating the empty set (0).
  *
  * Example 2:
- *   profits = [5, -8, 2]
- *   dependencies = [[0, 1], [2, 1]]
- *   Output: 0
- *   Explanation: Both project 0 (+5) and project 2 (+2) require project 1 (-8), so any non-empty
- *     valid subset loses money ({0, 1}: -3; {2, 1}: -6; {0, 1, 2}: 5 - 8 + 2 = -1). Choosing {} gives 0.
- * </pre>
+ * profits = [5, -8, 2]
+ * dependencies = [[0, 1], [2, 1]]
+ * Output: 0
+ * Explanation: Both project 0 (+5) and project 2 (+2) require project 1 (-8), so any non-empty
+ * valid subset loses money ({0, 1}: -3; {2, 1}: -6; {0, 1, 2}: 5 - 8 + 2 = -1). Choosing {} gives 0.
  *
- * <p>Technique: Minimum Cut reduction (s-t cut closure problem: connect source to profitable
+ * Technique: Minimum Cut reduction (s-t cut closure problem: connect source to profitable
  * projects, costly projects to sink, and dependencies with infinite capacity)
  * (FlowsAndCuts.md: "Minimum Cut", "Ford-Fulkerson Algorithm").
  */

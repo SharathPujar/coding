@@ -5,20 +5,17 @@ import java.util.Arrays;
 /**
  * Satisfiability of Equality Equations.
  *
- * <p>Problem: You are given an array of strings {@code equations} that represent relationships
- * between variables where each string {@code equations[i]} has length 4 and takes one of two forms:
- * {@code "xi==yi"} or {@code "xi!=yi"}, where {@code xi} and {@code yi} are lowercase English letters.
- * Return {@code true} if it is possible to assign integers to variable names so as to satisfy all
- * the given equations, or {@code false} otherwise.
+ * Problem: You are given an array of strings equations that represent relationships
+ * between variables where each string equations[i] has length 4 and takes one of two forms:
+ * "xi==yi" or "xi!=yi", where xi and yi are lowercase English letters.
+ * Return true if it is possible to assign integers to variable names so as to satisfy all
+ * the given equations, or false otherwise.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= equations.length <= 500}</li>
- *   <li>{@code equations[i].length == 4}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= equations.length <= 500
+ * - equations[i].length == 4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: equations = ["a==b","b!=a"]
  * Output: false
  * Explanation: "a==b" places a and b in the same equivalence class, which directly contradicts "b!=a".
@@ -27,9 +24,8 @@ import java.util.Arrays;
  * Output: true
  * Explanation: Both equations merge a and b into one class {a,b}, and there are no "!=" constraints
  * to contradict it.
- * </pre>
  *
- * <p>Technique: Usages &gt; Checking Equivalence Relations.
+ * Technique: Usages > Checking Equivalence Relations.
  */
 public class SatisfiabilityOfEqualityEquations {
 
@@ -37,7 +33,7 @@ public class SatisfiabilityOfEqualityEquations {
      * Determines whether all equality and inequality equations can be simultaneously satisfied.
      *
      * @param equations array of 4-character equations
-     * @return {@code true} if satisfiable; {@code false} on contradiction
+     * @return true if satisfiable; false on contradiction
      */
     public static boolean equationsPossible(String[] equations) {
         // TODO: First union all '==' variable pairs, then verify no '!=' pair shares a representative.

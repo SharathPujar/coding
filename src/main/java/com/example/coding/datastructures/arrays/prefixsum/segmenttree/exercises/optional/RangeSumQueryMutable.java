@@ -5,37 +5,31 @@ import java.util.Arrays;
 /**
  * Range Sum Query - Mutable
  *
- * <p>Given an integer array {@code nums} and a sequence of {@code operations}, process each
+ * Given an integer array nums and a sequence of operations, process each
  * operation in order:
- * <ul>
- *   <li>{@code {0, index, val}}: update {@code nums[index]} to {@code val}.</li>
- *   <li>{@code {1, left, right}}: compute the sum of elements {@code nums[left..right]} inclusive.</li>
- * </ul>
- * Return an array containing the results of all type-{@code 1} query operations in order.
+ * - {0, index, val}: update nums[index] to val.
+ * - {1, left, right}: compute the sum of elements nums[left..right] inclusive.
+ * Return an array containing the results of all type-1 query operations in order.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= nums.length <= 3 * 10^4}</li>
- *   <li>{@code -100 <= nums[i], val <= 100}</li>
- *   <li>{@code 0 <= index < nums.length}</li>
- *   <li>{@code 0 <= left <= right < nums.length}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 3 * 10^4
+ * - -100 <= nums[i], val <= 100
+ * - 0 <= index < nums.length
+ * - 0 <= left <= right < nums.length
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  nums = [1, 3, 5], operations = [[1, 0, 2], [0, 1, 2], [1, 0, 2]]
  * Output: [9, 8]
  * Explanation: Query [0..2] -> 1 + 3 + 5 = 9; updating nums[1] to 2 gives [1, 2, 5];
- *              query [0..2] -> 1 + 2 + 5 = 8.
+ * query [0..2] -> 1 + 2 + 5 = 8.
  *
  * Input:  nums = [-2, 0, 3, -5, 2, -1], operations = [[1, 0, 2], [1, 2, 5], [0, 3, 5], [1, 2, 5]]
  * Output: [1, -1, 9]
  * Explanation: Query [0..2] -> -2 + 0 + 3 = 1; query [2..5] -> 3 + (-5) + 2 + (-1) = -1;
- *              updating nums[3] to 5 makes nums[2..5] = [3, 5, 2, -1], so query [2..5] -> 9.
- * </pre>
+ * updating nums[3] to 5 makes nums[2..5] = [3, 5, 2, -1], so query [2..5] -> 9.
  *
- * <p>Technique practised: Segment Tree — Implementation (Sum): Build tree, Process range query,
- * and Updating a Value (see {@code SegmentTree.md}, section "Implementation (Sum)").
+ * Technique practised: Segment Tree — Implementation (Sum): Build tree, Process range query,
+ * and Updating a Value (see SegmentTree.md, section "Implementation (Sum)").
  */
 public class RangeSumQueryMutable {
 

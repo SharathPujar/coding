@@ -7,29 +7,25 @@ import java.util.Objects;
 /**
  * Problem: Reorder List
  *
- * <p>You are given the head of a singly linked list {@code L0 -> L1 -> ... -> Ln-1 -> Ln}.
+ * You are given the head of a singly linked list L0 -> L1 -> ... -> Ln-1 -> Ln.
  * Reorder the list in-place to follow the form:
- * {@code L0 -> Ln -> L1 -> Ln-1 -> L2 -> Ln-2 -> ...}.
+ * L0 -> Ln -> L1 -> Ln-1 -> L2 -> Ln-2 -> ....
  * You may not modify the values in the list's nodes; only nodes themselves may be changed.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes is in the range [1, 5 * 10^4]</li>
- *   <li>1 <= Node.val <= 1000</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes is in the range [1, 5 * 10^4]
+ * - 1 <= Node.val <= 1000
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: head = [1, 2, 3, 4]<br>
- *       Output: [1, 4, 2, 3]<br>
- *       Explanation: Split into [1, 2] and [3, 4], reverse the second half to [4, 3], and interleave alternately (1 -> 4 -> 2 -> 3).</li>
- *   <li>Input: head = [1, 2, 3, 4, 5]<br>
- *       Output: [1, 5, 2, 4, 3]<br>
- *       Explanation: Split at middle node 3 into [1, 2, 3] and [4, 5], reverse the second half to [5, 4], and interleave (1 -> 5 -> 2 -> 4 -> 3).</li>
- * </ul>
+ * Examples:
+ * - Input: head = [1, 2, 3, 4]
+ * Output: [1, 4, 2, 3]
+ * Explanation: Split into [1, 2] and [3, 4], reverse the second half to [4, 3], and interleave alternately (1 -> 4 -> 2 -> 3).
+ * - Input: head = [1, 2, 3, 4, 5]
+ * Output: [1, 5, 2, 4, 3]
+ * Explanation: Split at middle node 3 into [1, 2, 3] and [4, 5], reverse the second half to [5, 4], and interleave (1 -> 5 -> 2 -> 4 -> 3).
  *
- * <p>Technique practised: Reordering Linked Lists — Find Middle + Reverse Second Half + Alternating Merge
- * (see {@code LinkedList.md}, section "Patterns > Reordering Linked Lists > Reorder List").
+ * Technique practised: Reordering Linked Lists — Find Middle + Reverse Second Half + Alternating Merge
+ * (see LinkedList.md, section "Patterns > Reordering Linked Lists > Reorder List").
  */
 public class ReorderList {
 

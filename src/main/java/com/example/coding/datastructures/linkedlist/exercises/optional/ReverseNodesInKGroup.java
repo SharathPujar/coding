@@ -7,30 +7,26 @@ import java.util.Objects;
 /**
  * Problem: Reverse Nodes in k-Group
  *
- * <p>Given the head of a linked list, reverse the nodes of the list {@code k} at a time,
- * and return the modified list. {@code k} is a positive integer and is less than or equal to the
- * length of the linked list. If the number of nodes is not a multiple of {@code k}, the remaining
+ * Given the head of a linked list, reverse the nodes of the list k at a time,
+ * and return the modified list. k is a positive integer and is less than or equal to the
+ * length of the linked list. If the number of nodes is not a multiple of k, the remaining
  * nodes at the end should stay in their original order.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes n is in the range [1, 5000]</li>
- *   <li>0 <= Node.val <= 1000</li>
- *   <li>1 <= k <= n</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes n is in the range [1, 5000]
+ * - 0 <= Node.val <= 1000
+ * - 1 <= k <= n
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: head = [1, 2, 3, 4, 5], k = 2<br>
- *       Output: [2, 1, 4, 3, 5]<br>
- *       Explanation: Reverse each full 2-node group ([1, 2] -> [2, 1] and [3, 4] -> [4, 3]); the trailing [5] has fewer than 2 nodes, so it stays unchanged.</li>
- *   <li>Input: head = [1, 2, 3, 4, 5], k = 3<br>
- *       Output: [3, 2, 1, 4, 5]<br>
- *       Explanation: Reverse the first 3-node group [1, 2, 3] -> [3, 2, 1]; the remaining [4, 5] has only 2 nodes (less than k = 3), so it stays in original order.</li>
- * </ul>
+ * Examples:
+ * - Input: head = [1, 2, 3, 4, 5], k = 2
+ * Output: [2, 1, 4, 3, 5]
+ * Explanation: Reverse each full 2-node group ([1, 2] -> [2, 1] and [3, 4] -> [4, 3]); the trailing [5] has fewer than 2 nodes, so it stays unchanged.
+ * - Input: head = [1, 2, 3, 4, 5], k = 3
+ * Output: [3, 2, 1, 4, 5]
+ * Explanation: Reverse the first 3-node group [1, 2, 3] -> [3, 2, 1]; the remaining [4, 5] has only 2 nodes (less than k = 3), so it stays in original order.
  *
- * <p>Technique practised: Reversal Problems — Group-Wise Sublist Reversal with Dummy Node
- * (see {@code LinkedList.md}, section "Patterns > Reversal Problems > Reverse Nodes in k-Group").
+ * Technique practised: Reversal Problems — Group-Wise Sublist Reversal with Dummy Node
+ * (see LinkedList.md, section "Patterns > Reversal Problems > Reverse Nodes in k-Group").
  */
 public class ReverseNodesInKGroup {
 
@@ -49,7 +45,7 @@ public class ReverseNodesInKGroup {
     }
 
     /**
-     * Reverses nodes of the linked list in groups of size {@code k}.
+     * Reverses nodes of the linked list in groups of size k.
      *
      * @param head the head of the singly linked list
      * @param k    the group size

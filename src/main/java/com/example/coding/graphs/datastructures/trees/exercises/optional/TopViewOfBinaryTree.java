@@ -5,31 +5,27 @@ import java.util.List;
 import java.util.Objects;
 
 /**
- * Given the {@code root} of a binary tree, return the top view of the binary tree from left to
+ * Given the root of a binary tree, return the top view of the binary tree from left to
  * right. A node is visible from the top if it is the topmost node at its horizontal distance
- * {@code hd} from the root (where root has {@code hd = 0}, {@code left} has {@code hd - 1}, and
- * {@code right} has {@code hd + 1}). If two nodes share the same horizontal distance and depth,
+ * hd from the root (where root has hd = 0, left has hd - 1, and
+ * right has hd + 1). If two nodes share the same horizontal distance and depth,
  * the leftmost node in level order is chosen.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes in the tree is in the range [0, 10^4].</li>
- *   <li>-10^5 &lt;= Node.val &lt;= 10^5</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes in the tree is in the range [0, 10^4].
+ * - -10^5 <= Node.val <= 10^5
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: root = [1, 2, 3, 4, 5, 6, 7]<br>
- *       Output: [4, 2, 1, 3, 7]<br>
- *       Explanation: Topmost nodes by horizontal distance are hd=-2 (4), hd=-1 (2), hd=0 (1,
- *       hiding 5 and 6 below it), hd=1 (3), and hd=2 (7), yielding [4, 2, 1, 3, 7].</li>
- *   <li>Input: root = [1]<br>
- *       Output: [1]<br>
- *       Explanation: Only root node 1 exists at hd=0, so the top view is [1].</li>
- * </ul>
+ * Examples:
+ * - Input: root = [1, 2, 3, 4, 5, 6, 7]
+ * Output: [4, 2, 1, 3, 7]
+ * Explanation: Topmost nodes by horizontal distance are hd=-2 (4), hd=-1 (2), hd=0 (1,
+ * hiding 5 and 6 below it), hd=1 (3), and hd=2 (7), yielding [4, 2, 1, 3, 7].
+ * - Input: root = [1]
+ * Output: [1]
+ * Explanation: Only root node 1 exists at hd=0, so the top view is [1].
  *
- * <p>Technique: Horizontal Distance (HD) with Level Order BFS / Depth-Tracked DFS and
- * {@code TreeMap}, from Trees.md section "Side Views of Binary Tree".
+ * Technique: Horizontal Distance (HD) with Level Order BFS / Depth-Tracked DFS and
+ * TreeMap, from Trees.md section "Side Views of Binary Tree".
  */
 public class TopViewOfBinaryTree {
 

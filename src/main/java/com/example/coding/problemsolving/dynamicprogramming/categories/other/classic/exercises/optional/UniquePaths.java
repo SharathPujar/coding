@@ -3,28 +3,24 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.cl
 /**
  * Unique Paths
  *
- * <p>There is a robot on an {@code m x n} grid. The robot is initially located at the top-left
- * corner {@code (0, 0)} and tries to move to the bottom-right corner {@code (m - 1, n - 1)}.
+ * There is a robot on an m x n grid. The robot is initially located at the top-left
+ * corner (0, 0) and tries to move to the bottom-right corner (m - 1, n - 1).
  * The robot can only move either down or right at any point in time. Return the number of possible
  * unique paths that the robot can take to reach the bottom-right corner.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= m, n &lt;= 100</li>
- *   <li>The answer will be less than or equal to 2 * 10^9.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= m, n <= 100
+ * - The answer will be less than or equal to 2 * 10^9.
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: m = 3, n = 7<br>
- *       Output: 28<br>
- *       Explanation: Reaching (2, 6) from (0, 0) takes m - 1 = 2 down moves and n - 1 = 6 right moves (8 steps total), giving C(8, 2) = 28 unique paths.</li>
- *   <li>Input: m = 3, n = 2<br>
- *       Output: 3<br>
- *       Explanation: Reaching (2, 1) requires 2 down moves and 1 right move (C(3, 1) = 3 paths): Right-&gt;Down-&gt;Down, Down-&gt;Right-&gt;Down, and Down-&gt;Down-&gt;Right.</li>
- * </ul>
+ * Examples:
+ * - Input: m = 3, n = 7
+ * Output: 28
+ * Explanation: Reaching (2, 6) from (0, 0) takes m - 1 = 2 down moves and n - 1 = 6 right moves (8 steps total), giving C(8, 2) = 28 unique paths.
+ * - Input: m = 3, n = 2
+ * Output: 3
+ * Explanation: Reaching (2, 1) requires 2 down moves and 1 right move (C(3, 1) = 3 paths): Right->Down->Down, Down->Right->Down, and Down->Down->Right.
  *
- * <p>Technique: 2D Grid DP / Traversal
+ * Technique: 2D Grid DP / Traversal
  * (Classic.md - "2D Grid Traversal - Just use DFS?").
  */
 public class UniquePaths {

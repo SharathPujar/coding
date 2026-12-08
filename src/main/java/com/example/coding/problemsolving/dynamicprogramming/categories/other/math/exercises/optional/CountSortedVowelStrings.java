@@ -3,17 +3,14 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.ma
 /**
  * Count Sorted Vowel Strings
  *
- * <p>Given an integer {@code n}, return the number of strings of length {@code n}
- * that consist only of vowels ({@code a, e, i, o, u}) and are lexicographically sorted
- * (for every valid index {@code i}, {@code s[i] <= s[i + 1]}).
+ * Given an integer n, return the number of strings of length n
+ * that consist only of vowels (a, e, i, o, u) and are lexicographically sorted
+ * (for every valid index i, s[i] <= s[i + 1]).
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= n &lt;= 50</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 50
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 1
  * Output: 5
  * Explanation: The 5 sorted vowel strings of length 1 are "a", "e", "i", "o", "u"
@@ -24,9 +21,8 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.ma
  * Explanation: Starting with 'a' gives 5 strings ("aa".."au"), 'e' gives 4 ("ee".."eu"),
  * 'i' gives 3 ("ii".."iu"), 'o' gives 2 ("oo", "ou"), and 'u' gives 1 ("uu"):
  * 5 + 4 + 3 + 2 + 1 = 15 (C(2 + 4, 4) = 15).
- * </pre>
  *
- * <p>Technique: Combinatorics / Counting Dynamic Programming over vowel states
+ * Technique: Combinatorics / Counting Dynamic Programming over vowel states
  * (see Math.md, section "### Medium" - Count Sorted Vowel Strings).
  */
 public class CountSortedVowelStrings {

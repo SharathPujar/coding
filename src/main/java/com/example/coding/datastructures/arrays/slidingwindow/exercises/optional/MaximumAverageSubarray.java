@@ -5,18 +5,15 @@ import java.util.Arrays;
 /**
  * Practice Problem: Maximum Average Subarray I
  *
- * <p>Given an integer array {@code nums} consisting of {@code n} elements and an integer {@code k},
- * find a contiguous subarray whose length is equal to {@code k} that has the maximum average value
+ * Given an integer array nums consisting of n elements and an integer k,
+ * find a contiguous subarray whose length is equal to k that has the maximum average value
  * and return this value.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= k <= nums.length <= 10^5}</li>
- *   <li>{@code -10^4 <= nums[i] <= 10^4}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= k <= nums.length <= 10^5
+ * - -10^4 <= nums[i] <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 12, -5, -6, 50, 3], k = 4
  * Output: 12.75
  * Explanation: Length-4 window sums are 2 (indices 0..3), 51 (indices 1..4), and 42
@@ -25,15 +22,14 @@ import java.util.Arrays;
  * Input: nums = [5], k = 1
  * Output: 5.0
  * Explanation: Only one length-1 window exists ([5] at index 0), giving average 5 / 1 = 5.0.
- * </pre>
  *
- * <p>Technique: Fixed Size Sliding Window
- * (see {@code SlidingWindow.md} -> Patterns -> Fixed Size Sliding Window).
+ * Technique: Fixed Size Sliding Window
+ * (see SlidingWindow.md -> Patterns -> Fixed Size Sliding Window).
  */
 public class MaximumAverageSubarray {
 
     /**
-     * Finds the maximum average among all contiguous subarrays of length {@code k}.
+     * Finds the maximum average among all contiguous subarrays of length k.
      *
      * @param nums the input integer array
      * @param k    the fixed window size

@@ -5,20 +5,17 @@ import java.util.Arrays;
 /**
  * Number of Provinces.
  *
- * <p>Problem: There are {@code n} cities. Some of them are connected, while some are not.
- * You are given an {@code n x n} adjacency matrix {@code isConnected} where {@code isConnected[i][j] = 1}
- * if the {@code i}-th city and the {@code j}-th city are directly connected, and {@code 0} otherwise.
+ * Problem: There are n cities. Some of them are connected, while some are not.
+ * You are given an n x n adjacency matrix isConnected where isConnected[i][j] = 1
+ * if the i-th city and the j-th city are directly connected, and 0 otherwise.
  * A province is a group of directly or indirectly connected cities. Return the total number of provinces.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n <= 200}</li>
- *   <li>{@code isConnected[i][j]} is {@code 0} or {@code 1}</li>
- *   <li>{@code isConnected[i][i] == 1} and {@code isConnected[i][j] == isConnected[j][i]}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 200
+ * - isConnected[i][j] is 0 or 1
+ * - isConnected[i][i] == 1 and isConnected[i][j] == isConnected[j][i]
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: isConnected = [[1,1,0],[1,1,0],[0,0,1]]
  * Output: 2
  * Explanation: isConnected[0][1] = 1 merges cities 0 and 1 into province {0,1}, while city 2 has no
@@ -27,9 +24,8 @@ import java.util.Arrays;
  * Input: isConnected = [[1,0,0],[0,1,0],[0,0,1]]
  * Output: 3
  * Explanation: No off-diagonal entry is 1, so cities 0, 1, and 2 remain three isolated provinces.
- * </pre>
  *
- * <p>Technique: Usages &gt; Connected Components in a Graph.
+ * Technique: Usages > Connected Components in a Graph.
  */
 public class NumberOfProvinces {
 

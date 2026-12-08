@@ -3,41 +3,37 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.bi
 /**
  * Can I Win
  *
- * <p>In the "100 game" two players take turns adding, to a running total, any integer from 1 to 10.
+ * In the "100 game" two players take turns adding, to a running total, any integer from 1 to 10.
  * The player who first causes the running total to reach or exceed 100 wins.
  *
- * <p>Given {@code maxChoosableInteger} and {@code desiredTotal}, return {@code true} if the first
- * player to move can force a win assuming both players play optimally, or {@code false} otherwise.
+ * Given maxChoosableInteger and desiredTotal, return true if the first
+ * player to move can force a win assuming both players play optimally, or false otherwise.
  * Players cannot reuse integers once chosen.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= maxChoosableInteger <= 20}</li>
- *   <li>{@code 0 <= desiredTotal <= 300}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= maxChoosableInteger <= 20
+ * - 0 <= desiredTotal <= 300
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: maxChoosableInteger = 10, desiredTotal = 11
  * Output: false
  * Explanation: Regardless of which number x in 1..10 the first player picks, x < 11
- *   and 11 - x is a different unused number in 1..10 (since 2x != 11). The second
- *   player can always pick 11 - x on the next turn to reach 11 and win.
+ * and 11 - x is a different unused number in 1..10 (since 2x != 11). The second
+ * player can always pick 11 - x on the next turn to reach 11 and win.
  *
  * Input: maxChoosableInteger = 10, desiredTotal = 0
  * Output: true
  * Explanation: The running total starts at 0, which already meets desiredTotal = 0
- *   (and any first pick >= 1 exceeds it), so the first player wins immediately.
+ * (and any first pick >= 1 exceeds it), so the first player wins immediately.
  *
  * Input: maxChoosableInteger = 10, desiredTotal = 12
  * Output: true
  * Explanation: Player 1 picks 1 (total = 1). Whatever y in 2..10 Player 2 picks next
- *   gives total 1 + y <= 11; Player 1 can then win immediately by picking 11 - y
- *   (still unused in 2..9 since 2y != 11), or any remaining number >= 2 if y = 10.
- * </pre>
+ * gives total 1 + y <= 11; Player 1 can then win immediately by picking 11 - y
+ * (still unused in 2..9 since 2y != 11), or any remaining number >= 2 if y = 10.
  *
- * <p>Technique: Bitmask DP basics and bit operations (BitmaskDP.md — Sections 1 &amp; 2: What bitmask
- * DP is, Bit operations in Java; state {@code dp[mask]} over the subset of chosen numbers).
+ * Technique: Bitmask DP basics and bit operations (BitmaskDP.md — Sections 1 & 2: What bitmask
+ * DP is, Bit operations in Java; state dp[mask] over the subset of chosen numbers).
  */
 public class CanIWin {
 

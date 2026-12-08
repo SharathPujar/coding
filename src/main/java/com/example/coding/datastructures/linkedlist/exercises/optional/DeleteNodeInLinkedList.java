@@ -7,31 +7,27 @@ import java.util.Objects;
 /**
  * Problem: Delete Node in a Linked List
  *
- * <p>There is a singly-linked list {@code head} and you are given a node {@code node} to be
- * deleted. You are NOT given access to the {@code head} of the list. All values in the linked
- * list are unique, and {@code node} is guaranteed not to be the last node in the list.
+ * There is a singly-linked list head and you are given a node node to be
+ * deleted. You are NOT given access to the head of the list. All values in the linked
+ * list are unique, and node is guaranteed not to be the last node in the list.
  * Delete the given node such that the number of nodes decreases by one and all other values
  * remain in the same relative order.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes is in the range [2, 1000]</li>
- *   <li>-1000 <= Node.val <= 1000</li>
- *   <li>{@code node} is not the tail node of the list</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes is in the range [2, 1000]
+ * - -1000 <= Node.val <= 1000
+ * - node is not the tail node of the list
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: head = [4, 5, 1, 9], node = Node(5)<br>
- *       Output: [4, 1, 9]<br>
- *       Explanation: Copy the next node's value (1) into Node(5) and link past the old Node(1) to Node(9), leaving [4, 1, 9].</li>
- *   <li>Input: head = [4, 5, 1, 9], node = Node(1)<br>
- *       Output: [4, 5, 9]<br>
- *       Explanation: Copy the next node's value (9) into Node(1) and set its next pointer to null (skipping the old tail), leaving [4, 5, 9].</li>
- * </ul>
+ * Examples:
+ * - Input: head = [4, 5, 1, 9], node = Node(5)
+ * Output: [4, 1, 9]
+ * Explanation: Copy the next node's value (1) into Node(5) and link past the old Node(1) to Node(9), leaving [4, 1, 9].
+ * - Input: head = [4, 5, 1, 9], node = Node(1)
+ * Output: [4, 5, 9]
+ * Explanation: Copy the next node's value (9) into Node(1) and set its next pointer to null (skipping the old tail), leaving [4, 5, 9].
  *
- * <p>Technique practised: Deletion Problems — Overwrite-and-Bypass Deletion Without Head Access
- * (see {@code LinkedList.md}, section "Patterns > Deletion Problems > Delete Node in a Linked List").
+ * Technique practised: Deletion Problems — Overwrite-and-Bypass Deletion Without Head Access
+ * (see LinkedList.md, section "Patterns > Deletion Problems > Delete Node in a Linked List").
  */
 public class DeleteNodeInLinkedList {
 

@@ -5,20 +5,17 @@ import java.util.*;
 /**
  * Basic Calculator (LeetCode 224).
  *
- * <p>Given a string {@code s} representing a valid arithmetic expression containing
- * non-negative integers, {@code '+'}, {@code '-'}, {@code '('}, {@code ')'}, and spaces,
- * evaluate it and return its integer result. Note that {@code '-'} may also appear as a unary
- * negation operator (e.g., {@code "- (3 + 2)"}).
+ * Given a string s representing a valid arithmetic expression containing
+ * non-negative integers, '+', '-', '(', ')', and spaces,
+ * evaluate it and return its integer result. Note that '-' may also appear as a unary
+ * negation operator (e.g., "- (3 + 2)").
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= s.length <= 3 * 10^5}</li>
- *   <li>{@code s} consists of digits, {@code '+'}, {@code '-'}, {@code '('}, {@code ')'}, and {@code ' '}.</li>
- *   <li>{@code s} represents a valid expression and the result fits in a 32-bit signed integer.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= s.length <= 3 * 10^5
+ * - s consists of digits, '+', '-', '(', ')', and ' '.
+ * - s represents a valid expression and the result fits in a 32-bit signed integer.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  "1 + 1"
  * Output: 2
  * Explanation: Adding 1 and 1 directly yields 2.
@@ -26,12 +23,11 @@ import java.util.*;
  * Input:  "(1+(4+5+2)-3)+(6+8)"
  * Output: 23
  * Explanation: Inner parentheses evaluate first: (4+5+2) = 11, then
- *              (1+11-3) = 9 and (6+8) = 14; finally 9 + 14 = 23.
- * </pre>
+ * (1+11-3) = 9 and (6+8) = 14; finally 9 + 14 = 23.
  *
- * <p>Technique: Running sign &amp; total with a stack for parenthesized subexpression state
+ * Technique: Running sign & total with a stack for parenthesized subexpression state
  * (see ExpressionEvaluation.md: "Basic Expression Evaluation — Evaluate a Simple Arithmetic
- * Expression (+ and - only)" &amp; "Evaluate an Expression with Parentheses").
+ * Expression (+ and - only)" & "Evaluate an Expression with Parentheses").
  */
 public class BasicCalculator {
 

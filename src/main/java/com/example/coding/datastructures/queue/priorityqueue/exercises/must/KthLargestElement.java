@@ -6,18 +6,15 @@ import java.util.PriorityQueue;
 /**
  * Kth Largest Element in an Array.
  *
- * <p>Given an integer array {@code nums} and an integer {@code k}, return the {@code k}-th largest
- * element in the array. Note that it is the {@code k}-th largest element in sorted order, not the
- * {@code k}-th distinct element.
+ * Given an integer array nums and an integer k, return the k-th largest
+ * element in the array. Note that it is the k-th largest element in sorted order, not the
+ * k-th distinct element.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= k &lt;= nums.length &lt;= 10^5</li>
- *   <li>-10^4 &lt;= nums[i] &lt;= 10^4</li>
- * </ul>
+ * Constraints:
+ * - 1 <= k <= nums.length <= 10^5
+ * - -10^4 <= nums[i] <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [3, 2, 1, 5, 6, 4], k = 2
  * Output: 5
  * Explanation: Sorted in descending order, the array is [6, 5, 4, 3, 2, 1]; the 2nd largest
@@ -27,9 +24,8 @@ import java.util.PriorityQueue;
  * Output: 4
  * Explanation: Sorted in descending order with duplicates counted, the array is
  * [6, 5, 5, 4, 3, 3, 2, 2, 1]; the 4th largest element is 4.
- * </pre>
  *
- * <p>Technique: Top K (PriorityQueue.md &rarr; Patterns &rarr; Top K) using a min-heap of size {@code k}.
+ * Technique: Top K (PriorityQueue.md -> Patterns -> Top K) using a min-heap of size k.
  */
 public class KthLargestElement {
 

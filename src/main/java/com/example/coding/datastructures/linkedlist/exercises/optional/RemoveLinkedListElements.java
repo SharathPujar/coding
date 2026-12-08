@@ -7,28 +7,24 @@ import java.util.Objects;
 /**
  * Problem: Remove Linked List Elements
  *
- * <p>Given the head of a singly linked list and an integer {@code val}, remove all the nodes of
- * the linked list that have {@code node.val == val}, and return the new head.
+ * Given the head of a singly linked list and an integer val, remove all the nodes of
+ * the linked list that have node.val == val, and return the new head.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes is in the range [0, 10^4]</li>
- *   <li>1 <= Node.val <= 50</li>
- *   <li>0 <= val <= 50</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes is in the range [0, 10^4]
+ * - 1 <= Node.val <= 50
+ * - 0 <= val <= 50
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: head = [1, 2, 6, 3, 4, 5, 6], val = 6<br>
- *       Output: [1, 2, 3, 4, 5]<br>
- *       Explanation: Nodes with value 6 at indices 2 and 6 are bypassed (2 -> 3 and 5 -> null), leaving [1, 2, 3, 4, 5].</li>
- *   <li>Input: head = [7, 7, 7, 7], val = 7<br>
- *       Output: []<br>
- *       Explanation: All four nodes match val = 7 and are skipped starting from the dummy head, returning an empty list ([]).</li>
- * </ul>
+ * Examples:
+ * - Input: head = [1, 2, 6, 3, 4, 5, 6], val = 6
+ * Output: [1, 2, 3, 4, 5]
+ * Explanation: Nodes with value 6 at indices 2 and 6 are bypassed (2 -> 3 and 5 -> null), leaving [1, 2, 3, 4, 5].
+ * - Input: head = [7, 7, 7, 7], val = 7
+ * Output: []
+ * Explanation: All four nodes match val = 7 and are skipped starting from the dummy head, returning an empty list ([]).
  *
- * <p>Technique practised: Basic Operations — Traversal and Deletion with a Dummy Head
- * (see {@code LinkedList.md}, section "Patterns > Basic Operations > Traversal/Insertion/Deletion/Searching").
+ * Technique practised: Basic Operations — Traversal and Deletion with a Dummy Head
+ * (see LinkedList.md, section "Patterns > Basic Operations > Traversal/Insertion/Deletion/Searching").
  */
 public class RemoveLinkedListElements {
 
@@ -47,7 +43,7 @@ public class RemoveLinkedListElements {
     }
 
     /**
-     * Removes all nodes with value equal to {@code val} from the linked list.
+     * Removes all nodes with value equal to val from the linked list.
      *
      * @param head the head of the singly linked list
      * @param val  the target value to remove

@@ -5,22 +5,19 @@ import java.util.Arrays;
 /**
  * Count Paths in a DAG
  *
- * <p>Given a Directed Acyclic Graph (DAG) with {@code n} vertices labeled from {@code 0} to
- * {@code n - 1} and a list of directed edges {@code edges} where {@code edges[i] = [u, v]}
- * represents a directed edge from {@code u} to {@code v}, return the total number of distinct
- * directed paths from {@code source} to {@code destination}.
+ * Given a Directed Acyclic Graph (DAG) with n vertices labeled from 0 to
+ * n - 1 and a list of directed edges edges where edges[i] = [u, v]
+ * represents a directed edge from u to v, return the total number of distinct
+ * directed paths from source to destination.
  *
- * <p>Note: If {@code source == destination}, there is {@code 1} path (the empty path of 0 edges).
+ * Note: If source == destination, there is 1 path (the empty path of 0 edges).
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n <= 10^4}</li>
- *   <li>{@code 0 <= source, destination < n}</li>
- *   <li>The input graph is guaranteed to be a DAG.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 10^4
+ * - 0 <= source, destination < n
+ * - The input graph is guaranteed to be a DAG.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  n = 4, edges = [[0, 1], [0, 2], [1, 3], [2, 3]], source = 0, destination = 3
  * Output: 2
  * Explanation: Paths are 0 -> 1 -> 3 and 0 -> 2 -> 3.
@@ -28,10 +25,9 @@ import java.util.Arrays;
  * Input:  n = 3, edges = [[0, 1]], source = 0, destination = 2
  * Output: 0
  * Explanation: Only edge 0 -> 1 exists, so node 2 is unreachable from source 0 (0 paths).
- * </pre>
  *
- * <p>Technique: Dynamic Programming over Topological Order in a DAG — see {@code DirectedGraphs.md}
- * section "Dynamic Programming" ({@code numberOfPaths}).
+ * Technique: Dynamic Programming over Topological Order in a DAG — see DirectedGraphs.md
+ * section "Dynamic Programming" (numberOfPaths).
  */
 public class CountPathsInDAG {
 

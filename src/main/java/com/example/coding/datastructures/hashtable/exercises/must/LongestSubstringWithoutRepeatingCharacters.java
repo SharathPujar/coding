@@ -3,17 +3,14 @@ package com.example.coding.datastructures.hashtable.exercises.must;
 /**
  * Longest Substring Without Repeating Characters.
  *
- * <p>Given a string {@code s}, find the length of the longest substring without repeating
+ * Given a string s, find the length of the longest substring without repeating
  * characters.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= s.length &lt;= 5 * 10^4</li>
- *   <li>{@code s} consists of English letters, digits, symbols, and spaces.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= s.length <= 5 * 10^4
+ * - s consists of English letters, digits, symbols, and spaces.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: s = "abcabcbb"
  * Output: 3
  * Explanation: The longest substrings without repeating characters are "abc" (indices 0..2),
@@ -23,9 +20,8 @@ package com.example.coding.datastructures.hashtable.exercises.must;
  * Output: 3
  * Explanation: Repeating 'w' at indices 1..2 forces a restart, leaving "wke" (indices 2..4)
  * and "kew" (3..5) as the longest unique substrings of length 3 ("pwke" is not contiguous).
- * </pre>
  *
- * <p>Technique: 7. Sliding Window + HashMap (HashTable.md).
+ * Technique: 7. Sliding Window + HashMap (HashTable.md).
  */
 public class LongestSubstringWithoutRepeatingCharacters {
 

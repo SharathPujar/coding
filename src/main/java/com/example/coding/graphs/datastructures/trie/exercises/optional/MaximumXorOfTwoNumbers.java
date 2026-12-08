@@ -3,28 +3,24 @@ package com.example.coding.graphs.datastructures.trie.exercises.optional;
 /**
  * Maximum XOR of Two Numbers in an Array.
  *
- * <p>Given an integer array {@code nums}, return the maximum result of {@code nums[i] ^ nums[j]}
- * where {@code 0 <= i <= j < nums.length}.
+ * Given an integer array nums, return the maximum result of nums[i] ^ nums[j]
+ * where 0 <= i <= j < nums.length.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 2 * 10^5}</li>
- *   <li>{@code 0 <= nums[i] <= 2^31 - 1}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 2 * 10^5
+ * - 0 <= nums[i] <= 2^31 - 1
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * nums = [3, 10, 5, 25, 2, 8]
  * Output: 28
  * Explanation: Pairing 5 (00101) and 25 (11001) yields 5 ^ 25 = 11100 (binary) = 28,
- *   which is the largest XOR across all pairs (i, j).
+ * which is the largest XOR across all pairs (i, j).
  *
  * nums = [5]
  * Output: 0
  * Explanation: Only index pair (0, 0) exists, and 5 ^ 5 = 0.
- * </pre>
  *
- * <p>Technique: Bitwise Trie Greedy Bit-Prefix Matching (Trie.md - Usages: Longest Prefix Matching).
+ * Technique: Bitwise Trie Greedy Bit-Prefix Matching (Trie.md - Usages: Longest Prefix Matching).
  */
 public class MaximumXorOfTwoNumbers {
 

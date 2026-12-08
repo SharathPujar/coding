@@ -5,19 +5,16 @@ import java.util.Arrays;
 /**
  * Subset Sum
  *
- * <p>Given an array of non-negative integers {@code nums} and a non-negative integer
- * {@code target}, return {@code true} if some subset of {@code nums} sums to exactly
- * {@code target}, or {@code false} otherwise. Each element may be used at most once.
+ * Given an array of non-negative integers nums and a non-negative integer
+ * target, return true if some subset of nums sums to exactly
+ * target, or false otherwise. Each element may be used at most once.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= nums.length <= 200}</li>
- *   <li>{@code 0 <= nums[i] <= 10^4}</li>
- *   <li>{@code 0 <= target <= 10^4}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 200
+ * - 0 <= nums[i] <= 10^4
+ * - 0 <= target <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [3, 34, 4, 12, 5, 2], target = 9
  * Output: true
  * Explanation: The subset [4, 5] (indices 2 and 4) sums to 4 + 5 = 9 (as does [3, 4, 2]).
@@ -25,9 +22,8 @@ import java.util.Arrays;
  * Input: nums = [3, 34, 4, 12, 5, 2], target = 30
  * Output: false
  * Explanation: Element 34 exceeds 30 so it cannot be used, and the remaining elements [3, 4, 12, 5, 2] sum to only 26 < 30.
- * </pre>
  *
- * <p>Technique: Subset Sum (see {@code Knapsack.md} section "Subset Sum").
+ * Technique: Subset Sum (see Knapsack.md section "Subset Sum").
  */
 public class SubsetSum {
 

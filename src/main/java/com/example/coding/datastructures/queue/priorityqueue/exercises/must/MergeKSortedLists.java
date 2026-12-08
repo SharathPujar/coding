@@ -9,19 +9,16 @@ import java.util.PriorityQueue;
 /**
  * Merge k Sorted Lists.
  *
- * <p>You are given an array of {@code k} linked-lists {@code lists}, where each linked-list is
+ * You are given an array of k linked-lists lists, where each linked-list is
  * sorted in ascending order. Merge all the linked-lists into one sorted linked-list and return its
  * head.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= lists.length &lt;= 10^4</li>
- *   <li>0 &lt;= length of each list &lt;= 500</li>
- *   <li>-10^4 &lt;= Node.val &lt;= 10^4</li>
- * </ul>
+ * Constraints:
+ * - 0 <= lists.length <= 10^4
+ * - 0 <= length of each list <= 500
+ * - -10^4 <= Node.val <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: lists = [[1, 4, 5], [1, 3, 4], [2, 6]]
  * Output: [1, 1, 2, 3, 4, 4, 5, 6]
  * Explanation: Merging the three sorted lists 1->4->5, 1->3->4, and 2->6 in non-decreasing
@@ -30,9 +27,8 @@ import java.util.PriorityQueue;
  * Input: lists = []
  * Output: []
  * Explanation: There are no input lists to merge, so the merged list is empty.
- * </pre>
  *
- * <p>Technique: Merge K sorted (PriorityQueue.md &rarr; Patterns &rarr; Merge K sorted) using a
+ * Technique: Merge K sorted (PriorityQueue.md -> Patterns -> Merge K sorted) using a
  * min-heap of list head nodes.
  */
 public class MergeKSortedLists {

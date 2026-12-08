@@ -7,32 +7,28 @@ import java.util.List;
 /**
  * Word Break
  *
- * <p>Given a non-empty string {@code s} and a dictionary {@code wordDict} of non-empty words,
- * determine if {@code s} can be segmented into a space-separated sequence of one or more
+ * Given a non-empty string s and a dictionary wordDict of non-empty words,
+ * determine if s can be segmented into a space-separated sequence of one or more
  * dictionary words. The same word in the dictionary may be reused multiple times.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= s.length() <= 300}</li>
- *   <li>{@code 0 <= wordDict.size() <= 1000}</li>
- *   <li>{@code s} and words in {@code wordDict} consist of lowercase English letters.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= s.length() <= 300
+ * - 0 <= wordDict.size() <= 1000
+ * - s and words in wordDict consist of lowercase English letters.
  *
- * <p>Examples:
- * <pre>
- *   Input:  s = "leetcode", wordDict = ["leet", "code"]
- *   Output: true
- *   Explanation: s[0..4) = "leet" and s[4..8) = "code" are both in wordDict, so
- *     "leetcode" segments into "leet code".
+ * Examples:
+ * Input:  s = "leetcode", wordDict = ["leet", "code"]
+ * Output: true
+ * Explanation: s[0..4) = "leet" and s[4..8) = "code" are both in wordDict, so
+ * "leetcode" segments into "leet code".
  *
- *   Input:  s = "catsandog", wordDict = ["cats", "dog", "sand", "and", "cat"]
- *   Output: false
- *   Explanation: Valid prefixes reach index 7 via "cat"+"sand" or "cats"+"and", leaving
- *     "og" (not in wordDict), while "dog" at s[6..9) fails because index 6 is unreachable.
- * </pre>
+ * Input:  s = "catsandog", wordDict = ["cats", "dog", "sand", "and", "cat"]
+ * Output: false
+ * Explanation: Valid prefixes reach index 7 via "cat"+"sand" or "cats"+"and", leaving
+ * "og" (not in wordDict), while "dog" at s[6..9) fails because index 6 is unreachable.
  *
- * <p>Technique: Template 1 — Prefix DP with a split point (partitioning)
- * (see {@code Strings.md}, section "Template 1: Prefix DP with a split point (partitioning)").
+ * Technique: Template 1 — Prefix DP with a split point (partitioning)
+ * (see Strings.md, section "Template 1: Prefix DP with a split point (partitioning)").
  */
 public class WordBreak {
 

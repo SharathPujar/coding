@@ -3,38 +3,34 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.multidim
 /**
  * 0/1 Knapsack with Weight and Volume Constraints.
  *
- * <p>Given {@code n} items, where item {@code i} has weight {@code weights[i]}, volume
- * {@code volumes[i]}, and value {@code values[i]}, find the maximum total value obtainable by
+ * Given n items, where item i has weight weights[i], volume
+ * volumes[i], and value values[i], find the maximum total value obtainable by
  * selecting a subset of items (each at most once) such that the total weight does not exceed
- * {@code maxWeight} and the total volume does not exceed {@code maxVolume}.
+ * maxWeight and the total volume does not exceed maxVolume.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= n <= 100}</li>
- *   <li>{@code 0 <= maxWeight, maxVolume <= 200}</li>
- *   <li>All weights, volumes, and values are non-negative integers.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= n <= 100
+ * - 0 <= maxWeight, maxVolume <= 200
+ * - All weights, volumes, and values are non-negative integers.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: weights = [2, 3, 4], volumes = [3, 2, 4], values = [3, 4, 5], maxWeight = 5, maxVolume = 5
  * Output: 7 (pick items 0 and 1)
  * Explanation: Items 0 and 1 have total weight 2 + 3 = 5 <= 5, total volume 3 + 2 = 5 <= 5, and value 3 + 4 = 7.
- *              Item 2 (weight 4, volume 4, value 5) leaves only (1, 1) capacity, so no other item fits with it.
+ * Item 2 (weight 4, volume 4, value 5) leaves only (1, 1) capacity, so no other item fits with it.
  *
  * Input: weights = [1, 2, 3], volumes = [3, 2, 1], values = [10, 15, 20], maxWeight = 3, maxVolume = 3
  * Output: 20 (pick item 2)
  * Explanation: Items 0 and 1 together fit weight (1 + 2 = 3) but exceed maxVolume (3 + 2 = 5 > 3),
- *              and item 2 already uses weight 3; picking item 2 alone gives the highest value (20).
- * </pre>
+ * and item 2 already uses weight 3; picking item 2 alone gives the highest value (20).
  *
- * <p>Technique practised: 3D DP with item index and multiple capacity constraints
+ * Technique practised: 3D DP with item index and multiple capacity constraints
  * (MultiDimensions.md - "3D DP Example: 0/1 Knapsack with Multiple Constraint").
  */
 public class MultiConstraintKnapsack {
 
     /**
-     * Returns the maximum value achievable within both {@code maxWeight} and {@code maxVolume}.
+     * Returns the maximum value achievable within both maxWeight and maxVolume.
      *
      * @param weights   item weights
      * @param volumes   item volumes

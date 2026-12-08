@@ -3,24 +3,19 @@ package com.example.coding.graphs.exercises.optional;
 /**
  * Shortest Path in Binary Matrix
  *
- * <p>Given an {@code n x n} binary matrix {@code grid}, return the length of the shortest
- * clear path in the matrix. If there is no clear path, return {@code -1}.
- * A clear path in a binary matrix is a path from the top-left cell {@code (0, 0)} to the
- * bottom-right cell {@code (n - 1, n - 1)} such that:
- * <ul>
- *   <li>All visited cells of the path are {@code 0}.</li>
- *   <li>All adjacent cells of the path are 8-directionally connected.</li>
- * </ul>
+ * Given an n x n binary matrix grid, return the length of the shortest
+ * clear path in the matrix. If there is no clear path, return -1.
+ * A clear path in a binary matrix is a path from the top-left cell (0, 0) to the
+ * bottom-right cell (n - 1, n - 1) such that:
+ * - All visited cells of the path are 0.
+ * - All adjacent cells of the path are 8-directionally connected.
  * The length of a clear path is the number of visited cells of this path.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= n &lt;= 100</li>
- *   <li>{@code grid[i][j]} is {@code 0} or {@code 1}.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 100
+ * - grid[i][j] is 0 or 1.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: grid = [[0,1],[1,0]]
  * Output: 2
  * Explanation: Move diagonally from (0,0) directly to (1,1), which are 8-directionally
@@ -30,9 +25,8 @@ package com.example.coding.graphs.exercises.optional;
  * Output: 4
  * Explanation: The shortest 8-directional path is (0,0) -> (0,1) -> (1,2) -> (2,2)
  * (using a diagonal step from (0,1) to (1,2)), visiting 4 clear cells.
- * </pre>
  *
- * <p>Technique: Unweighted Shortest Path using Breadth-First Search (BFS).
+ * Technique: Unweighted Shortest Path using Breadth-First Search (BFS).
  * (Graphs.md: "# Shortest Paths")
  */
 public class ShortestPathInBinaryMatrix {

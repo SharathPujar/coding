@@ -5,17 +5,14 @@ import java.util.Arrays;
 /**
  * Counting Bits
  *
- * <p>Given an integer {@code n}, return an array {@code ans} of length {@code n + 1} such that
- * for each {@code i} ({@code 0 <= i <= n}), {@code ans[i]} is the number of {@code 1}'s in the
- * binary representation of {@code i}.
+ * Given an integer n, return an array ans of length n + 1 such that
+ * for each i (0 <= i <= n), ans[i] is the number of 1's in the
+ * binary representation of i.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= n <= 10^5}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= n <= 10^5
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 2
  * Output: [0, 1, 1]
  * Explanation: Binary representations for 0..2 are 0 (0 ones), 1 (1 one), and 10 (1 one).
@@ -23,12 +20,11 @@ import java.util.Arrays;
  * Input: n = 5
  * Output: [0, 1, 1, 2, 1, 2]
  * Explanation: Binary representations for 0..5 are 0 (0), 1 (1), 10 (1), 11 (2),
- *              100 (1), and 101 (2).
- * </pre>
+ * 100 (1), and 101 (2).
  *
- * <p>Technique practised: Bit Manipulation with right shift and bitwise AND
- * ({@code (i >> 1)} and {@code (i & 1)}, or Kernighan's {@code i & (i - 1)})
- * (see {@code BitManipulationBitmask.md} - "Key Concepts: Bit Manipulation").
+ * Technique practised: Bit Manipulation with right shift and bitwise AND
+ * ((i >> 1) and (i & 1), or Kernighan's i & (i - 1))
+ * (see BitManipulationBitmask.md - "Key Concepts: Bit Manipulation").
  */
 public class CountingBits {
 

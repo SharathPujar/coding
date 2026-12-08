@@ -3,54 +3,46 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.me
 /**
  * Scramble String
  *
- * <p>We can scramble a string {@code s} to get a string {@code t} using the following algorithm:
- * <ol>
- *   <li>If the length of the string is 1, stop.</li>
- *   <li>If the length of the string is &gt; 1, do the following:
- *     <ul>
- *       <li>Split the string into two non-empty substrings at a random index, i.e., if the string
- *           is {@code s}, divide it into {@code x} and {@code y} where {@code s = x + y}.</li>
- *       <li>Randomly decide to swap the two substrings or to keep them in the same order, i.e.,
- *           after this step, {@code s} may become {@code x + y} or {@code y + x}.</li>
- *       <li>Apply step 1 recursively on each of the two substrings {@code x} and {@code y}.</li>
- *     </ul>
- *   </li>
- * </ol>
- * Given two strings {@code s1} and {@code s2} of the same length, return {@code true} if
- * {@code s2} is a scrambled string of {@code s1}, otherwise return {@code false}.
+ * We can scramble a string s to get a string t using the following algorithm:
+ * - If the length of the string is 1, stop.
+ * - If the length of the string is > 1, do the following:
+ * - Split the string into two non-empty substrings at a random index, i.e., if the string
+ * is s, divide it into x and y where s = x + y.
+ * - Randomly decide to swap the two substrings or to keep them in the same order, i.e.,
+ * after this step, s may become x + y or y + x.
+ * - Apply step 1 recursively on each of the two substrings x and y.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code s1.length() == s2.length()}</li>
- *   <li>{@code 1 <= s1.length() <= 30}</li>
- *   <li>{@code s1} and {@code s2} consist of lowercase English letters.</li>
- * </ul>
+ * Given two strings s1 and s2 of the same length, return true if
+ * s2 is a scrambled string of s1, otherwise return false.
  *
- * <p>Examples:
- * <pre>
+ * Constraints:
+ * - s1.length() == s2.length()
+ * - 1 <= s1.length() <= 30
+ * - s1 and s2 consist of lowercase English letters.
+ *
+ * Examples:
  * Input: s1 = "great", s2 = "rgeat"
  * Output: true
  * Explanation: Split "great" into "gr" + "eat" (keep order). Swap "gr" into
- *              "rg" and keep "eat" unchanged to form "rg" + "eat" = "rgeat".
+ * "rg" and keep "eat" unchanged to form "rg" + "eat" = "rgeat".
  *
  * Input: s1 = "abcde", s2 = "caebd"
  * Output: false
  * Explanation: No top-level split of "abcde" matches character multisets in "caebd":
- *              "a"/"e" aren't at the ends (1+4, 4+1), "ab" != "ca"/"bd" (2+3),
- *              and "de" != "bd"/"ca" (3+2).
- * </pre>
+ * "a"/"e" aren't at the ends (1+4, 4+1), "ab" != "ca"/"bd" (2+3),
+ * and "de" != "bd"/"ca" (3+2).
  *
- * <p>Technique: Top-down Memoization on substring pairs / index intervals (practises
- * {@code Memoization.md} section: {@code ### Hard}).
+ * Technique: Top-down Memoization on substring pairs / index intervals (practises
+ * Memoization.md section: ### Hard).
  */
 public class ScrambleString {
 
     /**
-     * Determines whether {@code s2} is a scrambled string of {@code s1}.
+     * Determines whether s2 is a scrambled string of s1.
      *
      * @param s1 the original string
      * @param s2 the candidate scrambled string
-     * @return {@code true} if {@code s2} is a scramble of {@code s1}, {@code false} otherwise
+     * @return true if s2 is a scramble of s1, false otherwise
      */
     public static boolean isScramble(String s1, String s2) {
         // TODO: Implement using top-down memoization over substring states (e.g., (i1, i2, len) or (s1, s2)).

@@ -5,38 +5,32 @@ import java.util.Arrays;
 /**
  * Implement Queue using Stacks.
  *
- * <p>Design a first-in-first-out (FIFO) queue using only two last-in-first-out (LIFO) stacks,
+ * Design a first-in-first-out (FIFO) queue using only two last-in-first-out (LIFO) stacks,
  * and simulate a sequence of queue operations:
- * <ul>
- *   <li>{@code "push"}: pushes {@code values[i]} to the back of the queue (produces no output).</li>
- *   <li>{@code "pop"}: removes and outputs the front element of the queue (or {@code -1} if empty).</li>
- *   <li>{@code "peek"}: outputs the front element without removing it (or {@code -1} if empty).</li>
- *   <li>{@code "empty"}: outputs {@code 1} if the queue is empty, or {@code 0} otherwise.</li>
- * </ul>
+ * - "push": pushes values[i] to the back of the queue (produces no output).
+ * - "pop": removes and outputs the front element of the queue (or -1 if empty).
+ * - "peek": outputs the front element without removing it (or -1 if empty).
+ * - "empty": outputs 1 if the queue is empty, or 0 otherwise.
  *
- * <p>Return an {@code int[]} containing the outputs of all {@code "pop"}, {@code "peek"}, and
- * {@code "empty"} operations in order.
+ * Return an int[] containing the outputs of all "pop", "peek", and
+ * "empty" operations in order.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= operations.length == values.length <= 1000}</li>
- *   <li>Aim for amortized {@code O(1)} time per operation.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= operations.length == values.length <= 1000
+ * - Aim for amortized O(1) time per operation.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  operations = ["push", "push", "peek", "pop", "empty"], values = [1, 2, 0, 0, 0]
  * Output: [1, 1, 0]
  * Explanation: push(1) and push(2) yield queue [1, 2]; peek() returns 1, pop() removes and returns 1 (leaving [2]),
- *              and empty() returns 0 because the queue is non-empty.
+ * and empty() returns 0 because the queue is non-empty.
  *
  * Input:  operations = ["push", "push", "pop", "push", "pop", "pop", "empty"], values = [10, 20, 0, 30, 0, 0, 0]
  * Output: [10, 20, 30, 1]
  * Explanation: push(10), push(20) -> [10, 20]; pop() returns 10 (leaving [20]); push(30) -> [20, 30];
- *              two pop() calls return 20 and 30 in FIFO order (leaving []); empty() returns 1.
- * </pre>
+ * two pop() calls return 20 and 30 in FIFO order (leaving []); empty() returns 1.
  *
- * <p>Technique: Stack design / two-stack data structure (Stacks.md -> Patterns -> Design).
+ * Technique: Stack design / two-stack data structure (Stacks.md -> Patterns -> Design).
  */
 public class ImplementQueueUsingStacks {
 

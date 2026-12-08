@@ -7,28 +7,24 @@ import java.util.Objects;
 /**
  * Problem: Insertion Sort List
  *
- * <p>Given the head of a singly linked list, sort the list using insertion sort, and return the
+ * Given the head of a singly linked list, sort the list using insertion sort, and return the
  * sorted list's head. At each step, take one node from the input list and insert it into its
  * correct sorted position in the growing sorted prefix.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes is in the range [1, 5000]</li>
- *   <li>-5000 <= Node.val <= 5000</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes is in the range [1, 5000]
+ * - -5000 <= Node.val <= 5000
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: head = [4, 2, 1, 3]<br>
- *       Output: [1, 2, 3, 4]<br>
- *       Explanation: Insert each node into the sorted prefix in order: [4] -> [2, 4] -> [1, 2, 4] -> [1, 2, 3, 4].</li>
- *   <li>Input: head = [-1, 5, 3, 4, 0]<br>
- *       Output: [-1, 0, 3, 4, 5]<br>
- *       Explanation: The sorted prefix grows step by step: [-1] -> [-1, 5] -> [-1, 3, 5] -> [-1, 3, 4, 5] -> [-1, 0, 3, 4, 5].</li>
- * </ul>
+ * Examples:
+ * - Input: head = [4, 2, 1, 3]
+ * Output: [1, 2, 3, 4]
+ * Explanation: Insert each node into the sorted prefix in order: [4] -> [2, 4] -> [1, 2, 4] -> [1, 2, 3, 4].
+ * - Input: head = [-1, 5, 3, 4, 0]
+ * Output: [-1, 0, 3, 4, 5]
+ * Explanation: The sorted prefix grows step by step: [-1] -> [-1, 5] -> [-1, 3, 5] -> [-1, 3, 4, 5] -> [-1, 0, 3, 4, 5].
  *
- * <p>Technique practised: Sorting Linked Lists — Pointer-Based Insertion Sort
- * (see {@code LinkedList.md}, section "Patterns > Sorting Linked Lists > Insertion Sort Linked List").
+ * Technique practised: Sorting Linked Lists — Pointer-Based Insertion Sort
+ * (see LinkedList.md, section "Patterns > Sorting Linked Lists > Insertion Sort Linked List").
  */
 public class InsertionSortList {
 

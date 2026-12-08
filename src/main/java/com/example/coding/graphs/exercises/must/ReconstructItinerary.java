@@ -5,23 +5,20 @@ import java.util.List;
 /**
  * Reconstruct Itinerary
  *
- * <p>You are given a list of airline {@code tickets} where {@code tickets[i] = [from, to]}
+ * You are given a list of airline tickets where tickets[i] = [from, to]
  * represent the departure and arrival airports of one flight. Reconstruct the itinerary
  * in order and return it.
- * All of the tickets belong to a man who departs from {@code "JFK"}, so the itinerary
- * must begin with {@code "JFK"}. If there are multiple valid itineraries, return the
+ * All of the tickets belong to a man who departs from "JFK", so the itinerary
+ * must begin with "JFK". If there are multiple valid itineraries, return the
  * itinerary that has the smallest lexical order when read as a single string.
  * You may assume all tickets form at least one valid itinerary and must use every ticket
  * exactly once.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= tickets.length &lt;= 300</li>
- *   <li>{@code from} and {@code to} consist of 3 uppercase English letters, and {@code from != to}.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= tickets.length <= 300
+ * - from and to consist of 3 uppercase English letters, and from != to.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: tickets = [["MUC","LHR"],["JFK","MUC"],["SFO","SJC"],["LHR","SFO"]]
  * Output: ["JFK","MUC","LHR","SFO","SJC"]
  * Explanation: Starting at "JFK", each airport has a single outgoing ticket, forming the
@@ -31,9 +28,8 @@ import java.util.List;
  * Output: ["JFK","NRT","JFK","KUL"]
  * Explanation: From "JFK", taking "KUL" first strands the remaining tickets because "KUL"
  * has no outgoing flights. Visiting JFK -> NRT -> JFK first and then JFK -> KUL uses all tickets.
- * </pre>
  *
- * <p>Technique: Eulerian Path in a directed multigraph (Hierholzer's algorithm with min-heap).
+ * Technique: Eulerian Path in a directed multigraph (Hierholzer's algorithm with min-heap).
  * (Graphs.md: "# Paths and Circuits")
  */
 public class ReconstructItinerary {

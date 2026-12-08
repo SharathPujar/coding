@@ -9,20 +9,17 @@ import java.util.Queue;
 /**
  * Task Scheduler.
  *
- * <p>You are given an array of CPU tasks {@code tasks}, each represented by an uppercase English
- * letter, and a cooling interval {@code n}. Each interval allows executing one task or remaining
- * idle, and identical tasks must be separated by at least {@code n} intervals. Return the minimum
+ * You are given an array of CPU tasks tasks, each represented by an uppercase English
+ * letter, and a cooling interval n. Each interval allows executing one task or remaining
+ * idle, and identical tasks must be separated by at least n intervals. Return the minimum
  * number of intervals required to finish all tasks.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= tasks.length &lt;= 10^4</li>
- *   <li>tasks[i] is an uppercase English letter ('A'-'Z')</li>
- *   <li>0 &lt;= n &lt;= 100</li>
- * </ul>
+ * Constraints:
+ * - 1 <= tasks.length <= 10^4
+ * - tasks[i] is an uppercase English letter ('A'-'Z')
+ * - 0 <= n <= 100
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: tasks = ['A', 'A', 'A', 'B', 'B', 'B'], n = 2
  * Output: 8
  * Explanation: A and B each appear 3 times with cooldown n=2; one optimal schedule is
@@ -32,9 +29,8 @@ import java.util.Queue;
  * Output: 6
  * Explanation: With cooldown n=1 and enough distinct tasks, a schedule like
  * A -> B -> C -> A -> B -> D satisfies the gap without idle intervals, taking 6 intervals.
- * </pre>
  *
- * <p>Technique: Minimum Number (PriorityQueue.md &rarr; Patterns &rarr; Minimum Number) using a
+ * Technique: Minimum Number (PriorityQueue.md -> Patterns -> Minimum Number) using a
  * max-heap of task frequencies and cooldown scheduling.
  */
 public class TaskScheduler {

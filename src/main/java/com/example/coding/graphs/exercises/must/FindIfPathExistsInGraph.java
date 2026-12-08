@@ -3,22 +3,19 @@ package com.example.coding.graphs.exercises.must;
 /**
  * Find if Path Exists in Graph
  *
- * <p>Given an undirected graph with {@code n} vertices labeled {@code 0} to {@code n - 1},
- * an array {@code edges} where each {@code edges[i] = [u, v]} denotes a bidirectional edge
- * between {@code u} and {@code v}, and two vertices {@code source} and {@code destination},
- * return {@code true} if there is a valid path from {@code source} to {@code destination},
- * or {@code false} otherwise.
+ * Given an undirected graph with n vertices labeled 0 to n - 1,
+ * an array edges where each edges[i] = [u, v] denotes a bidirectional edge
+ * between u and v, and two vertices source and destination,
+ * return true if there is a valid path from source to destination,
+ * or false otherwise.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= n &lt;= 2 * 10^5</li>
- *   <li>0 &lt;= edges.length &lt;= 2 * 10^5</li>
- *   <li>0 &lt;= u, v, source, destination &lt; n</li>
- *   <li>No duplicate edges and no self-edges.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 2 * 10^5
+ * - 0 <= edges.length <= 2 * 10^5
+ * - 0 <= u, v, source, destination < n
+ * - No duplicate edges and no self-edges.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 3, edges = [[0,1],[1,2],[2,0]], source = 0, destination = 2
  * Output: true
  * Explanation: Vertex 0 connects directly to 2 via edge [2,0] (and also via 0 -> 1 -> 2),
@@ -28,9 +25,8 @@ package com.example.coding.graphs.exercises.must;
  * Output: false
  * Explanation: The edges form two disconnected components: {0, 1, 2} and {3, 4, 5}.
  * Since 0 and 5 lie in different components, no path connects them.
- * </pre>
  *
- * <p>Technique: Undirected Adjacency List representation (adding both (u, v) and (v, u) edges)
+ * Technique: Undirected Adjacency List representation (adding both (u, v) and (v, u) edges)
  * combined with graph reachability. (Graphs.md: "# Representation")
  */
 public class FindIfPathExistsInGraph {

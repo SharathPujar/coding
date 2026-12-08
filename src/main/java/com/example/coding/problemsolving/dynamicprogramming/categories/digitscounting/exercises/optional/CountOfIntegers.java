@@ -3,21 +3,18 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.digitsco
 /**
  * Count of Integers
  *
- * <p>Given two numeric strings {@code num1} and {@code num2} representing non-negative integers
- * with {@code num1 <= num2}, and two integers {@code minSum} and {@code maxSum}, return the count
- * of integers {@code x} such that {@code num1 <= x <= num2} and
- * {@code minSum <= digitSum(x) <= maxSum}. Since the answer can be large, return it modulo
- * {@code 1_000_000_007}.
+ * Given two numeric strings num1 and num2 representing non-negative integers
+ * with num1 <= num2, and two integers minSum and maxSum, return the count
+ * of integers x such that num1 <= x <= num2 and
+ * minSum <= digitSum(x) <= maxSum. Since the answer can be large, return it modulo
+ * 1_000_000_007.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= num1.length <= num2.length <= 22}</li>
- *   <li>{@code 1 <= minSum <= maxSum <= 400}</li>
- *   <li>{@code num1} and {@code num2} do not have leading zeros.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= num1.length <= num2.length <= 22
+ * - 1 <= minSum <= maxSum <= 400
+ * - num1 and num2 do not have leading zeros.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: num1 = "1", num2 = "12", minSum = 1, maxSum = 8
  * Output: 11
  * Explanation: Digit sums of 1..12 are 1, 2, 3, 4, 5, 6, 7, 8, 9, 1, 2, 3;
@@ -27,21 +24,20 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.digitsco
  * Output: 5
  * Explanation: Integers 1, 2, 3, 4, 5 have digit sums 1, 2, 3, 4, 5, all within [1, 5],
  * giving 5 valid integers.
- * </pre>
  *
- * <p>Technique practised: String-bounded Digit DP with {@code dp[index][tight][sum]} and modulo
- * accumulation (see {@code DigitsCounting.md}: "Examples -> Count of Integers").
+ * Technique practised: String-bounded Digit DP with dp[index][tight][sum] and modulo
+ * accumulation (see DigitsCounting.md: "Examples -> Count of Integers").
  */
 public class CountOfIntegers {
 
     /**
-     * Counts integers in {@code [num1, num2]} whose digit sum lies in {@code [minSum, maxSum]}.
+     * Counts integers in [num1, num2] whose digit sum lies in [minSum, maxSum].
      *
      * @param num1   inclusive lower bound as a decimal string
      * @param num2   inclusive upper bound as a decimal string
      * @param minSum minimum allowed digit sum
      * @param maxSum maximum allowed digit sum
-     * @return count modulo {@code 1_000_000_007}
+     * @return count modulo 1_000_000_007
      */
     public static int count(String num1, String num2, int minSum, int maxSum) {
         // TODO: Implement Digit DP over string digits tracking (index, tight, sum)

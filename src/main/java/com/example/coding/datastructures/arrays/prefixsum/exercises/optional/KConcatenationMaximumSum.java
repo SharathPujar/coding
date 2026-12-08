@@ -3,21 +3,18 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.optional;
 /**
  * K-Concatenation Maximum Sum (LeetCode 1191).
  *
- * <p>Given an integer array {@code arr} and an integer {@code k}, modify the
- * array by repeating it {@code k} times. Return the maximum sub-array sum in
- * the modified array. Note that the length of the sub-array can be {@code 0}
- * and its sum in that case is {@code 0}. Since the answer can be very large,
- * return it modulo {@code 10^9 + 7}.
+ * Given an integer array arr and an integer k, modify the
+ * array by repeating it k times. Return the maximum sub-array sum in
+ * the modified array. Note that the length of the sub-array can be 0
+ * and its sum in that case is 0. Since the answer can be very large,
+ * return it modulo 10^9 + 7.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= arr.length <= 10^5}</li>
- *   <li>{@code 1 <= k <= 10^5}</li>
- *   <li>{@code -10^4 <= arr[i] <= 10^4}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= arr.length <= 10^5
+ * - 1 <= k <= 10^5
+ * - -10^4 <= arr[i] <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: arr = [1, 2], k = 3
  * Output: 9
  * Explanation: Concatenating gives [1, 2, 1, 2, 1, 2]; since all elements are positive, the entire array sums to 3 * (1 + 2) = 9.
@@ -25,15 +22,14 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.optional;
  * Input: arr = [1, -2, 1], k = 5
  * Output: 2
  * Explanation: Total array sum is 0, so the best subarray [1, 1] spans the end of one copy and start of the next for sum 1 + 1 = 2.
- * </pre>
  *
- * <p>Technique: Kadane's Algorithm + Prefix/Suffix Sums across k copies
- * ({@code PrefixSum.md} section: "Applied > K-Concatenation Sum - Not needed for Interviews").
+ * Technique: Kadane's Algorithm + Prefix/Suffix Sums across k copies
+ * (PrefixSum.md section: "Applied > K-Concatenation Sum - Not needed for Interviews").
  */
 public class KConcatenationMaximumSum {
 
     /**
-     * Computes the maximum subarray sum (possibly empty) in {@code arr} repeated {@code k} times, mod 10^9 + 7.
+     * Computes the maximum subarray sum (possibly empty) in arr repeated k times, mod 10^9 + 7.
      *
      * @param arr the base integer array
      * @param k   number of concatenations

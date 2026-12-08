@@ -3,31 +3,25 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.dpontree
 /**
  * Unique Binary Search Trees (LeetCode 96).
  *
- * <p>Given an integer {@code n}, return the number of structurally unique BSTs
- * (binary search trees) which have exactly {@code n} nodes of unique values
- * from {@code 1} to {@code n}.</p>
+ * Given an integer n, return the number of structurally unique BSTs
+ * (binary search trees) which have exactly n nodes of unique values
+ * from 1 to n.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= n &lt;= 19</li>
- * </ul>
- * </p>
+ * Constraints:
+ * - 0 <= n <= 19
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  n = 3
  * Output: 5
  * Explanation: Choosing each value in [1..3] as root: root 1 gives G(0)*G(2) = 2, root 2 gives G(1)*G(1) = 1,
- *              and root 3 gives G(2)*G(0) = 2, for a total of 2 + 1 + 2 = 5 structurally unique BSTs.
+ * and root 3 gives G(2)*G(0) = 2, for a total of 2 + 1 + 2 = 5 structurally unique BSTs.
  *
  * Input:  n = 1
  * Output: 1
  * Explanation: With a single node (value 1), there is only 1 possible BST structure (just the root).
- * </pre>
- * </p>
  *
- * <p>Technique: Pattern 5 - Counting by tree shape
- * (see {@code DPOnTrees.md}, section "Pattern 5: Counting by tree shape").</p>
+ * Technique: Pattern 5 - Counting by tree shape
+ * (see DPOnTrees.md, section "Pattern 5: Counting by tree shape").
  */
 public class UniqueBinarySearchTrees {
 

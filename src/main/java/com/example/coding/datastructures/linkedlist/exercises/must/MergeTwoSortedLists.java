@@ -7,29 +7,25 @@ import java.util.Objects;
 /**
  * Problem: Merge Two Sorted Lists
  *
- * <p>You are given the heads of two sorted linked lists {@code list1} and {@code list2}.
+ * You are given the heads of two sorted linked lists list1 and list2.
  * Merge the two lists into one sorted list by splicing together the nodes of the first two lists,
  * and return the head of the merged linked list.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes in both lists is in the range [0, 50]</li>
- *   <li>-100 <= Node.val <= 100</li>
- *   <li>Both {@code list1} and {@code list2} are sorted in non-decreasing order</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes in both lists is in the range [0, 50]
+ * - -100 <= Node.val <= 100
+ * - Both list1 and list2 are sorted in non-decreasing order
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: list1 = [1, 2, 4], list2 = [1, 3, 4]<br>
- *       Output: [1, 1, 2, 3, 4, 4]<br>
- *       Explanation: Compare current heads and append the smaller node each step: 1 (list1), 1 (list2), 2 (list1), 3 (list2), 4 (list1), and finally the remaining 4 (list2).</li>
- *   <li>Input: list1 = [], list2 = [0]<br>
- *       Output: [0]<br>
- *       Explanation: list1 is empty (null), so the remaining non-empty list2 ([0]) is attached directly as the merged list.</li>
- * </ul>
+ * Examples:
+ * - Input: list1 = [1, 2, 4], list2 = [1, 3, 4]
+ * Output: [1, 1, 2, 3, 4, 4]
+ * Explanation: Compare current heads and append the smaller node each step: 1 (list1), 1 (list2), 2 (list1), 3 (list2), 4 (list1), and finally the remaining 4 (list2).
+ * - Input: list1 = [], list2 = [0]
+ * Output: [0]
+ * Explanation: list1 is empty (null), so the remaining non-empty list2 ([0]) is attached directly as the merged list.
  *
- * <p>Technique practised: Merging and Splitting — Two-Pointer Merge with Dummy Node
- * (see {@code LinkedList.md}, section "Patterns > Merging and Splitting > Merge Two Sorted Linked Lists").
+ * Technique practised: Merging and Splitting — Two-Pointer Merge with Dummy Node
+ * (see LinkedList.md, section "Patterns > Merging and Splitting > Merge Two Sorted Linked Lists").
  */
 public class MergeTwoSortedLists {
 

@@ -6,39 +6,33 @@ import java.util.Objects;
 /**
  * Implement Trie (Prefix Tree).
  *
- * <p>Design and execute a Trie supporting three operations:
- * <ul>
- *   <li>{@code "insert"}: Inserts {@code args[i]} into the trie.</li>
- *   <li>{@code "search"}: Returns {@code true} if {@code args[i]} was previously inserted,
- *       otherwise {@code false}.</li>
- *   <li>{@code "startsWith"}: Returns {@code true} if any previously inserted word starts
- *       with the prefix {@code args[i]}, otherwise {@code false}.</li>
- * </ul>
- * Collect and return the boolean results of all {@code "search"} and {@code "startsWith"}
+ * Design and execute a Trie supporting three operations:
+ * - "insert": Inserts args[i] into the trie.
+ * - "search": Returns true if args[i] was previously inserted,
+ * otherwise false.
+ * - "startsWith": Returns true if any previously inserted word starts
+ * with the prefix args[i], otherwise false.
+ * Collect and return the boolean results of all "search" and "startsWith"
  * operations in the order they appear.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code operations.length == args.length}</li>
- *   <li>Strings consist of lowercase English letters (and may be empty).</li>
- * </ul>
+ * Constraints:
+ * - operations.length == args.length
+ * - Strings consist of lowercase English letters (and may be empty).
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * operations = ["insert", "search", "search", "startsWith", "insert", "search"]
  * args       = ["apple",  "apple",  "app",    "app",        "app",    "app"]
  * Output: [true, false, true, true]
  * Explanation: After inserting "apple", search("apple") is true, search("app") is false (prefix only),
- *   and startsWith("app") is true. After inserting "app", search("app") becomes true.
+ * and startsWith("app") is true. After inserting "app", search("app") becomes true.
  *
  * operations = ["insert", "insert", "search", "startsWith", "search"]
  * args       = ["car",    "card",   "ca",     "card",       "cards"]
  * Output: [false, true, false]
  * Explanation: After inserting "car" and "card", "ca" is only a prefix so search("ca") is false,
- *   startsWith("card") is true, and "cards" is not in the trie so search("cards") is false.
- * </pre>
+ * startsWith("card") is true, and "cards" is not in the trie so search("cards") is false.
  *
- * <p>Technique: Basic Trie Node, Insert, and Search (Trie.md - Implementation: Node, Insert, Search).
+ * Technique: Basic Trie Node, Insert, and Search (Trie.md - Implementation: Node, Insert, Search).
  */
 public class ImplementTrie {
 

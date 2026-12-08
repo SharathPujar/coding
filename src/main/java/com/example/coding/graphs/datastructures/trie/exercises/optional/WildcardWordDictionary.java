@@ -6,38 +6,32 @@ import java.util.Objects;
 /**
  * Design Add and Search Words Data Structure.
  *
- * <p>Execute a sequence of {@code "addWord"} and {@code "search"} operations on a Trie-backed
+ * Execute a sequence of "addWord" and "search" operations on a Trie-backed
  * word dictionary:
- * <ul>
- *   <li>{@code "addWord"}: Adds {@code args[i]} to the dictionary.</li>
- *   <li>{@code "search"}: Returns {@code true} if any word in the dictionary matches
- *       {@code args[i]}, where {@code '.'} may match any single lowercase letter.</li>
- * </ul>
- * Collect and return the boolean results of all {@code "search"} operations in order.
+ * - "addWord": Adds args[i] to the dictionary.
+ * - "search": Returns true if any word in the dictionary matches
+ * args[i], where '.' may match any single lowercase letter.
+ * Collect and return the boolean results of all "search" operations in order.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code operations.length == args.length}</li>
- *   <li>Added words consist of lowercase English letters {@code 'a'-'z'}.</li>
- *   <li>Search patterns consist of {@code 'a'-'z'} and {@code '.'}.</li>
- * </ul>
+ * Constraints:
+ * - operations.length == args.length
+ * - Added words consist of lowercase English letters 'a'-'z'.
+ * - Search patterns consist of 'a'-'z' and '.'.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * operations = ["addWord", "addWord", "addWord", "search", "search", "search", "search"]
  * args       = ["bad",     "dad",     "mad",     "pad",    "bad",    ".ad",    "b.."]
  * Output: [false, true, true, true]
  * Explanation: After adding "bad", "dad", and "mad", "pad" has no match (false), "bad" matches
- *   exactly (true), ".ad" matches "bad"/"dad"/"mad" (true), and "b.." matches "bad" (true).
+ * exactly (true), ".ad" matches "bad"/"dad"/"mad" (true), and "b.." matches "bad" (true).
  *
  * operations = ["addWord", "addWord", "search", "search", "search"]
  * args       = ["a",       "ab",      ".",      "..",     "..."]
  * Output: [true, true, false]
  * Explanation: "." matches the 1-letter word "a" (true), ".." matches the 2-letter word "ab" (true),
- *   and "..." matches nothing because no 3-letter word was added (false).
- * </pre>
+ * and "..." matches nothing because no 3-letter word was added (false).
  *
- * <p>Technique: Trie Insertion and Backtracking Search over Edges (Trie.md - Implementation: Node, Insert, Search).
+ * Technique: Trie Insertion and Backtracking Search over Edges (Trie.md - Implementation: Node, Insert, Search).
  */
 public class WildcardWordDictionary {
 

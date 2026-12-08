@@ -7,30 +7,26 @@ import java.util.Objects;
 /**
  * Problem: Flatten a Multilevel Doubly Linked List
  *
- * <p>You are given a doubly linked list where each node has {@code prev}, {@code next}, and an
- * optional {@code child} pointer pointing to a separate doubly linked list. Flatten the list so
+ * You are given a doubly linked list where each node has prev, next, and an
+ * optional child pointer pointing to a separate doubly linked list. Flatten the list so
  * that all nodes appear in a single-level doubly linked list (depth-first order: child list is
- * spliced in right after its parent node and before {@code parent.next}). Set all {@code child}
- * pointers to {@code null}.
+ * spliced in right after its parent node and before parent.next). Set all child
+ * pointers to null.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes does not exceed 1000</li>
- *   <li>1 <= Node.val <= 10^5</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes does not exceed 1000
+ * - 1 <= Node.val <= 10^5
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: 1-2-3-4-5-6 with child 7-8-9-10 on 3, and child 11-12 on 8<br>
- *       Output: [1, 2, 3, 7, 8, 11, 12, 9, 10, 4, 5, 6]<br>
- *       Explanation: Following 1 -> 2 -> 3, splice 3's child (7 -> 8 -> ...) before 4; at 8, splice its child (11 -> 12) before 9 -> 10, then continue after 10 to 4 -> 5 -> 6 with all child pointers set to null.</li>
- *   <li>Input: null<br>
- *       Output: []<br>
- *       Explanation: An empty list has no nodes to traverse or splice, so flattening returns null ([]).</li>
- * </ul>
+ * Examples:
+ * - Input: 1-2-3-4-5-6 with child 7-8-9-10 on 3, and child 11-12 on 8
+ * Output: [1, 2, 3, 7, 8, 11, 12, 9, 10, 4, 5, 6]
+ * Explanation: Following 1 -> 2 -> 3, splice 3's child (7 -> 8 -> ...) before 4; at 8, splice its child (11 -> 12) before 9 -> 10, then continue after 10 to 4 -> 5 -> 6 with all child pointers set to null.
+ * - Input: null
+ * Output: []
+ * Explanation: An empty list has no nodes to traverse or splice, so flattening returns null ([]).
  *
- * <p>Technique practised: Flattening Linked Lists — Depth-First Stack / Recursive Splicing
- * (see {@code LinkedList.md}, section "Patterns > Flattening Linked Lists > Flatten a Multilevel Doubly Linked List").
+ * Technique practised: Flattening Linked Lists — Depth-First Stack / Recursive Splicing
+ * (see LinkedList.md, section "Patterns > Flattening Linked Lists > Flatten a Multilevel Doubly Linked List").
  */
 public class FlattenMultilevelDoublyLinkedList {
 

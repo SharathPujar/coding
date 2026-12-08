@@ -7,19 +7,16 @@ import java.util.List;
 /**
  * Non-decreasing Subsequences (LeetCode 491).
  *
- * <p>Given an integer array {@code nums}, return all the different possible non-decreasing
+ * Given an integer array nums, return all the different possible non-decreasing
  * subsequences of the given array with at least two elements. You may return the answer in any
  * order. Note that the array may contain duplicate values, and duplicate subsequences must not be
  * included.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= nums.length <= 15}</li>
- *   <li>{@code -100 <= nums[i] <= 100}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 15
+ * - -100 <= nums[i] <= 100
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [4, 6, 7, 7]
  * Output: [[4, 6], [4, 6, 7], [4, 6, 7, 7], [4, 7], [4, 7, 7], [6, 7], [6, 7, 7], [7, 7]]
  * Explanation: Keeping elements in index order with >= 2 non-decreasing values gives 8 unique
@@ -29,10 +26,9 @@ import java.util.List;
  * Output: [[4, 4]]
  * Explanation: Only indices 0 and 1 form a non-decreasing pair [4, 4]; every later element
  * (3, 2, 1) is strictly smaller than all preceding elements.
- * </pre>
  *
- * <p>Technique practised: Backtracking subset/subsequence generation with per-level duplicate
- * pruning ({@code BacktrackCompleteSearch.md}, section "Backtracking" — Subsets II pattern).
+ * Technique practised: Backtracking subset/subsequence generation with per-level duplicate
+ * pruning (BacktrackCompleteSearch.md, section "Backtracking" — Subsets II pattern).
  */
 public class NonDecreasingSubsequences {
 

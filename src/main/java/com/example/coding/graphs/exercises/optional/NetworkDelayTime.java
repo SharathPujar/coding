@@ -3,23 +3,20 @@ package com.example.coding.graphs.exercises.optional;
 /**
  * Network Delay Time
  *
- * <p>You are given a network of {@code n} nodes, labeled from {@code 1} to {@code n},
- * and a list of travel times as directed weighted edges {@code times[i] = (u, v, w)},
- * where {@code u} is the source node, {@code v} is the target node, and {@code w} is
- * the time it takes for a signal to travel from {@code u} to {@code v}.
- * We send a signal from a given node {@code k}. Return the minimum time it takes for
- * all {@code n} nodes to receive the signal. If it is impossible for all {@code n} nodes
- * to receive the signal, return {@code -1}.
+ * You are given a network of n nodes, labeled from 1 to n,
+ * and a list of travel times as directed weighted edges times[i] = (u, v, w),
+ * where u is the source node, v is the target node, and w is
+ * the time it takes for a signal to travel from u to v.
+ * We send a signal from a given node k. Return the minimum time it takes for
+ * all n nodes to receive the signal. If it is impossible for all n nodes
+ * to receive the signal, return -1.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= k &lt;= n &lt;= 100</li>
- *   <li>1 &lt;= times.length &lt;= 6000</li>
- *   <li>0 &lt;= w &lt;= 100</li>
- * </ul>
+ * Constraints:
+ * - 1 <= k <= n <= 100
+ * - 1 <= times.length <= 6000
+ * - 0 <= w <= 100
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: times = [[2,1,1],[2,3,1],[3,4,1]], n = 4, k = 2
  * Output: 2
  * Explanation: Starting from node 2 (time 0), the signal reaches nodes 1 and 3 in 1 unit
@@ -29,9 +26,8 @@ package com.example.coding.graphs.exercises.optional;
  * Output: -1
  * Explanation: The only edge goes from 1 to 2, so a signal starting at node 2 has no
  * outgoing edges and can never reach node 1.
- * </pre>
  *
- * <p>Technique: Single-source Shortest Path in a weighted directed graph (Dijkstra's algorithm).
+ * Technique: Single-source Shortest Path in a weighted directed graph (Dijkstra's algorithm).
  * (Graphs.md: "# Shortest Paths")
  */
 public class NetworkDelayTime {

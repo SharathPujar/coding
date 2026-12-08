@@ -5,18 +5,15 @@ import java.util.Objects;
 /**
  * Practice Problem: Minimum Window Substring
  *
- * <p>Given two strings {@code s} and {@code t}, return the minimum window substring of {@code s}
- * such that every character in {@code t} (including duplicates) is included in the window.
- * If there is no such substring, return the empty string {@code ""}.
+ * Given two strings s and t, return the minimum window substring of s
+ * such that every character in t (including duplicates) is included in the window.
+ * If there is no such substring, return the empty string "".
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= s.length(), t.length() <= 10^5}</li>
- *   <li>{@code s} and {@code t} consist of uppercase and lowercase English letters.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= s.length(), t.length() <= 10^5
+ * - s and t consist of uppercase and lowercase English letters.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: s = "ADOBECODEBANC", t = "ABC"
  * Output: "BANC"
  * Explanation: Valid windows containing 'A', 'B', and 'C' include "ADOBEC" (indices 0..5, len 6),
@@ -26,19 +23,18 @@ import java.util.Objects;
  * Output: ""
  * Explanation: t requires two 'a' characters, while s has only one 'a' (length 1 < 2),
  * so no substring can satisfy the required character counts.
- * </pre>
  *
- * <p>Technique: Variable Size Sliding Window (expand until valid, shrink to minimize)
- * (see {@code SlidingWindow.md} -> Patterns -> Variable Size Sliding Window).
+ * Technique: Variable Size Sliding Window (expand until valid, shrink to minimize)
+ * (see SlidingWindow.md -> Patterns -> Variable Size Sliding Window).
  */
 public class MinimumWindowSubstring {
 
     /**
-     * Finds the shortest substring of {@code s} containing all characters of {@code t}.
+     * Finds the shortest substring of s containing all characters of t.
      *
      * @param s the source string
      * @param t the required characters string
-     * @return the minimum window substring, or {@code ""} if none exists
+     * @return the minimum window substring, or "" if none exists
      */
     public static String minWindow(String s, String t) {
         // TODO: Implement using a variable-size sliding window with character frequency tracking.

@@ -5,19 +5,16 @@ import java.util.Arrays;
 /**
  * Unbounded Knapsack
  *
- * <p>Given {@code n} item types where the {@code i}-th type has weight {@code weights[i]} and
- * value {@code values[i]}, and a knapsack of capacity {@code capacity}, find the maximum total
+ * Given n item types where the i-th type has weight weights[i] and
+ * value values[i], and a knapsack of capacity capacity, find the maximum total
  * value achievable. Each item type may be chosen an unlimited number of times.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= capacity <= 10^4}</li>
- *   <li>{@code weights.length == values.length}</li>
- *   <li>{@code weights[i] >= 1}, {@code values[i] >= 0}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= capacity <= 10^4
+ * - weights.length == values.length
+ * - weights[i] >= 1, values[i] >= 0
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: capacity = 100, weights = [1, 50], values = [1, 30]
  * Output: 100
  * Explanation: Item 0 (weight 1, value 1) can be reused 100 times for value 100, beating item 1 (weight 50, value 30, at most 60 for two).
@@ -25,9 +22,8 @@ import java.util.Arrays;
  * Input: capacity = 8, weights = [1, 3, 4, 5], values = [10, 40, 50, 70]
  * Output: 110
  * Explanation: Taking item 1 (weight 3, value 40) and item 3 (weight 5, value 70) fills capacity 3 + 5 = 8 for maximum value 40 + 70 = 110.
- * </pre>
  *
- * <p>Technique: Unbounded Knapsack (see {@code Knapsack.md} section "Unbounded Knapsack").
+ * Technique: Unbounded Knapsack (see Knapsack.md section "Unbounded Knapsack").
  */
 public class UnboundedKnapsack {
 

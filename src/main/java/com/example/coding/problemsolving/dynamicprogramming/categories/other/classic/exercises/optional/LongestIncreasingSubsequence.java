@@ -5,26 +5,22 @@ import java.util.Arrays;
 /**
  * Longest Increasing Subsequence
  *
- * <p>Given an integer array {@code nums}, return the length of the longest strictly increasing
+ * Given an integer array nums, return the length of the longest strictly increasing
  * subsequence.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= nums.length &lt;= 2500</li>
- *   <li>-10^4 &lt;= nums[i] &lt;= 10^4</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 2500
+ * - -10^4 <= nums[i] <= 10^4
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: nums = [10, 9, 2, 5, 3, 7, 101, 18]<br>
- *       Output: 4<br>
- *       Explanation: LIS lengths ending at each index are [1, 1, 1, 2, 2, 3, 4, 4]; picking indices 2, 4, 5, 6 yields [2, 3, 7, 101] of length 4.</li>
- *   <li>Input: nums = [0, 1, 0, 3, 2, 3]<br>
- *       Output: 4<br>
- *       Explanation: LIS lengths ending at each index are [1, 2, 1, 3, 3, 4]; picking indices 0, 1, 4, 5 yields [0, 1, 2, 3] of length 4.</li>
- * </ul>
+ * Examples:
+ * - Input: nums = [10, 9, 2, 5, 3, 7, 101, 18]
+ * Output: 4
+ * Explanation: LIS lengths ending at each index are [1, 1, 1, 2, 2, 3, 4, 4]; picking indices 2, 4, 5, 6 yields [2, 3, 7, 101] of length 4.
+ * - Input: nums = [0, 1, 0, 3, 2, 3]
+ * Output: 4
+ * Explanation: LIS lengths ending at each index are [1, 2, 1, 3, 3, 4]; picking indices 0, 1, 4, 5 yields [0, 1, 2, 3] of length 4.
  *
- * <p>Technique: Longest Increasing Subsequence DP / patience sorting
+ * Technique: Longest Increasing Subsequence DP / patience sorting
  * (Classic.md - "Longest Increasing Subsequence").
  */
 public class LongestIncreasingSubsequence {

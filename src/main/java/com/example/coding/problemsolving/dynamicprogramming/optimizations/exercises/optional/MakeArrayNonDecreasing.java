@@ -3,43 +3,38 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
 /**
  * Make Array Non-Decreasing (Minimum L1 Cost)
  *
- * <p>Given an integer array {@code nums}, in one operation you may increment or decrement any
- * element by {@code 1} at cost {@code 1}. Return the minimum total cost
- * {@code sum_{i=0}^{n-1} |nums[i] - b[i]|} to obtain a non-decreasing array {@code b} satisfying
- * {@code b[0] <= b[1] <= ... <= b[n - 1]}.
+ * Given an integer array nums, in one operation you may increment or decrement any
+ * element by 1 at cost 1. Return the minimum total cost
+ * sum_{i=0}^{n-1} |nums[i] - b[i]| to obtain a non-decreasing array b satisfying
+ * b[0] <= b[1] <= ... <= b[n - 1].
  *
- * <p>The prefix-minimum DP cost function {@code f_i(x)} is convex and piecewise linear with integer
- * slopes, which can be maintained in {@code O(n log n)} time using a max-heap of slope-change
+ * The prefix-minimum DP cost function f_i(x) is convex and piecewise linear with integer
+ * slopes, which can be maintained in O(n log n) time using a max-heap of slope-change
  * points (Slope Trick).
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= nums.length <= 2 * 10^5}</li>
- *   <li>{@code -10^9 <= nums[i] <= 10^9}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 2 * 10^5
+ * - -10^9 <= nums[i] <= 10^9
  *
- * <p>Examples:
- * <ul>
- *   <li>
- *     Input: {@code nums = [3, 1, 2]}<br>
- *     Output: {@code 2}<br>
- *     Explanation: Adjusting {@code nums} to {@code [1, 1, 2]} (or {@code [2, 2, 2]}) costs
- *     {@code |3 - 1| + |1 - 1| + |2 - 2| = 2}; fixing the inversion {@code (3, 1)} requires at least 3 - 1 = 2.
- *   </li>
- *   <li>
- *     Input: {@code nums = [1, 5, 2, 6, 3]}<br>
- *     Output: {@code 6}<br>
- *     Explanation: Adjusting {@code nums} to {@code [1, 2, 2, 3, 3]} gives total L1 cost
- *     {@code |1 - 1| + |5 - 2| + |2 - 2| + |6 - 3| + |3 - 3| = 0 + 3 + 0 + 3 + 0 = 6}.
- *   </li>
- * </ul>
+ * Examples:
+ * -
+ * Input: nums = [3, 1, 2]
+ * Output: 2
+ * Explanation: Adjusting nums to [1, 1, 2] (or [2, 2, 2]) costs
+ * |3 - 1| + |1 - 1| + |2 - 2| = 2; fixing the inversion (3, 1) requires at least 3 - 1 = 2.
  *
- * <p>Technique practised: <b>Slope Trick</b> (Optimizations.md, Section 14).
+ * -
+ * Input: nums = [1, 5, 2, 6, 3]
+ * Output: 6
+ * Explanation: Adjusting nums to [1, 2, 2, 3, 3] gives total L1 cost
+ * |1 - 1| + |5 - 2| + |2 - 2| + |6 - 3| + |3 - 3| = 0 + 3 + 0 + 3 + 0 = 6.
+ *
+ * Technique practised: Slope Trick (Optimizations.md, Section 14).
  */
 public class MakeArrayNonDecreasing {
 
     /**
-     * Returns the minimum L1 modification cost to make {@code nums} non-decreasing.
+     * Returns the minimum L1 modification cost to make nums non-decreasing.
      *
      * @param nums input integer array
      * @return minimum total cost

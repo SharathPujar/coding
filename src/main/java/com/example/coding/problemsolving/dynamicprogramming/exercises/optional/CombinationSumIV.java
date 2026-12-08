@@ -5,20 +5,17 @@ import java.util.Arrays;
 /**
  * Combination Sum IV
  *
- * <p>Given an array of distinct positive integers {@code nums} and a target integer {@code target},
- * return the number of possible ordered combinations (sequences) that add up to {@code target}.
+ * Given an array of distinct positive integers nums and a target integer target,
+ * return the number of possible ordered combinations (sequences) that add up to target.
  * Note that different sequences are counted as different combinations.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= nums.length &lt;= 200</li>
- *   <li>1 &lt;= nums[i] &lt;= 1000</li>
- *   <li>0 &lt;= target &lt;= 1000</li>
- *   <li>The answer fits in a 32-bit signed integer.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 200
+ * - 1 <= nums[i] <= 1000
+ * - 0 <= target <= 1000
+ * - The answer fits in a 32-bit signed integer.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 2, 3], target = 4
  * Output: 7
  * Explanation: Starting from dp[0] = 1, we get dp[1] = 1, dp[2] = 2, dp[3] = 4, and
@@ -27,11 +24,10 @@ import java.util.Arrays;
  *
  * Input: nums = [9], target = 3
  * Output: 0
- * Explanation: The only coin value 9 exceeds target 3 (3 - 9 &lt; 0), so no sequence can sum to 3.
- * </pre>
+ * Explanation: The only coin value 9 exceeds target 3 (3 - 9 < 0), so no sequence can sum to 3.
  *
- * <p>Technique: Counting problems (calculating the number of possible solutions) — see
- * {@code DynamicProgramming.md} section "Categories -&gt; Counting problems".
+ * Technique: Counting problems (calculating the number of possible solutions) — see
+ * DynamicProgramming.md section "Categories -> Counting problems".
  */
 public class CombinationSumIV {
 

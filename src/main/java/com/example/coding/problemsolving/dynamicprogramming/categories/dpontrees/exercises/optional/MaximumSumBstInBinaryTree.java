@@ -6,35 +6,29 @@ import java.util.Queue;
 /**
  * Maximum Sum BST in Binary Tree (LeetCode 1373).
  *
- * <p>Given a binary tree {@code root}, return the maximum sum of all keys of any
+ * Given a binary tree root, return the maximum sum of all keys of any
  * subtree which is also a Binary Search Tree (BST). A subtree is a BST if every
  * node in its left subtree has a key strictly less than the node's key, every node
  * in its right subtree has a key strictly greater than the node's key, and both
- * left and right subtrees are also BSTs. An empty subtree is a valid BST with sum 0.</p>
+ * left and right subtrees are also BSTs. An empty subtree is a valid BST with sum 0.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes is in the range [0, 4 * 10^4].</li>
- *   <li>-4 * 10^4 &lt;= Node.val &lt;= 4 * 10^4</li>
- * </ul>
- * </p>
+ * Constraints:
+ * - Number of nodes is in the range [0, 4 * 10^4].
+ * - -4 * 10^4 <= Node.val <= 4 * 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  root = [1, 4, 3, 2, 4, 2, 5, null, null, null, null, null, null, 4, 6]
  * Output: 20
  * Explanation: Subtree rooted at 3 (nodes 3, 2, 5, 4, 6) is a valid BST with sum 3 + 2 + 5 + 4 + 6 = 20.
- *              Left subtree at 4 is invalid since its right child equals 4, and root 1 fails BST ordering.
+ * Left subtree at 4 is invalid since its right child equals 4, and root 1 fails BST ordering.
  *
  * Input:  root = [-4, -2, -5]
  * Output: 0
- * Explanation: Only the leaf subtrees [-2] and [-5] are valid BSTs (root -4 is invalid since -2 &gt; -4 and -5 &lt; -4).
- *              Because both have negative sums and an empty subtree is a valid BST with sum 0, the maximum sum is 0.
- * </pre>
- * </p>
+ * Explanation: Only the leaf subtrees [-2] and [-5] are valid BSTs (root -4 is invalid since -2 > -4 and -5 < -4).
+ * Because both have negative sums and an empty subtree is a valid BST with sum 0, the maximum sum is 0.
  *
- * <p>Technique: Pattern 4 - Subtree summary tuple (validity plus aggregates)
- * (see {@code DPOnTrees.md}, section "Pattern 4: Subtree summary tuple (validity plus aggregates)").</p>
+ * Technique: Pattern 4 - Subtree summary tuple (validity plus aggregates)
+ * (see DPOnTrees.md, section "Pattern 4: Subtree summary tuple (validity plus aggregates)").
  */
 public class MaximumSumBstInBinaryTree {
 

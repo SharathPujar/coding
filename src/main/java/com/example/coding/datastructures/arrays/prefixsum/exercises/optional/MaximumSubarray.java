@@ -3,18 +3,15 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.optional;
 /**
  * Maximum Subarray (LeetCode 53).
  *
- * <p>Given an integer array {@code nums}, find the contiguous non-empty
+ * Given an integer array nums, find the contiguous non-empty
  * subarray (containing at least one number) which has the largest sum and
  * return its sum.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 10^5}</li>
- *   <li>{@code -10^4 <= nums[i] <= 10^4}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 10^5
+ * - -10^4 <= nums[i] <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]
  * Output: 6
  * Explanation: Subarray [4, -1, 2, 1] (indices 3..6) achieves the largest sum: 4 - 1 + 2 + 1 = 6.
@@ -22,10 +19,9 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.optional;
  * Input: nums = [5, 4, -1, 7, 8]
  * Output: 23
  * Explanation: Taking the whole array [5, 4, -1, 7, 8] yields 5 + 4 - 1 + 7 + 8 = 23, since keeping -1 connects [5, 4] and [7, 8] for a higher total.
- * </pre>
  *
- * <p>Technique: Kadane's Algorithm (Prefix Sum / Dynamic Programming)
- * ({@code PrefixSum.md} section: "Applied > With Dynamic Programming > Kadane's Algorithm for Maximum Subarray Sum").
+ * Technique: Kadane's Algorithm (Prefix Sum / Dynamic Programming)
+ * (PrefixSum.md section: "Applied > With Dynamic Programming > Kadane's Algorithm for Maximum Subarray Sum").
  */
 public class MaximumSubarray {
 

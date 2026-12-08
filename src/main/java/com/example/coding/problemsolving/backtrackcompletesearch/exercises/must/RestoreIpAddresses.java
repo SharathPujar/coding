@@ -7,19 +7,16 @@ import java.util.List;
 /**
  * Restore IP Addresses (LeetCode 93).
  *
- * <p>A valid IP address consists of exactly four integers separated by single dots. Each integer is
- * between {@code 0} and {@code 255} (inclusive) and cannot have leading zeros. Given a string
- * {@code s} containing only digits, return all possible valid IP addresses that can be formed by
- * inserting dots into {@code s}. You may not reorder or remove any digits in {@code s}.
+ * A valid IP address consists of exactly four integers separated by single dots. Each integer is
+ * between 0 and 255 (inclusive) and cannot have leading zeros. Given a string
+ * s containing only digits, return all possible valid IP addresses that can be formed by
+ * inserting dots into s. You may not reorder or remove any digits in s.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= s.length <= 20}</li>
- *   <li>{@code s} consists of digits only.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= s.length <= 20
+ * - s consists of digits only.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: s = "25525511135"
  * Output: ["255.255.11.135", "255.255.111.35"]
  * Explanation: To partition 11 digits into 4 octets <= 255, the first two octets must be "255"
@@ -29,10 +26,9 @@ import java.util.List;
  * Output: ["0.0.0.0"]
  * Explanation: Each '0' must form its own single-digit octet because multi-digit octets
  * starting with '0' (such as "00") have invalid leading zeros.
- * </pre>
  *
- * <p>Technique practised: String partitioning backtracking with prefix validity checks
- * ({@code BacktrackCompleteSearch.md}, section "Backtracking" — Palindrome Partitioning pattern).
+ * Technique practised: String partitioning backtracking with prefix validity checks
+ * (BacktrackCompleteSearch.md, section "Backtracking" — Palindrome Partitioning pattern).
  */
 public class RestoreIpAddresses {
 

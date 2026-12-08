@@ -3,19 +3,16 @@ package com.example.coding.datastructures.hashtable.exercises.optional;
 /**
  * Contains Duplicate II.
  *
- * <p>Given an integer array {@code nums} and an integer {@code k}, return {@code true} if there
- * are two distinct indices {@code i} and {@code j} in the array such that {@code nums[i] ==
- * nums[j]} and {@code abs(i - j) <= k}.
+ * Given an integer array nums and an integer k, return true if there
+ * are two distinct indices i and j in the array such that nums[i] ==
+ * nums[j] and abs(i - j) <= k.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= nums.length &lt;= 10^5</li>
- *   <li>-10^9 &lt;= nums[i] &lt;= 10^9</li>
- *   <li>0 &lt;= k &lt;= 10^5</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 10^5
+ * - -10^9 <= nums[i] <= 10^9
+ * - 0 <= k <= 10^5
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 2, 3, 1], k = 3
  * Output: true
  * Explanation: nums[0] == nums[3] == 1, and the index distance |0 - 3| = 3 is within k = 3.
@@ -24,9 +21,8 @@ package com.example.coding.datastructures.hashtable.exercises.optional;
  * Output: false
  * Explanation: Equal pairs are at indices (0, 3) for 1, (1, 4) for 2, and (2, 5) for 3;
  * each pair has distance 3, which exceeds k = 2.
- * </pre>
  *
- * <p>Technique: 6. Index Mapping (HashTable.md).
+ * Technique: 6. Index Mapping (HashTable.md).
  */
 public class ContainsDuplicateII {
 

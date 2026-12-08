@@ -3,36 +3,30 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.dpontree
 /**
  * Number of Ways to Reorder Array to Get Same BST (LeetCode 1569).
  *
- * <p>Given an array {@code nums} that represents a permutation of integers from
- * {@code 1} to {@code n}, we construct a binary search tree (BST) by inserting the
- * elements of {@code nums} in order into an initially empty BST. Return the number
- * of different ways to reorder {@code nums} so that the constructed BST is identical
- * to that formed from the original array {@code nums}, excluding the original ordering.
- * Since the answer may be very large, return it modulo {@code 10^9 + 7}.</p>
+ * Given an array nums that represents a permutation of integers from
+ * 1 to n, we construct a binary search tree (BST) by inserting the
+ * elements of nums in order into an initially empty BST. Return the number
+ * of different ways to reorder nums so that the constructed BST is identical
+ * to that formed from the original array nums, excluding the original ordering.
+ * Since the answer may be very large, return it modulo 10^9 + 7.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= nums.length &lt;= 1000</li>
- *   <li>nums is a permutation of [1 .. nums.length].</li>
- * </ul>
- * </p>
+ * Constraints:
+ * - 1 <= nums.length <= 1000
+ * - nums is a permutation of [1 .. nums.length].
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  nums = [2, 1, 3]
  * Output: 1
  * Explanation: The root must be 2, leaving left = [1] and right = [3]; there are C(2, 1) = 2 ways to interleave them ([2, 1, 3] and [2, 3, 1]).
- *              Excluding the original array leaves 2 - 1 = 1 reordering: [2, 3, 1].
+ * Excluding the original array leaves 2 - 1 = 1 reordering: [2, 3, 1].
  *
  * Input:  nums = [3, 4, 5, 1, 2]
  * Output: 5
  * Explanation: Root is 3, splitting into left = [1, 2] (1 valid order) and right = [4, 5] (1 valid order).
- *              Interleaving the two size-2 groups gives C(4, 2) * 1 * 1 = 6 total orderings; subtracting the original gives 6 - 1 = 5.
- * </pre>
- * </p>
+ * Interleaving the two size-2 groups gives C(4, 2) * 1 * 1 = 6 total orderings; subtracting the original gives 6 - 1 = 5.
  *
- * <p>Technique: Pattern 5 - Counting by tree shape
- * (see {@code DPOnTrees.md}, section "Pattern 5: Counting by tree shape").</p>
+ * Technique: Pattern 5 - Counting by tree shape
+ * (see DPOnTrees.md, section "Pattern 5: Counting by tree shape").
  */
 public class WaysToReorderArraySameBst {
 

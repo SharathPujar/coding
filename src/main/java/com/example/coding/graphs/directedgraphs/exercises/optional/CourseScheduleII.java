@@ -5,22 +5,19 @@ import java.util.Arrays;
 /**
  * Course Schedule II
  *
- * <p>There are a total of {@code numCourses} courses you have to take, labeled from {@code 0} to
- * {@code numCourses - 1}. You are given an array {@code prerequisites} where
- * {@code prerequisites[i] = [a, b]} indicates that you must take course {@code b} first if you
- * want to take course {@code a} (directed edge {@code b -> a}).
+ * There are a total of numCourses courses you have to take, labeled from 0 to
+ * numCourses - 1. You are given an array prerequisites where
+ * prerequisites[i] = [a, b] indicates that you must take course b first if you
+ * want to take course a (directed edge b -> a).
  *
- * <p>Return the ordering of courses you should take to finish all courses. If there are many valid
+ * Return the ordering of courses you should take to finish all courses. If there are many valid
  * answers, return any of them. If it is impossible to finish all courses, return an empty array.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= numCourses <= 2000}</li>
- *   <li>{@code 0 <= prerequisites.length <= numCourses * (numCourses - 1)}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= numCourses <= 2000
+ * - 0 <= prerequisites.length <= numCourses * (numCourses - 1)
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  numCourses = 2, prerequisites = [[1, 0]]
  * Output: [0, 1]
  * Explanation: Edge 0 -> 1 requires taking course 0 before course 1, yielding [0, 1].
@@ -28,15 +25,14 @@ import java.util.Arrays;
  * Input:  numCourses = 4, prerequisites = [[1, 0], [2, 0], [3, 1], [3, 2]]
  * Output: [0, 1, 2, 3] (or [0, 2, 1, 3])
  * Explanation: Course 0 has no prerequisites and unlocks courses 1 and 2 (taken in either order),
- *              and course 3 requires both 1 and 2 to be completed first.
+ * and course 3 requires both 1 and 2 to be completed first.
  *
  * Input:  numCourses = 2, prerequisites = [[1, 0], [0, 1]]
  * Output: []
  * Explanation: Courses 0 and 1 form a cycle (0 -> 1 -> 0), so no valid ordering exists.
- * </pre>
  *
- * <p>Technique: Topological Sort (DFS post-order stack or Kahn's BFS with cycle check) — see
- * {@code DirectedGraphs.md} section "Topological Sort".
+ * Technique: Topological Sort (DFS post-order stack or Kahn's BFS with cycle check) — see
+ * DirectedGraphs.md section "Topological Sort".
  */
 public class CourseScheduleII {
 

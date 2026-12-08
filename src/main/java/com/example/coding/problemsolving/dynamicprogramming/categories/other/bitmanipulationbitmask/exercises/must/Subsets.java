@@ -9,32 +9,28 @@ import java.util.List;
 /**
  * Subsets (Power Set via Bitmask)
  *
- * <p>Given an integer array {@code nums} of unique elements, return all possible subsets (the
+ * Given an integer array nums of unique elements, return all possible subsets (the
  * power set). The solution set must not contain duplicate subsets, and subsets may be returned in
  * any order.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 10} (or {@code 0 <= nums.length <= 10} for edge cases)</li>
- *   <li>{@code -10 <= nums[i] <= 10}</li>
- *   <li>All the numbers of {@code nums} are unique.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 10 (or 0 <= nums.length <= 10 for edge cases)
+ * - -10 <= nums[i] <= 10
+ * - All the numbers of nums are unique.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 2, 3]
  * Output: [[], [1], [2], [1, 2], [3], [1, 3], [2, 3], [1, 2, 3]]
  * Explanation: Bitmasks 000 (0) through 111 (7) enumerate all 2^3 = 8 subsets by
- *              including nums[i] when bit i is set (e.g., 000 -> [], 011 -> [1, 2], 111 -> [1, 2, 3]).
+ * including nums[i] when bit i is set (e.g., 000 -> [], 011 -> [1, 2], 111 -> [1, 2, 3]).
  *
  * Input: nums = [0]
  * Output: [[], [0]]
  * Explanation: Bitmasks 0 (bit 0 unset -> []) and 1 (bit 0 set -> [0]) enumerate all 2^1 = 2 subsets.
- * </pre>
  *
- * <p>Technique practised: Representing and enumerating subsets using a binary Bit Mask
- * from {@code 0} to {@code (1 << n) - 1}
- * (see {@code BitManipulationBitmask.md} - "Key Concepts: Bit Mask").
+ * Technique practised: Representing and enumerating subsets using a binary Bit Mask
+ * from 0 to (1 << n) - 1
+ * (see BitManipulationBitmask.md - "Key Concepts: Bit Mask").
  */
 public class Subsets {
 

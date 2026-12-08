@@ -5,24 +5,21 @@ import java.util.Arrays;
 /**
  * Corporate Flight Bookings (LeetCode 1109).
  *
- * <p>There are {@code n} flights that are labeled from {@code 1} to {@code n}.
- * You are given an array of flight bookings {@code bookings}, where
- * {@code bookings[i] = [first, last, seats]} represents a booking for flights
- * {@code first} through {@code last} (inclusive) with {@code seats} seats
+ * There are n flights that are labeled from 1 to n.
+ * You are given an array of flight bookings bookings, where
+ * bookings[i] = [first, last, seats] represents a booking for flights
+ * first through last (inclusive) with seats seats
  * reserved for each flight in the range.
- * Return an array {@code answer} of length {@code n}, where {@code answer[i]}
- * is the total number of seats reserved for flight {@code i + 1}.
+ * Return an array answer of length n, where answer[i]
+ * is the total number of seats reserved for flight i + 1.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n <= 2 * 10^4}</li>
- *   <li>{@code 0 <= bookings.length <= 2 * 10^4}</li>
- *   <li>{@code 1 <= first <= last <= n}</li>
- *   <li>{@code 1 <= seats <= 10^4}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 2 * 10^4
+ * - 0 <= bookings.length <= 2 * 10^4
+ * - 1 <= first <= last <= n
+ * - 1 <= seats <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: bookings = [[1, 2, 10], [2, 3, 20], [2, 5, 25]], n = 5
  * Output: [10, 55, 45, 25, 25]
  * Explanation: Flight totals accumulate overlapping bookings: [10, 10+20+25, 20+25, 25, 25] = [10, 55, 45, 25, 25].
@@ -30,10 +27,9 @@ import java.util.Arrays;
  * Input: bookings = [[1, 2, 10], [2, 2, 15]], n = 2
  * Output: [10, 25]
  * Explanation: Flight 1 gets 10 seats from booking [1, 2, 10]; flight 2 gets 10 + 15 = 25 seats from both bookings.
- * </pre>
  *
- * <p>Technique: Difference Array with Prefix Sum reconstruction
- * ({@code PrefixSum.md} section: "Basic > Range Updates - No need for Interviews > Difference Arrays").
+ * Technique: Difference Array with Prefix Sum reconstruction
+ * (PrefixSum.md section: "Basic > Range Updates - No need for Interviews > Difference Arrays").
  */
 public class CorporateFlightBookings {
 

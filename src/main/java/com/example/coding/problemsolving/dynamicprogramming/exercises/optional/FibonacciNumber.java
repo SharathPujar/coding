@@ -3,21 +3,18 @@ package com.example.coding.problemsolving.dynamicprogramming.exercises.optional;
 /**
  * Fibonacci Number
  *
- * <p>The Fibonacci numbers, commonly denoted {@code F(n)}, form a sequence such that each number is
- * the sum of the two preceding ones, starting from {@code 0} and {@code 1}. Given {@code n},
- * calculate {@code F(n)} where {@code F(0) = 0}, {@code F(1) = 1}, and
- * {@code F(n) = F(n - 1) + F(n - 2)} for {@code n > 1}.
+ * The Fibonacci numbers, commonly denoted F(n), form a sequence such that each number is
+ * the sum of the two preceding ones, starting from 0 and 1. Given n,
+ * calculate F(n) where F(0) = 0, F(1) = 1, and
+ * F(n) = F(n - 1) + F(n - 2) for n > 1.
  *
- * <p>Practice allocating a DP array of size {@code n + 1} so {@code dp[0]} holds the base case and
- * {@code dp[i]} aligns directly with {@code F(i)}.
+ * Practice allocating a DP array of size n + 1 so dp[0] holds the base case and
+ * dp[i] aligns directly with F(i).
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= n &lt;= 30</li>
- * </ul>
+ * Constraints:
+ * - 0 <= n <= 30
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 2
  * Output: 1
  * Explanation: Given dp[0] = 0 and dp[1] = 1, dp[2] = dp[1] + dp[0] = 1 + 0 = 1.
@@ -26,10 +23,9 @@ package com.example.coding.problemsolving.dynamicprogramming.exercises.optional;
  * Output: 3
  * Explanation: Computing forward from dp[0] = 0, dp[1] = 1 gives dp[2] = 1, dp[3] = 2,
  * and dp[4] = dp[3] + dp[2] = 2 + 1 = 3.
- * </pre>
  *
- * <p>Technique: DP array sizing {@code n + 1} (base case handling &amp; indexing alignment) — see
- * {@code DynamicProgramming.md} section "Observations -&gt; 1. DP size - why n+1?".
+ * Technique: DP array sizing n + 1 (base case handling & indexing alignment) — see
+ * DynamicProgramming.md section "Observations -> 1. DP size - why n+1?".
  */
 public class FibonacciNumber {
 

@@ -3,27 +3,22 @@ package com.example.coding.graphs.exercises.optional;
 /**
  * Find the Town Judge
  *
- * <p>In a town, there are {@code n} people labeled from {@code 1} to {@code n}.
+ * In a town, there are n people labeled from 1 to n.
  * There is a rumor that one of these people is secretly the town judge.
  * If the town judge exists, then:
- * <ol>
- *   <li>The town judge trusts nobody.</li>
- *   <li>Everybody (except for the town judge) trusts the town judge.</li>
- *   <li>There is exactly one person that satisfies properties 1 and 2.</li>
- * </ol>
- * Given an edge list {@code trust} where {@code trust[i] = [a, b]} represents that person
- * {@code a} trusts person {@code b}, return the label of the town judge if they exist
- * and can be identified, or {@code -1} otherwise.
+ * - The town judge trusts nobody.
+ * - Everybody (except for the town judge) trusts the town judge.
+ * - There is exactly one person that satisfies properties 1 and 2.
+ * Given an edge list trust where trust[i] = [a, b] represents that person
+ * a trusts person b, return the label of the town judge if they exist
+ * and can be identified, or -1 otherwise.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= n &lt;= 1000</li>
- *   <li>0 &lt;= trust.length &lt;= 10^4</li>
- *   <li>All pairs in trust are unique and {@code a != b}.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 1000
+ * - 0 <= trust.length <= 10^4
+ * - All pairs in trust are unique and a != b.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 2, trust = [[1,2]]
  * Output: 2
  * Explanation: Person 2 trusts nobody (out-degree 0) and is trusted by everyone else
@@ -33,9 +28,8 @@ package com.example.coding.graphs.exercises.optional;
  * Output: -1
  * Explanation: Person 3 is trusted by both 1 and 2, but trusts person 1 ([3,1], out-degree 1),
  * while 1 and 2 each trust 3, so nobody satisfies both conditions.
- * </pre>
  *
- * <p>Technique: Edge List representation and in-degree / out-degree counting in a directed graph.
+ * Technique: Edge List representation and in-degree / out-degree counting in a directed graph.
  * (Graphs.md: "# Representation")
  */
 public class FindTownJudge {

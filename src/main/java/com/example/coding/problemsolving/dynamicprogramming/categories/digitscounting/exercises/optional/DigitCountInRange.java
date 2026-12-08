@@ -3,18 +3,15 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.digitsco
 /**
  * Digit Count in Range
  *
- * <p>Given a single digit {@code d} ({@code 0 <= d <= 9}) and two integers {@code low} and
- * {@code high}, return the number of times digit {@code d} occurs in all integers in the inclusive
- * range {@code [low, high]}.
+ * Given a single digit d (0 <= d <= 9) and two integers low and
+ * high, return the number of times digit d occurs in all integers in the inclusive
+ * range [low, high].
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= d <= 9}</li>
- *   <li>{@code 0 <= low <= high <= 2 * 10^8}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= d <= 9
+ * - 0 <= low <= high <= 2 * 10^8
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: d = 1, low = 1, high = 13
  * Output: 6
  * Explanation: Digit 1 appears in 1 (1), 10 (1), 11 (2), 12 (1), and 13 (1), totaling 6.
@@ -23,21 +20,20 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.digitsco
  * Output: 35
  * Explanation: Digit 3 appears 0 times in the hundreds place, 20 times in the tens place
  * (130..139 and 230..239), and 15 times in the units place (103..193 and 203..243), totaling 35.
- * </pre>
  *
- * <p>Technique practised: Generalized digit-occurrence counting across a range {@code [low, high]}
- * with leading-zero awareness when {@code d == 0} (see {@code DigitsCounting.md}:
+ * Technique practised: Generalized digit-occurrence counting across a range [low, high]
+ * with leading-zero awareness when d == 0 (see DigitsCounting.md:
  * "Concept -> Statement" and "Examples -> Number of Digit One").
  */
 public class DigitCountInRange {
 
     /**
-     * Counts occurrences of digit {@code d} across all integers in {@code [low, high]}.
+     * Counts occurrences of digit d across all integers in [low, high].
      *
-     * @param d    target digit {@code 0..9}
+     * @param d    target digit 0..9
      * @param low  inclusive lower bound
      * @param high inclusive upper bound
-     * @return total occurrences of {@code d} in {@code [low, high]}
+     * @return total occurrences of d in [low, high]
      */
     public static int digitsCount(int d, int low, int high) {
         // TODO: Implement Digit DP tracking (index, tight, started, count) and subtract

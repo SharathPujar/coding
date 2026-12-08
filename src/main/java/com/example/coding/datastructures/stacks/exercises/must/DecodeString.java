@@ -5,20 +5,17 @@ import java.util.Objects;
 /**
  * Decode String.
  *
- * <p>Given an encoded string {@code s}, return its decoded string. The encoding rule is
- * {@code k[encoded_string]}, where the {@code encoded_string} inside the square brackets is
- * repeated exactly {@code k} times. Nested brackets are allowed, and {@code k} is guaranteed to be
+ * Given an encoded string s, return its decoded string. The encoding rule is
+ * k[encoded_string], where the encoded_string inside the square brackets is
+ * repeated exactly k times. Nested brackets are allowed, and k is guaranteed to be
  * a positive integer.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= s.length <= 30}</li>
- *   <li>{@code s} consists of lowercase English letters, digits, and square brackets {@code '['}, {@code ']'}</li>
- *   <li>{@code k} is in the range {@code [1, 300]}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= s.length <= 30
+ * - s consists of lowercase English letters, digits, and square brackets '[', ']'
+ * - k is in the range [1, 300]
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  s = "3[a]2[bc]"
  * Output: "aaabcbc"
  * Explanation: "3[a]" expands to "aaa" and "2[bc]" expands to "bcbc"; concatenating them gives "aaabcbc".
@@ -26,9 +23,8 @@ import java.util.Objects;
  * Input:  s = "3[a2[c]]"
  * Output: "accaccacc"
  * Explanation: Inner "2[c]" expands to "cc", so "a2[c]" becomes "acc"; repeating "acc" 3 times gives "accaccacc".
- * </pre>
  *
- * <p>Technique: Expression evaluation (Stacks.md -> Patterns -> Expression evaluation).
+ * Technique: Expression evaluation (Stacks.md -> Patterns -> Expression evaluation).
  */
 public class DecodeString {
 

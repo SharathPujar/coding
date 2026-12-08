@@ -6,19 +6,16 @@ import java.util.List;
 /**
  * Top K Frequent Words.
  *
- * <p>Given an array of strings {@code words} and an integer {@code k}, return the {@code k} most
+ * Given an array of strings words and an integer k, return the k most
  * frequent strings. Sort the answer by frequency from highest to lowest, breaking ties by
  * lexicographical order (smallest word first).
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= words.length &lt;= 500</li>
- *   <li>0 &lt;= k &lt;= number of unique words</li>
- *   <li>{@code words[i]} consists of lowercase English letters.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= words.length <= 500
+ * - 0 <= k <= number of unique words
+ * - words[i] consists of lowercase English letters.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: words = ["i", "love", "leetcode", "i", "love", "coding"], k = 2
  * Output: ["i", "love"]
  * Explanation: Frequencies are "i": 2, "love": 2, "leetcode": 1, "coding": 1; "i" and
@@ -28,9 +25,8 @@ import java.util.List;
  * Output: ["the", "is", "sunny", "day"]
  * Explanation: Word counts are "the": 4, "is": 3, "sunny": 2, "day": 1; sorting from
  * highest to lowest frequency gives ["the", "is", "sunny", "day"].
- * </pre>
  *
- * <p>Technique: 8. Map + Heap Pattern (HashTable.md).
+ * Technique: 8. Map + Heap Pattern (HashTable.md).
  */
 public class TopKFrequentWords {
 

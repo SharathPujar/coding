@@ -5,35 +5,30 @@ import java.util.Arrays;
 /**
  * House Robber
  *
- * <p>You are a professional robber planning to rob houses along a street. Each house has a certain
- * amount of money stashed, represented by a non-negative integer array {@code nums}. Adjacent
+ * You are a professional robber planning to rob houses along a street. Each house has a certain
+ * amount of money stashed, represented by a non-negative integer array nums. Adjacent
  * houses have security systems connected, so robbing two adjacent houses on the same night will
  * alert the police. Return the maximum amount of money you can rob without alerting the police.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= nums.length <= 100}</li>
- *   <li>{@code 0 <= nums[i] <= 400}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 100
+ * - 0 <= nums[i] <= 400
  *
- * <p>Examples:
- * <ul>
- *   <li>
- *     Input: {@code nums = [1, 2, 3, 1]}<br>
- *     Output: {@code 4}<br>
- *     Explanation: Robbing non-adjacent houses at indices 0 and 2 yields {@code 1 + 3 = 4}, beating
- *     indices 1 and 3 ({@code 2 + 1 = 3}); intermediate best totals are {@code [1, 2, 4, 4]}.
- *   </li>
- *   <li>
- *     Input: {@code nums = [2, 7, 9, 3, 1]}<br>
- *     Output: {@code 12}<br>
- *     Explanation: Robbing non-adjacent houses at indices 0, 2, and 4 yields {@code 2 + 9 + 1 = 12},
- *     beating alternatives like indices 1 and 3 ({@code 7 + 3 = 10}); intermediate bests are {@code [2, 7, 11, 11, 12]}.
- *   </li>
- * </ul>
+ * Examples:
+ * -
+ * Input: nums = [1, 2, 3, 1]
+ * Output: 4
+ * Explanation: Robbing non-adjacent houses at indices 0 and 2 yields 1 + 3 = 4, beating
+ * indices 1 and 3 (2 + 1 = 3); intermediate best totals are [1, 2, 4, 4].
  *
- * <p>Technique: Linear Recurrence Relation / Sequential Dependency (Fibonacci-style take/skip state transition)
- * (see {@code Linear.md} -> "Characteristics" and "Examples -> Fibonacci Sequence").
+ * -
+ * Input: nums = [2, 7, 9, 3, 1]
+ * Output: 12
+ * Explanation: Robbing non-adjacent houses at indices 0, 2, and 4 yields 2 + 9 + 1 = 12,
+ * beating alternatives like indices 1 and 3 (7 + 3 = 10); intermediate bests are [2, 7, 11, 11, 12].
+ *
+ * Technique: Linear Recurrence Relation / Sequential Dependency (Fibonacci-style take/skip state transition)
+ * (see Linear.md -> "Characteristics" and "Examples -> Fibonacci Sequence").
  */
 public class HouseRobber {
 

@@ -3,27 +3,23 @@ package com.example.coding.datastructures.linkedlist.exercises.must;
 /**
  * Problem: Linked List Cycle II (Find Cycle Start)
  *
- * <p>Given the head of a linked list, return the node where the cycle begins. If there is no
- * cycle, return {@code null}. Do not modify the linked list.
+ * Given the head of a linked list, return the node where the cycle begins. If there is no
+ * cycle, return null. Do not modify the linked list.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes is in the range [0, 10^4]</li>
- *   <li>-10^5 <= Node.val <= 10^5</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes is in the range [0, 10^4]
+ * - -10^5 <= Node.val <= 10^5
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: head = [3, 2, 0, -4] with tail connected to index 1<br>
- *       Output: node with value 2<br>
- *       Explanation: Slow and fast pointers first meet inside the cycle at -4; resetting one pointer to head (3) and advancing both 1 step at a time (3 -> 2 and -4 -> 2) meets at index 1, Node(2).</li>
- *   <li>Input: head = [1] with no cycle<br>
- *       Output: null<br>
- *       Explanation: Node 1 has next == null, so the list terminates immediately with no cycle and returns null.</li>
- * </ul>
+ * Examples:
+ * - Input: head = [3, 2, 0, -4] with tail connected to index 1
+ * Output: node with value 2
+ * Explanation: Slow and fast pointers first meet inside the cycle at -4; resetting one pointer to head (3) and advancing both 1 step at a time (3 -> 2 and -4 -> 2) meets at index 1, Node(2).
+ * - Input: head = [1] with no cycle
+ * Output: null
+ * Explanation: Node 1 has next == null, so the list terminates immediately with no cycle and returns null.
  *
- * <p>Technique practised: Cycle Detection — Floyd's Two-Phase Cycle Start Detection
- * (see {@code LinkedList.md}, section "Patterns > Cycle Detection > Find the Starting Node of the Cycle").
+ * Technique practised: Cycle Detection — Floyd's Two-Phase Cycle Start Detection
+ * (see LinkedList.md, section "Patterns > Cycle Detection > Find the Starting Node of the Cycle").
  */
 public class LinkedListCycleStart {
 
@@ -37,10 +33,10 @@ public class LinkedListCycleStart {
     }
 
     /**
-     * Finds and returns the node where the cycle begins, or {@code null} if no cycle exists.
+     * Finds and returns the node where the cycle begins, or null if no cycle exists.
      *
      * @param head the head of the singly linked list
-     * @return the entry node of the cycle, or {@code null}
+     * @return the entry node of the cycle, or null
      */
     public static ListNode detectCycle(ListNode head) {
         // TODO: Detect meeting point with slow/fast pointers, then reset one pointer to head

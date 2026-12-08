@@ -6,21 +6,17 @@ import java.util.Queue;
 /**
  * Binary Tree Maximum Path Sum (LeetCode 124).
  *
- * <p>A path in a binary tree is a sequence of nodes where each pair of adjacent nodes
+ * A path in a binary tree is a sequence of nodes where each pair of adjacent nodes
  * has an edge connecting them. A node can appear at most once in the path, and the path
  * does not need to pass through the root. The path sum is the sum of the node values
  * in the path. Given the root of a non-empty binary tree, return the maximum path sum
- * of any non-empty path.</p>
+ * of any non-empty path.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes is in the range [1, 3 * 10^4].</li>
- *   <li>-1000 &lt;= Node.val &lt;= 1000</li>
- * </ul>
- * </p>
+ * Constraints:
+ * - Number of nodes is in the range [1, 3 * 10^4].
+ * - -1000 <= Node.val <= 1000
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  root = [1, 2, 3]
  * Output: 6
  * Explanation: The optimal path goes from left child 2 through root 1 to right child 3 (2 -> 1 -> 3), giving 2 + 1 + 3 = 6.
@@ -28,12 +24,10 @@ import java.util.Queue;
  * Input:  root = [-10, 9, 20, null, null, 15, 7]
  * Output: 42
  * Explanation: The optimal path is 15 -> 20 -> 7 with sum 15 + 20 + 7 = 42.
- *              Extending upward through root -10 to reach 9 adds -10 + 9 = -1, lowering the sum to 34.
- * </pre>
- * </p>
+ * Extending upward through root -10 to reach 9 adds -10 + 9 = -1, lowering the sum to 34.
  *
- * <p>Technique: Pattern 1 - Return one value, collect the answer at every node
- * (see {@code DPOnTrees.md}, section "Pattern 1: Return one value, collect the answer at every node").</p>
+ * Technique: Pattern 1 - Return one value, collect the answer at every node
+ * (see DPOnTrees.md, section "Pattern 1: Return one value, collect the answer at every node").
  */
 public class BinaryTreeMaxPathSum {
 

@@ -5,32 +5,28 @@ import java.util.*;
 /**
  * Infix to Postfix (Reverse Polish Notation) Conversion.
  *
- * <p>Given a valid infix arithmetic expression containing non-negative integers (which may
- * have multiple digits), binary operators {@code '+'}, {@code '-'}, {@code '*'}, {@code '/'},
- * parentheses {@code '('}, {@code ')'}, and optional whitespace, convert it into a
+ * Given a valid infix arithmetic expression containing non-negative integers (which may
+ * have multiple digits), binary operators '+', '-', '*', '/',
+ * parentheses '(', ')', and optional whitespace, convert it into a
  * single-space-separated postfix (RPN) expression string.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= expression.length() <= 10^4}</li>
- *   <li>All binary operators are left-associative, with {@code '*', '/'} having higher
- *       precedence than {@code '+', '-'}.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= expression.length() <= 10^4
+ * - All binary operators are left-associative, with '*', '/' having higher
+ * precedence than '+', '-'.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  "3 + 5 * 2"
  * Output: "3 5 2 * +"
  * Explanation: Operands 3, 5, 2 are emitted in order; '*' has higher precedence
- *              than '+', so '*' is popped before '+' at the end.
+ * than '+', so '*' is popped before '+' at the end.
  *
  * Input:  "(3 + 5) * 2"
  * Output: "3 5 + 2 *"
  * Explanation: Parentheses force '+' to pop at ')' yielding "3 5 +",
- *              before 2 and '*' are appended to form "3 5 + 2 *".
- * </pre>
+ * before 2 and '*' are appended to form "3 5 + 2 *".
  *
- * <p>Technique: Shunting-Yard Algorithm with an operator stack
+ * Technique: Shunting-Yard Algorithm with an operator stack
  * (see ExpressionEvaluation.md: "Intermediate Expression Evaluation — Convert Infix Expression
  * to Postfix (Reverse Polish Notation - RPN)").
  */

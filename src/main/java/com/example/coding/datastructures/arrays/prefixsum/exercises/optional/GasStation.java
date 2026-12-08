@@ -3,22 +3,19 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.optional;
 /**
  * Gas Station (LeetCode 134).
  *
- * <p>There are {@code n} gas stations along a circular route, where the amount
- * of gas at the {@code i}-th station is {@code gas[i]}. You have a car with an
- * unlimited gas tank and it costs {@code cost[i]} of gas to travel from the
- * {@code i}-th station to its next {@code (i + 1)}-th station. Return the
+ * There are n gas stations along a circular route, where the amount
+ * of gas at the i-th station is gas[i]. You have a car with an
+ * unlimited gas tank and it costs cost[i] of gas to travel from the
+ * i-th station to its next (i + 1)-th station. Return the
  * starting gas station's index if you can travel around the circuit once in the
- * clockwise direction, otherwise return {@code -1}. If there exists a solution,
+ * clockwise direction, otherwise return -1. If there exists a solution,
  * it is guaranteed to be unique.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n == gas.length == cost.length <= 10^5}</li>
- *   <li>{@code 0 <= gas[i], cost[i] <= 10^4}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n == gas.length == cost.length <= 10^5
+ * - 0 <= gas[i], cost[i] <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: gas = [1, 2, 3, 4, 5], cost = [3, 4, 5, 1, 2]
  * Output: 3
  * Explanation: Net gas per step is [-2, -2, -2, +3, +3]; starting at index 3, the tank runs 0 -> 3 -> 6 -> 4 -> 2 -> 0 and finishes the loop.
@@ -26,10 +23,9 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.optional;
  * Input: gas = [2, 3, 4], cost = [3, 4, 3]
  * Output: -1
  * Explanation: Total gas is 2 + 3 + 4 = 9 while total cost is 3 + 4 + 3 = 10 (net -1), so no starting station can complete the circuit.
- * </pre>
  *
- * <p>Technique: Prefix Net Surplus + Greedy Start Reset
- * ({@code PrefixSum.md} section: "Applied > With Greedy").
+ * Technique: Prefix Net Surplus + Greedy Start Reset
+ * (PrefixSum.md section: "Applied > With Greedy").
  */
 public class GasStation {
 

@@ -7,18 +7,15 @@ import java.util.PriorityQueue;
 /**
  * Sliding Window Median.
  *
- * <p>Given an integer array {@code nums} and an integer {@code k}, there is a sliding window of
- * size {@code k} moving from the very left of the array to the very right. Return an array of the
+ * Given an integer array nums and an integer k, there is a sliding window of
+ * size k moving from the very left of the array to the very right. Return an array of the
  * median of each window as it moves one position to the right.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= k &lt;= nums.length &lt;= 10^5</li>
- *   <li>-2^31 &lt;= nums[i] &lt;= 2^31 - 1</li>
- * </ul>
+ * Constraints:
+ * - 1 <= k <= nums.length <= 10^5
+ * - -2^31 <= nums[i] <= 2^31 - 1
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 3, -1, -3, 5, 3, 6, 7], k = 3
  * Output: [1.0, -1.0, -1.0, 3.0, 5.0, 6.0]
  * Explanation: Sorted 3-element windows and medians: [-1, 1, 3]->1.0, [-3, -1, 3]->-1.0,
@@ -28,9 +25,8 @@ import java.util.PriorityQueue;
  * Output: [2.5, 2.5, 3.0, 2.5, 2.5, 2.5]
  * Explanation: Each 4-element window's median averages its two middle sorted values:
  * [1,2,3,4]->2.5, [2,2,3,4]->2.5, [2,3,3,4]->3.0, and the last three sort to [1,2,3,4]->2.5.
- * </pre>
  *
- * <p>Technique: Two Heaps (PriorityQueue.md &rarr; Patterns &rarr; Two Heaps) using a max-heap for
+ * Technique: Two Heaps (PriorityQueue.md -> Patterns -> Two Heaps) using a max-heap for
  * the smaller half and a min-heap for the larger half.
  */
 public class SlidingWindowMedian {

@@ -3,39 +3,35 @@ package com.example.coding.graphs.strongconnectivity.exercises.optional;
 /**
  * Problem: Check if a Directed Graph is Strongly Connected
  *
- * <p>Given {@code n} vertices labeled {@code 0} to {@code n - 1} and a list of directed
- * {@code edges} where {@code edges[i] = [u, v]} represents a directed edge from {@code u} to
- * {@code v}, determine whether the graph is strongly connected. A directed graph is strongly
- * connected if there is a directed path from every vertex to every other vertex in the graph.</p>
+ * Given n vertices labeled 0 to n - 1 and a list of directed
+ * edges where edges[i] = [u, v] represents a directed edge from u to
+ * v, determine whether the graph is strongly connected. A directed graph is strongly
+ * connected if there is a directed path from every vertex to every other vertex in the graph.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n <= 10^4}</li>
- *   <li>{@code 0 <= edges.length <= 10^5}</li>
- *   <li>{@code 0 <= u, v < n}</li>
- * </ul></p>
+ * Constraints:
+ * - 1 <= n <= 10^4
+ * - 0 <= edges.length <= 10^5
+ * - 0 <= u, v < n
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  n = 4, edges = [[0, 1], [1, 2], [2, 3], [3, 0]]
  * Output: true
  * Explanation: The edges form a directed cycle 0 -> 1 -> 2 -> 3 -> 0 covering all
- *              4 vertices, so there is a directed path between every pair of vertices.
+ * 4 vertices, so there is a directed path between every pair of vertices.
  *
  * Input:  n = 3, edges = [[0, 1], [1, 2]]
  * Output: false
  * Explanation: The edges form a one-way chain 0 -> 1 -> 2; vertex 2 cannot reach 0 or 1
- *              (and 1 cannot reach 0), so the graph is not strongly connected.
- * </pre></p>
+ * (and 1 cannot reach 0), so the graph is not strongly connected.
  *
- * <p>Technique: Strong Connectivity definition and Kosaraju's Algorithm (see StrongConnectivity.md:
- * "Strong Connectivity" and "Kosaraju's Algorithm").</p>
+ * Technique: Strong Connectivity definition and Kosaraju's Algorithm (see StrongConnectivity.md:
+ * "Strong Connectivity" and "Kosaraju's Algorithm").
  */
 public class IsStronglyConnected {
 
     /**
-     * Returns {@code true} if the directed graph with {@code n} vertices and {@code edges}
-     * is strongly connected, or {@code false} otherwise.
+     * Returns true if the directed graph with n vertices and edges
+     * is strongly connected, or false otherwise.
      */
     public static boolean isStronglyConnected(int n, int[][] edges) {
         // TODO: Implement strong connectivity check (e.g., Kosaraju's two-pass DFS or reachability on G and G^T).

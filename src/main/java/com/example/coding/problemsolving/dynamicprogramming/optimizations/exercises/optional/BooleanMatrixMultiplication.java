@@ -5,47 +5,42 @@ import java.util.Arrays;
 /**
  * Boolean Matrix Multiplication (Four Russians Method)
  *
- * <p>Given two {@code n x n} boolean matrices {@code a} and {@code b}, compute their boolean
- * product {@code c} where {@code c[i][j] = OR_{k=0}^{n-1} (a[i][k] && b[k][j])}.
+ * Given two n x n boolean matrices a and b, compute their boolean
+ * product c where c[i][j] = OR_{k=0}^{n-1} (a[i][k] && b[k][j]).
  *
- * <p>Using the Four Russians Method, partition the {@code n} columns of {@code a} and rows of
- * {@code b} into blocks of size {@code m = max(1, floor(log2(n)))}. Precompute the row-OR
- * combinations for all {@code 2^m} subsets of rows in each block of {@code b}, and answer each
- * row of {@code a} by looking up and OR-ing the precomputed block results.
+ * Using the Four Russians Method, partition the n columns of a and rows of
+ * b into blocks of size m = max(1, floor(log2(n))). Precompute the row-OR
+ * combinations for all 2^m subsets of rows in each block of b, and answer each
+ * row of a by looking up and OR-ing the precomputed block results.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= n <= 512}</li>
- *   <li>{@code a} and {@code b} are {@code n x n} square matrices.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= n <= 512
+ * - a and b are n x n square matrices.
  *
- * <p>Examples:
- * <ul>
- *   <li>
- *     Input: {@code a = [[true, false], [false, true]], b = [[false, true], [true, false]]}<br>
- *     Output: {@code [[false, true], [true, false]]}<br>
- *     Explanation: {@code a} is the 2x2 identity matrix, so row 0 selects row 0 of {@code b}
- *     ({@code [false, true]}) and row 1 selects row 1 of {@code b} ({@code [true, false]}).
- *   </li>
- *   <li>
- *     Input: {@code a = [[true, true], [false, false]], b = [[true, false], [false, true]]}<br>
- *     Output: {@code [[true, true], [false, false]]}<br>
- *     Explanation: Row 0 of {@code a} ({@code [true, true]}) ORs rows 0 and 1 of {@code b}
- *     ({@code [true, false] | [false, true] = [true, true]}), while row 1 ({@code [false, false]})
- *     selects no rows of {@code b}, producing {@code [false, false]}.
- *   </li>
- * </ul>
+ * Examples:
+ * -
+ * Input: a = [[true, false], [false, true]], b = [[false, true], [true, false]]
+ * Output: [[false, true], [true, false]]
+ * Explanation: a is the 2x2 identity matrix, so row 0 selects row 0 of b
+ * ([false, true]) and row 1 selects row 1 of b ([true, false]).
  *
- * <p>Technique practised: <b>Four Russians Method</b> (Optimizations.md, Section 11).
+ * -
+ * Input: a = [[true, true], [false, false]], b = [[true, false], [false, true]]
+ * Output: [[true, true], [false, false]]
+ * Explanation: Row 0 of a ([true, true]) ORs rows 0 and 1 of b
+ * ([true, false] | [false, true] = [true, true]), while row 1 ([false, false])
+ * selects no rows of b, producing [false, false].
+ *
+ * Technique practised: Four Russians Method (Optimizations.md, Section 11).
  */
 public class BooleanMatrixMultiplication {
 
     /**
-     * Computes the boolean matrix product of square matrices {@code a} and {@code b}.
+     * Computes the boolean matrix product of square matrices a and b.
      *
-     * @param a first {@code n x n} boolean matrix
-     * @param b second {@code n x n} boolean matrix
-     * @return {@code n x n} boolean product matrix
+     * @param a first n x n boolean matrix
+     * @param b second n x n boolean matrix
+     * @return n x n boolean product matrix
      */
     public static boolean[][] multiplyBooleanMatrices(boolean[][] a, boolean[][] b) {
         // TODO: Implement using the Four Russians block precomputation method.

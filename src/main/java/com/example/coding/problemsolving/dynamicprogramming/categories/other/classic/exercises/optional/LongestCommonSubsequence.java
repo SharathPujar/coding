@@ -3,28 +3,24 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.cl
 /**
  * Longest Common Subsequence
  *
- * <p>Given two strings {@code text1} and {@code text2}, return the length of their longest common
- * subsequence. If there is no common subsequence, return {@code 0}.
+ * Given two strings text1 and text2, return the length of their longest common
+ * subsequence. If there is no common subsequence, return 0.
  * A subsequence of a string is a new string generated from the original string with some
  * characters (can be none) deleted without changing the relative order of the remaining characters.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= text1.length, text2.length &lt;= 1000</li>
- *   <li>{@code text1} and {@code text2} consist of only lowercase English characters.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= text1.length, text2.length <= 1000
+ * - text1 and text2 consist of only lowercase English characters.
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: text1 = "abcde", text2 = "ace"<br>
- *       Output: 3<br>
- *       Explanation: Matching characters at indices (0, 0) 'a', (2, 1) 'c', and (4, 2) 'e' form the longest common subsequence "ace" of length 3.</li>
- *   <li>Input: text1 = "abc", text2 = "def"<br>
- *       Output: 0<br>
- *       Explanation: The strings share no common characters, so the longest common subsequence has length 0.</li>
- * </ul>
+ * Examples:
+ * - Input: text1 = "abcde", text2 = "ace"
+ * Output: 3
+ * Explanation: Matching characters at indices (0, 0) 'a', (2, 1) 'c', and (4, 2) 'e' form the longest common subsequence "ace" of length 3.
+ * - Input: text1 = "abc", text2 = "def"
+ * Output: 0
+ * Explanation: The strings share no common characters, so the longest common subsequence has length 0.
  *
- * <p>Technique: 2D Dynamic Programming on two strings
+ * Technique: 2D Dynamic Programming on two strings
  * (Classic.md - "Longest Common Subsequence").
  */
 public class LongestCommonSubsequence {

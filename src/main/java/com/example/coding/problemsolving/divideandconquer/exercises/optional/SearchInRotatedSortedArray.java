@@ -5,44 +5,40 @@ import java.util.Arrays;
 /**
  * Search in Rotated Sorted Array.
  *
- * <p>There is an integer array {@code nums} sorted in ascending order (with distinct values)
- * that was possibly rotated at an unknown pivot index {@code k}. Given the rotated array
- * {@code nums} and an integer {@code target}, return the index of {@code target} if it is
- * in {@code nums}, or {@code -1} if it is not in {@code nums}.
+ * There is an integer array nums sorted in ascending order (with distinct values)
+ * that was possibly rotated at an unknown pivot index k. Given the rotated array
+ * nums and an integer target, return the index of target if it is
+ * in nums, or -1 if it is not in nums.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= nums.length <= 5000}</li>
- *   <li>All values of {@code nums} are unique</li>
- *   <li>Target time complexity: {@code O(log n)}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 5000
+ * - All values of nums are unique
+ * - Target time complexity: O(log n)
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: {@code nums = [4, 5, 6, 7, 0, 1, 2], target = 0}<br>
- *       Output: {@code 4}<br>
- *       Explanation: At {@code mid = 3} ({@code nums[3] = 7}), the left half {@code [4, 5, 6, 7]} is
- *       sorted and excludes {@code 0}, so the search narrows to {@code [0, 1, 2]} ({@code lo = 4, hi = 6}),
- *       then checks {@code mid = 5} ({@code 1}) and locates {@code 0} at index {@code 4}.</li>
- *   <li>Input: {@code nums = [4, 5, 6, 7, 0, 1, 2], target = 3}<br>
- *       Output: {@code -1}<br>
- *       Explanation: {@code 3} is not in {@code nums}; at {@code mid = 3} ({@code 7}), {@code 3} falls
- *       outside sorted left {@code [4, 5, 6, 7]}, and checking {@code [0, 1, 2]} at {@code mid = 5}
- *       ({@code 1}) and {@code mid = 6} ({@code 2}) exhausts the range and returns {@code -1}.</li>
- * </ul>
+ * Examples:
+ * - Input: nums = [4, 5, 6, 7, 0, 1, 2], target = 0
+ * Output: 4
+ * Explanation: At mid = 3 (nums[3] = 7), the left half [4, 5, 6, 7] is
+ * sorted and excludes 0, so the search narrows to [0, 1, 2] (lo = 4, hi = 6),
+ * then checks mid = 5 (1) and locates 0 at index 4.
+ * - Input: nums = [4, 5, 6, 7, 0, 1, 2], target = 3
+ * Output: -1
+ * Explanation: 3 is not in nums; at mid = 3 (7), 3 falls
+ * outside sorted left [4, 5, 6, 7], and checking [0, 1, 2] at mid = 5
+ * (1) and mid = 6 (2) exhausts the range and returns -1.
  *
- * <p>Technique practised: Binary Search — repeatedly halve the search space by checking
+ * Technique practised: Binary Search — repeatedly halve the search space by checking
  * which half around the midpoint is sorted and whether the target lies within it
- * (see {@code DivideAndConquer.md}, section "Classic Problems -> 3. Binary Search").
+ * (see DivideAndConquer.md, section "Classic Problems -> 3. Binary Search").
  */
 public class SearchInRotatedSortedArray {
 
     /**
-     * Searches for {@code target} in a rotated sorted array with distinct elements.
+     * Searches for target in a rotated sorted array with distinct elements.
      *
      * @param nums   rotated sorted array of distinct integers
      * @param target value to locate
-     * @return index of {@code target}, or {@code -1} if not found
+     * @return index of target, or -1 if not found
      */
     public static int search(int[] nums, int target) {
         // TODO: implement modified binary search on rotated sorted array

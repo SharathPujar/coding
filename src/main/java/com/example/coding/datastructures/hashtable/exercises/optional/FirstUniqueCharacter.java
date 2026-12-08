@@ -3,17 +3,14 @@ package com.example.coding.datastructures.hashtable.exercises.optional;
 /**
  * First Unique Character in a String.
  *
- * <p>Given a string {@code s}, find the first non-repeating character in it and return its index.
- * If it does not exist, return {@code -1}.
+ * Given a string s, find the first non-repeating character in it and return its index.
+ * If it does not exist, return -1.
  *
- * <p>Constraints:
- * <ul>
- *   <li>0 &lt;= s.length &lt;= 10^5</li>
- *   <li>{@code s} consists of only lowercase English letters.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= s.length <= 10^5
+ * - s consists of only lowercase English letters.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: s = "leetcode"
  * Output: 0
  * Explanation: Character counts are l:1, e:3, t:1, c:1, o:1, d:1; 'l' at index 0 is the
@@ -27,9 +24,8 @@ package com.example.coding.datastructures.hashtable.exercises.optional;
  * Input: s = "aabb"
  * Output: -1
  * Explanation: Both 'a' and 'b' appear twice, so no character has frequency 1.
- * </pre>
  *
- * <p>Technique: 1. Frequency Counting (HashTable.md).
+ * Technique: 1. Frequency Counting (HashTable.md).
  */
 public class FirstUniqueCharacter {
 

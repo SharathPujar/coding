@@ -7,48 +7,42 @@ import java.util.Objects;
 /**
  * Problem: LRU Cache
  *
- * <p>Design and simulate a Least Recently Used (LRU) Cache with a positive {@code capacity} that
- * supports {@code get(key)} and {@code put(key, value)} in O(1) average time complexity:
- * <ul>
- *   <li>{@code get(key)}: Return the value of the key if it exists in the cache, otherwise {@code -1}.
- *       Mark the accessed key as most recently used.</li>
- *   <li>{@code put(key, value)}: Update the value of the key if it exists, or insert the key-value
- *       pair. If inserting causes the number of keys to exceed {@code capacity}, evict the least
- *       recently used key first.</li>
- * </ul>
+ * Design and simulate a Least Recently Used (LRU) Cache with a positive capacity that
+ * supports get(key) and put(key, value) in O(1) average time complexity:
+ * - get(key): Return the value of the key if it exists in the cache, otherwise -1.
+ * Mark the accessed key as most recently used.
+ * - put(key, value): Update the value of the key if it exists, or insert the key-value
+ * pair. If inserting causes the number of keys to exceed capacity, evict the least
+ * recently used key first.
  *
- * <p>Given {@code capacity}, an array {@code operations} containing {@code "get"} or {@code "put"},
- * and corresponding {@code args} ({@code [key]} for {@code "get"}, {@code [key, value]} for
- * {@code "put"}), return a {@code List<Integer>} with one entry per operation ({@code null} for
- * {@code "put"}, and the returned integer for {@code "get"}).
+ * Given capacity, an array operations containing "get" or "put",
+ * and corresponding args ([key] for "get", [key, value] for
+ * "put"), return a List<Integer> with one entry per operation (null for
+ * "put", and the returned integer for "get").
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 <= capacity <= 3000</li>
- *   <li>0 <= key <= 10^4, 0 <= value <= 10^5</li>
- * </ul>
+ * Constraints:
+ * - 1 <= capacity <= 3000
+ * - 0 <= key <= 10^4, 0 <= value <= 10^5
  *
- * <p>Example:
- * <ul>
- *   <li>Input: capacity = 2, ops = ["put","put","get","put","get","put","get","get","get"],
- *       args = [[1,1],[2,2],[1],[3,3],[2],[4,4],[1],[3],[4]]<br>
- *       Output: [null, null, 1, null, -1, null, -1, 3, 4]<br>
- *       Explanation: put(1,1) and put(2,2) fill cache {1, 2}; get(1) returns 1 and makes 2 LRU, so put(3,3) evicts 2 (get(2) -> -1). Next, put(4,4) evicts 1 (get(1) -> -1), leaving {3, 4} (get(3) -> 3, get(4) -> 4).</li>
- * </ul>
+ * Example:
+ * - Input: capacity = 2, ops = ["put","put","get","put","get","put","get","get","get"],
+ * args = [[1,1],[2,2],[1],[3,3],[2],[4,4],[1],[3],[4]]
+ * Output: [null, null, 1, null, -1, null, -1, 3, 4]
+ * Explanation: put(1,1) and put(2,2) fill cache {1, 2}; get(1) returns 1 and makes 2 LRU, so put(3,3) evicts 2 (get(2) -> -1). Next, put(4,4) evicts 1 (get(1) -> -1), leaving {3, 4} (get(3) -> 3, get(4) -> 4).
  *
- * <p>Technique practised: Design — Doubly Linked List + HashMap for O(1) Eviction &amp; Recency
- * (see {@code LinkedList.md}, section "Patterns > Design > LRU Cache").
+ * Technique practised: Design — Doubly Linked List + HashMap for O(1) Eviction & Recency
+ * (see LinkedList.md, section "Patterns > Design > LRU Cache").
  */
 public class LruCacheSimulation {
 
     /**
-     * Executes a sequence of {@code "get"} and {@code "put"} operations on an LRU Cache of the
+     * Executes a sequence of "get" and "put" operations on an LRU Cache of the
      * given capacity and returns the per-operation outputs.
      *
      * @param capacity   maximum number of entries the cache can hold
-     * @param operations array of operation names ({@code "get"} or {@code "put"})
-     * @param args       arguments for each operation ({@code [key]} or {@code [key, value]})
-     * @return list of outputs ({@code null} for {@code "put"}, integer result for {@code "get"})
+     * @param operations array of operation names ("get" or "put")
+     * @param args       arguments for each operation ([key] or [key, value])
+     * @return list of outputs (null for "put", integer result for "get")
      */
     public static List<Integer> simulateLruCache(int capacity, String[] operations, int[][] args) {
         // TODO: Implement an O(1) LRU cache using a HashMap and a Doubly Linked List with dummy head/tail

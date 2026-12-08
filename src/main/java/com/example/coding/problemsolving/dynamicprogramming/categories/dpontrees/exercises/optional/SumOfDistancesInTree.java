@@ -5,34 +5,28 @@ import java.util.Arrays;
 /**
  * Sum of Distances in Tree (LeetCode 834).
  *
- * <p>There is an undirected connected tree with {@code n} nodes labeled from {@code 0}
- * to {@code n - 1} and {@code n - 1} edges. Given {@code n} and the array {@code edges}
- * where {@code edges[i] = [a_i, b_i]} indicates an edge between nodes {@code a_i} and
- * {@code b_i}, return an array {@code answer} of length {@code n} where {@code answer[i]}
- * is the sum of the distances between the {@code i}-th node in the tree and all other nodes.</p>
+ * There is an undirected connected tree with n nodes labeled from 0
+ * to n - 1 and n - 1 edges. Given n and the array edges
+ * where edges[i] = [a_i, b_i] indicates an edge between nodes a_i and
+ * b_i, return an array answer of length n where answer[i]
+ * is the sum of the distances between the i-th node in the tree and all other nodes.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= n &lt;= 3 * 10^4</li>
- *   <li>edges.length == n - 1</li>
- * </ul>
- * </p>
+ * Constraints:
+ * - 1 <= n <= 3 * 10^4
+ * - edges.length == n - 1
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  n = 6, edges = [[0,1],[0,2],[2,3],[2,4],[2,5]]
  * Output: [8, 12, 6, 10, 10, 10]
  * Explanation: Distances from node 0 to nodes [0..5] are [0, 1, 1, 2, 2, 2], summing to 8.
- *              Rerooting from 0 to 2 (subtree size 4) gives 8 - 4 + (6 - 4) = 6; similarly node 1 gives 12 and leaves 3, 4, 5 each give 10.
+ * Rerooting from 0 to 2 (subtree size 4) gives 8 - 4 + (6 - 4) = 6; similarly node 1 gives 12 and leaves 3, 4, 5 each give 10.
  *
  * Input:  n = 1, edges = []
  * Output: [0]
  * Explanation: With only a single node (node 0) and no other nodes, the sum of distances is [0].
- * </pre>
- * </p>
  *
- * <p>Technique: Pattern 6 - Subtree sums and rerooting
- * (see {@code DPOnTrees.md}, section "Pattern 6: Subtree sums and rerooting").</p>
+ * Technique: Pattern 6 - Subtree sums and rerooting
+ * (see DPOnTrees.md, section "Pattern 6: Subtree sums and rerooting").
  */
 public class SumOfDistancesInTree {
 

@@ -5,19 +5,16 @@ import java.util.Arrays;
 /**
  * Combination Sum IV (Ordered Permutations)
  *
- * <p>Given an array of distinct positive integers {@code nums} and a target integer
- * {@code target}, return the number of possible ordered sequences (permutations) that add up to
- * {@code target}. Each number in {@code nums} may be used an unlimited number of times.
+ * Given an array of distinct positive integers nums and a target integer
+ * target, return the number of possible ordered sequences (permutations) that add up to
+ * target. Each number in nums may be used an unlimited number of times.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= nums.length <= 200}</li>
- *   <li>{@code 1 <= nums[i] <= 1000}</li>
- *   <li>{@code 0 <= target <= 1000}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= nums.length <= 200
+ * - 1 <= nums[i] <= 1000
+ * - 0 <= target <= 1000
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 2, 3], target = 4
  * Output: 7
  * Explanation: The 7 ordered sequences summing to 4 are (1,1,1,1), (1,1,2), (1,2,1), (2,1,1), (2,2), (1,3), and (3,1).
@@ -25,10 +22,9 @@ import java.util.Arrays;
  * Input: nums = [1, 2, 5], target = 5
  * Output: 9
  * Explanation: With dp[t] = sum(dp[t - x] for x <= t), dp[0..5] = [1, 1, 2, 3, 5, 9] (8 sequences using 1s/2s plus [5]).
- * </pre>
  *
- * <p>Technique: Coin Change II loop-order contrast — amount/target outer loop and items inner
- * loop to count ordered sequences rather than combinations (see {@code Knapsack.md} section
+ * Technique: Coin Change II loop-order contrast — amount/target outer loop and items inner
+ * loop to count ordered sequences rather than combinations (see Knapsack.md section
  * "Coin Change II (Number of Ways)").
  */
 public class CombinationSumIV {

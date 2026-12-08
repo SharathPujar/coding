@@ -6,35 +6,29 @@ import java.util.Queue;
 /**
  * Largest BST Subtree (LeetCode 333).
  *
- * <p>Given the root of a binary tree, find the largest subtree (which is also a
+ * Given the root of a binary tree, find the largest subtree (which is also a
  * Binary Search Tree) and return its number of nodes. A subtree must include all of
  * its descendants. A tree is a valid BST if every node's left subtree contains only
  * values strictly less than the node's value and its right subtree contains only values
- * strictly greater than the node's value.</p>
+ * strictly greater than the node's value.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes is in the range [0, 10^4].</li>
- *   <li>-10^4 &lt;= Node.val &lt;= 10^4</li>
- * </ul>
- * </p>
+ * Constraints:
+ * - Number of nodes is in the range [0, 10^4].
+ * - -10^4 <= Node.val <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  root = [10, 5, 15, 1, 8, null, 7]
  * Output: 3
- * Explanation: Subtree [5, 1, 8] is a valid BST (1 &lt; 5 &lt; 8) of size 3.
- *              Subtree [15, null, 7] is invalid because right child 7 &lt; 15, which also invalidates the root 10 subtree.
+ * Explanation: Subtree [5, 1, 8] is a valid BST (1 < 5 < 8) of size 3.
+ * Subtree [15, null, 7] is invalid because right child 7 < 15, which also invalidates the root 10 subtree.
  *
  * Input:  root = [10, 5, 15, 1, 8, 12, 20]
  * Output: 7
- * Explanation: Left subtree [5, 1, 8] (max 8 &lt; 10) and right subtree [15, 12, 20] (min 12 &gt; 10) are both valid BSTs,
- *              so the entire 7-node tree rooted at 10 is a valid BST.
- * </pre>
- * </p>
+ * Explanation: Left subtree [5, 1, 8] (max 8 < 10) and right subtree [15, 12, 20] (min 12 > 10) are both valid BSTs,
+ * so the entire 7-node tree rooted at 10 is a valid BST.
  *
- * <p>Technique: Pattern 4 - Subtree summary tuple (validity plus aggregates)
- * (see {@code DPOnTrees.md}, section "Pattern 4: Subtree summary tuple (validity plus aggregates)").</p>
+ * Technique: Pattern 4 - Subtree summary tuple (validity plus aggregates)
+ * (see DPOnTrees.md, section "Pattern 4: Subtree summary tuple (validity plus aggregates)").
  */
 public class LargestBstSubtree {
 

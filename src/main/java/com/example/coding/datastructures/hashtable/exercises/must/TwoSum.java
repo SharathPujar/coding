@@ -5,18 +5,15 @@ import java.util.Arrays;
 /**
  * Two Sum.
  *
- * <p>Given an array of integers {@code nums} and an integer {@code target}, return indices of the
- * two numbers such that they add up to {@code target}. You may not use the same element twice, and
+ * Given an array of integers nums and an integer target, return indices of the
+ * two numbers such that they add up to target. You may not use the same element twice, and
  * you can return the answer in any order. Return an empty array if no valid pair exists.
  *
- * <p>Constraints:
- * <ul>
- *   <li>2 &lt;= nums.length &lt;= 10^4 (empty array or no-pair cases may appear in tests)</li>
- *   <li>-10^9 &lt;= nums[i], target &lt;= 10^9</li>
- * </ul>
+ * Constraints:
+ * - 2 <= nums.length <= 10^4 (empty array or no-pair cases may appear in tests)
+ * - -10^9 <= nums[i], target <= 10^9
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [2, 7, 11, 15], target = 9
  * Output: [0, 1]
  * Explanation: nums[0] + nums[1] = 2 + 7 = 9, which equals target.
@@ -25,9 +22,8 @@ import java.util.Arrays;
  * Output: [1, 2]
  * Explanation: nums[1] + nums[2] = 2 + 4 = 6, which equals target (index 0 cannot be
  * paired with itself).
- * </pre>
  *
- * <p>Technique: 2. Two-Sum / Complement Lookup (HashTable.md).
+ * Technique: 2. Two-Sum / Complement Lookup (HashTable.md).
  */
 public class TwoSum {
 

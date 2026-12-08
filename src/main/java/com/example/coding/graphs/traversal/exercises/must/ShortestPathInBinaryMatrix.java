@@ -3,26 +3,21 @@ package com.example.coding.graphs.traversal.exercises.must;
 /**
  * Shortest Path in Binary Matrix
  *
- * <p>Given an {@code n x n} binary matrix {@code grid}, return the length of the shortest clear path
- * in the matrix from the top-left cell {@code (0, 0)} to the bottom-right cell
- * {@code (n - 1, n - 1)}. If there is no clear path, return {@code -1}.
+ * Given an n x n binary matrix grid, return the length of the shortest clear path
+ * in the matrix from the top-left cell (0, 0) to the bottom-right cell
+ * (n - 1, n - 1). If there is no clear path, return -1.
  *
- * <p>A clear path is a path where:
- * <ul>
- *   <li>All visited cells of the path are {@code 0}.</li>
- *   <li>All adjacent cells of the path are 8-directionally connected (they are different and share
- *       an edge or a corner).</li>
- *   <li>The length of a clear path is the number of visited cells of this path.</li>
- * </ul>
+ * A clear path is a path where:
+ * - All visited cells of the path are 0.
+ * - All adjacent cells of the path are 8-directionally connected (they are different and share
+ * an edge or a corner).
+ * - The length of a clear path is the number of visited cells of this path.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n <= 100}</li>
- *   <li>{@code grid[r][c]} is {@code 0} or {@code 1}.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 100
+ * - grid[r][c] is 0 or 1.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: grid = [[0,1],[1,0]]
  * Output: 2
  * Explanation: Cells (0,1) and (1,0) are blocked (1), so the only clear path steps diagonally
@@ -32,9 +27,8 @@ package com.example.coding.graphs.traversal.exercises.must;
  * Output: 4
  * Explanation: The shortest 8-directional path of 0s is (0,0) -> (0,1) -> (1,2) -> (2,2)
  * (moving diagonally from (0,1) to (1,2)), visiting 4 cells.
- * </pre>
  *
- * <p>Technique: Breadth First Search (Traversal.md - "Breadth First Search" / "Applications: shortest path in graphs with unweighted edges").
+ * Technique: Breadth First Search (Traversal.md - "Breadth First Search" / "Applications: shortest path in graphs with unweighted edges").
  */
 public class ShortestPathInBinaryMatrix {
 

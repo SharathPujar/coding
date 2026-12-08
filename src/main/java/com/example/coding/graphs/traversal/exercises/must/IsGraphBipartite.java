@@ -3,25 +3,22 @@ package com.example.coding.graphs.traversal.exercises.must;
 /**
  * Is Graph Bipartite?
  *
- * <p>There is an undirected graph with {@code n} nodes, where each node is numbered between
- * {@code 0} and {@code n - 1}. You are given a 2D array {@code graph}, where {@code graph[u]} is an
- * array of nodes that node {@code u} is adjacent to. More formally, for each {@code v} in
- * {@code graph[u]}, there is an undirected edge between node {@code u} and node {@code v}. The
+ * There is an undirected graph with n nodes, where each node is numbered between
+ * 0 and n - 1. You are given a 2D array graph, where graph[u] is an
+ * array of nodes that node u is adjacent to. More formally, for each v in
+ * graph[u], there is an undirected edge between node u and node v. The
  * graph has no self-edges, no parallel edges, and may not be connected.
  *
- * <p>A graph is bipartite if the nodes can be partitioned into two independent sets {@code A} and
- * {@code B} such that every edge in the graph connects a node in set {@code A} and a node in set
- * {@code B}. Return {@code true} if and only if it is bipartite.
+ * A graph is bipartite if the nodes can be partitioned into two independent sets A and
+ * B such that every edge in the graph connects a node in set A and a node in set
+ * B. Return true if and only if it is bipartite.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= graph.length <= 100}</li>
- *   <li>{@code 0 <= graph[u].length < graph.length}</li>
- *   <li>{@code 0 <= graph[u][i] < graph.length}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= graph.length <= 100
+ * - 0 <= graph[u].length < graph.length
+ * - 0 <= graph[u][i] < graph.length
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: graph = [[1,3],[0,2],[1,3],[0,2]]
  * Output: true
  * Explanation: Coloring node 0 as A forces neighbors 1 and 3 to B, and their neighbor 2 to A;
@@ -31,9 +28,8 @@ package com.example.coding.graphs.traversal.exercises.must;
  * Output: false
  * Explanation: Nodes 0, 1, and 2 form an odd cycle (edges 0-1, 1-2, 0-2): coloring 0 as A
  * forces 1 and 2 to B, creating a conflict on edge 1-2.
- * </pre>
  *
- * <p>Technique: Depth First Search (Traversal.md - "Depth First Search" / "Applications: Bipartiteness check").
+ * Technique: Depth First Search (Traversal.md - "Depth First Search" / "Applications: Bipartiteness check").
  */
 public class IsGraphBipartite {
 

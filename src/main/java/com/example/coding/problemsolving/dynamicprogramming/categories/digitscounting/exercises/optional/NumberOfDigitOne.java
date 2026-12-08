@@ -3,16 +3,13 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.digitsco
 /**
  * Number of Digit One
  *
- * <p>Given a non-negative integer {@code n}, count the total number of digit {@code 1} appearing
- * in all non-negative integers less than or equal to {@code n}.
+ * Given a non-negative integer n, count the total number of digit 1 appearing
+ * in all non-negative integers less than or equal to n.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= n <= 10^9}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= n <= 10^9
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 13
  * Output: 6
  * Explanation: Digit 1 appears in 1, 10, 11 (twice), 12, 13 -> 6 occurrences.
@@ -20,19 +17,18 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.digitsco
  * Input: n = 0
  * Output: 0
  * Explanation: The only non-negative integer <= 0 is 0, which contains no digit 1.
- * </pre>
  *
- * <p>Technique practised: Digit DP tracking accumulated digit occurrences
- * {@code dp[index][tight][oneCount]} (see {@code DigitsCounting.md}:
+ * Technique practised: Digit DP tracking accumulated digit occurrences
+ * dp[index][tight][oneCount] (see DigitsCounting.md:
  * "Examples -> Number of Digit One").
  */
 public class NumberOfDigitOne {
 
     /**
-     * Counts total occurrences of digit {@code 1} in all integers from {@code 0} to {@code n}.
+     * Counts total occurrences of digit 1 in all integers from 0 to n.
      *
      * @param n inclusive upper bound
-     * @return number of times digit {@code 1} appears
+     * @return number of times digit 1 appears
      */
     public static int countDigitOne(int n) {
         // TODO: Implement Digit DP with state (index, tight, oneCount) over digits of n.

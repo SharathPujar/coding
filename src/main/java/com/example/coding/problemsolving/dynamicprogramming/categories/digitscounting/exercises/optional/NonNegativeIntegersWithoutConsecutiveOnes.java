@@ -3,16 +3,13 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.digitsco
 /**
  * Non-negative Integers without Consecutive Ones
  *
- * <p>Given a non-negative integer {@code n}, return the number of integers in {@code [0, n]}
+ * Given a non-negative integer n, return the number of integers in [0, n]
  * whose binary representations do not contain consecutive ones.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= n <= 10^9}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= n <= 10^9
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 5
  * Output: 5
  * Explanation: Binary representations of 0..5 are 0, 1, 10, 11, 100, 101; only 3 (11) has
@@ -22,16 +19,15 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.digitsco
  * Output: 2
  * Explanation: Binary representations of 0..1 are 0 and 1; neither contains consecutive ones,
  * leaving 2 valid integers.
- * </pre>
  *
- * <p>Technique practised: Binary Digit DP tracking {@code (bitIndex, tight, prevBit)}
- * (see {@code DigitsCounting.md}:
+ * Technique practised: Binary Digit DP tracking (bitIndex, tight, prevBit)
+ * (see DigitsCounting.md:
  * "Problems List -> Non-negative Integers without Consecutive Ones").
  */
 public class NonNegativeIntegersWithoutConsecutiveOnes {
 
     /**
-     * Counts integers in {@code [0, n]} without consecutive {@code 1} bits in binary.
+     * Counts integers in [0, n] without consecutive 1 bits in binary.
      *
      * @param n inclusive upper bound
      * @return count of valid non-negative integers

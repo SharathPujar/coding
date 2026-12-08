@@ -6,33 +6,27 @@ import java.util.Queue;
 /**
  * Binary Tree Cameras (LeetCode 968).
  *
- * <p>You are given the root of a binary tree. You install cameras on the tree nodes
+ * You are given the root of a binary tree. You install cameras on the tree nodes
  * where each camera at a node can monitor its parent, itself, and its immediate children.
- * Return the minimum number of cameras needed to monitor all nodes of the tree.</p>
+ * Return the minimum number of cameras needed to monitor all nodes of the tree.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes is in the range [0, 1000].</li>
- *   <li>Node.val == 0</li>
- * </ul>
- * </p>
+ * Constraints:
+ * - Number of nodes is in the range [0, 1000].
+ * - Node.val == 0
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  root = [0, 0, null, 0, 0]
  * Output: 1
  * Explanation: The tree has 4 nodes: root, root.left, and root.left's two leaf children.
- *              Placing 1 camera on root.left monitors itself, its parent (root), and both children, covering all nodes.
+ * Placing 1 camera on root.left monitors itself, its parent (root), and both children, covering all nodes.
  *
  * Input:  root = [0, 0, null, 0, null, 0, null, null, 0]
  * Output: 2
  * Explanation: This is a 5-node chain (root -> left -> left -> left -> right); one camera on a path covers at most 3 nodes.
- *              Placing cameras at the 2nd node (covering nodes 1-3) and 4th node (covering nodes 3-5) monitors all 5 nodes.
- * </pre>
- * </p>
+ * Placing cameras at the 2nd node (covering nodes 1-3) and 4th node (covering nodes 3-5) monitors all 5 nodes.
  *
- * <p>Technique: Pattern 3 - Node status as state (covered, direction, ...)
- * (see {@code DPOnTrees.md}, section "Pattern 3: Node status as state (covered, direction, ...)").</p>
+ * Technique: Pattern 3 - Node status as state (covered, direction, ...)
+ * (see DPOnTrees.md, section "Pattern 3: Node status as state (covered, direction, ...)").
  */
 public class BinaryTreeCameras {
 

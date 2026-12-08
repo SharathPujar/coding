@@ -3,17 +3,14 @@ package com.example.coding.datastructures.hashtable.exercises.optional;
 /**
  * Climbing Stairs (Memoized Recursion).
  *
- * <p>You are climbing a staircase that takes {@code n} steps to reach the top. Each time you can
- * either climb {@code 1} or {@code 2} steps. Return the number of distinct ways you can climb to
+ * You are climbing a staircase that takes n steps to reach the top. Each time you can
+ * either climb 1 or 2 steps. Return the number of distinct ways you can climb to
  * the top.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= n &lt;= 45</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 45
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 2
  * Output: 2
  * Explanation: There are 2 ways to climb 2 steps: (1 + 1) and (2).
@@ -22,9 +19,8 @@ package com.example.coding.datastructures.hashtable.exercises.optional;
  * Output: 3
  * Explanation: There are 3 ways to climb 3 steps: (1 + 1 + 1), (1 + 2), and (2 + 1),
  * matching ways(2) + ways(1) = 2 + 1 = 3.
- * </pre>
  *
- * <p>Technique: 9. HashMap as Cache (HashTable.md).
+ * Technique: 9. HashMap as Cache (HashTable.md).
  */
 public class ClimbingStairs {
 

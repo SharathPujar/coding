@@ -5,46 +5,40 @@ import java.util.Arrays;
 /**
  * Design a Stack With Increment Operation.
  *
- * <p>Design a bounded stack that supports a maximum size {@code maxSize} and executes a sequence
+ * Design a bounded stack that supports a maximum size maxSize and executes a sequence
  * of operations:
- * <ul>
- *   <li>{@code "push"} ({@code args[i] = {x}}): pushes {@code x} onto the stack if the current size
- *       is less than {@code maxSize}; otherwise does nothing.</li>
- *   <li>{@code "pop"} ({@code args[i] = {}}): pops and returns the top of the stack, or {@code -1}
- *       if the stack is empty.</li>
- *   <li>{@code "increment"} ({@code args[i] = {k, val}}): increments the bottom {@code k} elements
- *       of the stack by {@code val}. If there are fewer than {@code k} elements, increments all
- *       elements in the stack.</li>
- * </ul>
+ * - "push" (args[i] = {x}): pushes x onto the stack if the current size
+ * is less than maxSize; otherwise does nothing.
+ * - "pop" (args[i] = {}): pops and returns the top of the stack, or -1
+ * if the stack is empty.
+ * - "increment" (args[i] = {k, val}): increments the bottom k elements
+ * of the stack by val. If there are fewer than k elements, increments all
+ * elements in the stack.
  *
- * <p>Return an {@code int[]} containing the result of every {@code "pop"} operation in order.
+ * Return an int[] containing the result of every "pop" operation in order.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= maxSize <= 1000}</li>
- *   <li>{@code 0 <= operations.length == args.length <= 1000}</li>
- *   <li>Can be solved in {@code O(1)} time per operation using lazy increment offsets.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= maxSize <= 1000
+ * - 0 <= operations.length == args.length <= 1000
+ * - Can be solved in O(1) time per operation using lazy increment offsets.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  maxSize = 3,
- *         operations = ["push", "push", "pop", "push", "push", "push", "increment", "increment", "pop", "pop", "pop", "pop"],
- *         args = [[1], [2], [], [2], [3], [4], [5, 100], [2, 100], [], [], [], []]
+ * operations = ["push", "push", "pop", "push", "push", "push", "increment", "increment", "pop", "pop", "pop", "pop"],
+ * args = [[1], [2], [], [2], [3], [4], [5, 100], [2, 100], [], [], [], []]
  * Output: [2, 103, 202, 201, -1]
  * Explanation: push(1), push(2) -> [1, 2]; pop() -> 2 ([1]); push(2), push(3) -> [1, 2, 3]; push(4) is ignored (maxSize=3);
- *              increment(5, 100) updates all 3 -> [101, 102, 103]; increment(2, 100) updates bottom 2 -> [201, 202, 103];
- *              four pops return 103, 202, 201, and -1 (empty).
+ * increment(5, 100) updates all 3 -> [101, 102, 103]; increment(2, 100) updates bottom 2 -> [201, 202, 103];
+ * four pops return 103, 202, 201, and -1 (empty).
  *
  * Input:  maxSize = 4,
- *         operations = ["push", "push", "increment", "increment", "push", "pop", "pop", "pop"],
- *         args = [[5], [10], [0, 50], [1, 7], [20], [], [], []]
+ * operations = ["push", "push", "increment", "increment", "push", "pop", "pop", "pop"],
+ * args = [[5], [10], [0, 50], [1, 7], [20], [], [], []]
  * Output: [20, 10, 12]
  * Explanation: push(5), push(10) -> [5, 10]; increment(0, 50) affects 0 elements; increment(1, 7) adds 7 to bottom element
- *              -> [12, 10]; push(20) -> [12, 10, 20]; three pops return 20, 10, and 12.
- * </pre>
+ * -> [12, 10]; push(20) -> [12, 10, 20]; three pops return 20, 10, and 12.
  *
- * <p>Technique: Stack design / O(1) auxiliary state tracking (Stacks.md -> Patterns -> Design).
+ * Technique: Stack design / O(1) auxiliary state tracking (Stacks.md -> Patterns -> Design).
  */
 public class StackWithIncrement {
 

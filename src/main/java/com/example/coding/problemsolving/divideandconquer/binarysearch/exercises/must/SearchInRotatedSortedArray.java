@@ -3,31 +3,27 @@ package com.example.coding.problemsolving.divideandconquer.binarysearch.exercise
 /**
  * Search in Rotated Sorted Array.
  *
- * <p>There is an integer array {@code nums} sorted in ascending order (with distinct values) that
- * is possibly rotated at an unknown pivot index. Given the rotated array {@code nums} and an
- * integer {@code target}, return the index of {@code target} if it is in {@code nums}, or
- * {@code -1} if it is not in {@code nums}. Your algorithm must run in {@code O(log n)} time.
+ * There is an integer array nums sorted in ascending order (with distinct values) that
+ * is possibly rotated at an unknown pivot index. Given the rotated array nums and an
+ * integer target, return the index of target if it is in nums, or
+ * -1 if it is not in nums. Your algorithm must run in O(log n) time.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 5000}</li>
- *   <li>{@code -10^4 <= nums[i], target <= 10^4}</li>
- *   <li>All values of {@code nums} are unique</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 5000
+ * - -10^4 <= nums[i], target <= 10^4
+ * - All values of nums are unique
  *
- * <p>Examples:
- * <pre>
- *   Input: nums = [4, 5, 6, 7, 0, 1, 2], target = 0
- *   Output: 4
- *   Explanation: Checking the rotated array [4, 5, 6, 7, 0, 1, 2], target 0 is located at index 4 (nums[4] = 0).
+ * Examples:
+ * Input: nums = [4, 5, 6, 7, 0, 1, 2], target = 0
+ * Output: 4
+ * Explanation: Checking the rotated array [4, 5, 6, 7, 0, 1, 2], target 0 is located at index 4 (nums[4] = 0).
  *
- *   Input: nums = [4, 5, 6, 7, 0, 1, 2], target = 3
- *   Output: -1
- *   Explanation: Neither sorted half ([4, 5, 6, 7] with values >= 4 nor [0, 1, 2] with values <= 2) contains 3, so -1 is returned.
- * </pre>
+ * Input: nums = [4, 5, 6, 7, 0, 1, 2], target = 3
+ * Output: -1
+ * Explanation: Neither sorted half ([4, 5, 6, 7] with values >= 4 nor [0, 1, 2] with values <= 2) contains 3, so -1 is returned.
  *
- * <p>Technique: Binary Search on a Rotated Sorted Array (identifying the sorted half)
- * (see {@code BinarySearch.md} — section "Binary Search", rotated sorted array pattern in
+ * Technique: Binary Search on a Rotated Sorted Array (identifying the sorted half)
+ * (see BinarySearch.md — section "Binary Search", rotated sorted array pattern in
  * "Find Minimum in Rotated Sorted Array").
  */
 public class SearchInRotatedSortedArray {

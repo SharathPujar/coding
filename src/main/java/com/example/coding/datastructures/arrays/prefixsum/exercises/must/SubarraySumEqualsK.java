@@ -3,18 +3,15 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.must;
 /**
  * Subarray Sum Equals K (LeetCode 560).
  *
- * <p>Given an array of integers {@code nums} and an integer {@code k}, return
- * the total number of contiguous subarrays whose sum equals {@code k}.
+ * Given an array of integers nums and an integer k, return
+ * the total number of contiguous subarrays whose sum equals k.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 2 * 10^4}</li>
- *   <li>{@code -1000 <= nums[i] <= 1000}</li>
- *   <li>{@code -10^7 <= k <= 10^7}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 2 * 10^4
+ * - -1000 <= nums[i] <= 1000
+ * - -10^7 <= k <= 10^7
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 1, 1], k = 2
  * Output: 2
  * Explanation: The two contiguous subarrays summing to 2 are [1, 1] at indices 0..1 and [1, 1] at indices 1..2.
@@ -22,15 +19,14 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.must;
  * Input: nums = [1, 2, 3], k = 3
  * Output: 2
  * Explanation: The two contiguous subarrays summing to 3 are [1, 2] (indices 0..1) and [3] (index 2).
- * </pre>
  *
- * <p>Technique: Prefix Sum + HashMap (frequency counting)
- * ({@code PrefixSum.md} section: "Basic > With HashMaps > Finding Number of Subarrays with Sum Exactly K").
+ * Technique: Prefix Sum + HashMap (frequency counting)
+ * (PrefixSum.md section: "Basic > With HashMaps > Finding Number of Subarrays with Sum Exactly K").
  */
 public class SubarraySumEqualsK {
 
     /**
-     * Counts contiguous subarrays whose elements sum to {@code k}.
+     * Counts contiguous subarrays whose elements sum to k.
      *
      * @param nums the input integer array
      * @param k    the target subarray sum

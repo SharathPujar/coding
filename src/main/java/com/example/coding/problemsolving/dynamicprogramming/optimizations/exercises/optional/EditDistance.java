@@ -3,40 +3,35 @@ package com.example.coding.problemsolving.dynamicprogramming.optimizations.exerc
 /**
  * Edit Distance
  *
- * <p>Given two strings {@code word1} and {@code word2}, return the minimum number of operations
- * required to convert {@code word1} into {@code word2}. You may insert, delete, or replace a
+ * Given two strings word1 and word2, return the minimum number of operations
+ * required to convert word1 into word2. You may insert, delete, or replace a
  * single character in one operation.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= word1.length(), word2.length() <= 1000}</li>
- *   <li>Strings consist of lowercase English letters.</li>
- *   <li>Target space complexity: {@code O(min(m, n))} using rolling arrays.</li>
- * </ul>
+ * Constraints:
+ * - 0 <= word1.length(), word2.length() <= 1000
+ * - Strings consist of lowercase English letters.
+ * - Target space complexity: O(min(m, n)) using rolling arrays.
  *
- * <p>Examples:
- * <ul>
- *   <li>
- *     Input: {@code word1 = "horse", word2 = "ros"}<br>
- *     Output: {@code 3}<br>
- *     Explanation: Convert {@code "horse"} -&gt; {@code "rorse"} (replace 'h' with 'r') -&gt; {@code "rose"}
- *     (delete 'r') -&gt; {@code "ros"} (delete 'e'), requiring 3 operations.
- *   </li>
- *   <li>
- *     Input: {@code word1 = "intention", word2 = "execution"}<br>
- *     Output: {@code 5}<br>
- *     Explanation: Keep suffix {@code "tion"} and convert {@code "inten"} to {@code "execu"} in 5 operations:
- *     {@code "intention"} -&gt; {@code "inention"} (delete 't') -&gt; {@code "enention"} ('i' -&gt; 'e')
- *     -&gt; {@code "exention"} ('n' -&gt; 'x') -&gt; {@code "exection"} ('n' -&gt; 'c') -&gt; {@code "execution"} (insert 'u').
- *   </li>
- * </ul>
+ * Examples:
+ * -
+ * Input: word1 = "horse", word2 = "ros"
+ * Output: 3
+ * Explanation: Convert "horse" -> "rorse" (replace 'h' with 'r') -> "rose"
+ * (delete 'r') -> "ros" (delete 'e'), requiring 3 operations.
  *
- * <p>Technique practised: <b>Space Optimization using Rolling Arrays</b> (Optimizations.md, Section 3).
+ * -
+ * Input: word1 = "intention", word2 = "execution"
+ * Output: 5
+ * Explanation: Keep suffix "tion" and convert "inten" to "execu" in 5 operations:
+ * "intention" -> "inention" (delete 't') -> "enention" ('i' -> 'e')
+ * -> "exention" ('n' -> 'x') -> "exection" ('n' -> 'c') -> "execution" (insert 'u').
+ *
+ * Technique practised: Space Optimization using Rolling Arrays (Optimizations.md, Section 3).
  */
 public class EditDistance {
 
     /**
-     * Computes the minimum Levenshtein edit distance between {@code word1} and {@code word2}.
+     * Computes the minimum Levenshtein edit distance between word1 and word2.
      *
      * @param word1 source string
      * @param word2 target string

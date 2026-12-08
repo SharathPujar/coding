@@ -3,31 +3,27 @@ package com.example.coding.datastructures.stacks.monotonicdeque.exercises.option
 /**
  * Problem: Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit (LeetCode 1438)
  *
- * <p>Given an array of integers {@code nums} and a non-negative integer {@code limit}, return the
+ * Given an array of integers nums and a non-negative integer limit, return the
  * length of the longest non-empty contiguous subarray such that the absolute difference between any
- * two elements in this subarray is less than or equal to {@code limit}.
+ * two elements in this subarray is less than or equal to limit.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 10^5}</li>
- *   <li>{@code 1 <= nums[i] <= 10^9}</li>
- *   <li>{@code 0 <= limit <= 10^9}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 10^5
+ * - 1 <= nums[i] <= 10^9
+ * - 0 <= limit <= 10^9
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  nums = [8, 2, 4, 7], limit = 4
  * Output: 2
  * Explanation: Longest valid windows are [2, 4] (4 - 2 = 2 <= 4) and [4, 7] (7 - 4 = 3 <= 4).
- *              Wider windows [8, 2] (diff 6) and [2, 4, 7] (diff 5) exceed limit 4.
+ * Wider windows [8, 2] (diff 6) and [2, 4, 7] (diff 5) exceed limit 4.
  *
  * Input:  nums = [10, 1, 2, 4, 7, 2], limit = 5
  * Output: 4
  * Explanation: Subarray [2, 4, 7, 2] (indices 2..5) has max 7 and min 2, so 7 - 2 = 5 <= 5
- *              and length 4. Extending left to include 1 gives diff 7 - 1 = 6 > 5.
- * </pre>
+ * and length 4. Extending left to include 1 gives diff 7 - 1 = 6 > 5.
  *
- * <p>Technique: Monotonic Deque — "Sliding Window Maximum" section of {@code MonotonicDeque.md}
+ * Technique: Monotonic Deque — "Sliding Window Maximum" section of MonotonicDeque.md
  * (maintaining both a decreasing deque for window max and an increasing deque for window min).
  */
 public class LongestSubarrayWithAbsDiffLimit {

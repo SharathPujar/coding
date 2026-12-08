@@ -3,19 +3,16 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.optional;
 /**
  * Maximum Size Subarray Sum Equals k (LeetCode 325).
  *
- * <p>Given an integer array {@code nums} and an integer {@code k}, return the
- * maximum length of a subarray that sums to {@code k}. If there is not one,
- * return {@code 0} instead.
+ * Given an integer array nums and an integer k, return the
+ * maximum length of a subarray that sums to k. If there is not one,
+ * return 0 instead.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 2 * 10^5}</li>
- *   <li>{@code -10^4 <= nums[i] <= 10^4}</li>
- *   <li>{@code -10^9 <= k <= 10^9}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 2 * 10^5
+ * - -10^4 <= nums[i] <= 10^4
+ * - -10^9 <= k <= 10^9
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, -1, 5, -2, 3], k = 3
  * Output: 4
  * Explanation: Subarray [1, -1, 5, -2] (indices 0..3) sums to 3 and has length 4, beating shorter matches like [3] (length 1).
@@ -23,15 +20,14 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.optional;
  * Input: nums = [-2, -1, 2, 1], k = 1
  * Output: 2
  * Explanation: Subarray [-1, 2] (indices 1..2) sums to -1 + 2 = 1 and has length 2, longer than [1] (length 1).
- * </pre>
  *
- * <p>Technique: Prefix Sum + HashMap storing earliest occurrence index
- * ({@code PrefixSum.md} section: "Basic > With HashMaps > Maximum length Subarray sum equals k").
+ * Technique: Prefix Sum + HashMap storing earliest occurrence index
+ * (PrefixSum.md section: "Basic > With HashMaps > Maximum length Subarray sum equals k").
  */
 public class MaxLengthSubarraySumEqualsK {
 
     /**
-     * Finds the maximum length of a contiguous subarray summing to {@code k}.
+     * Finds the maximum length of a contiguous subarray summing to k.
      *
      * @param nums the input integer array
      * @param k    the target sum

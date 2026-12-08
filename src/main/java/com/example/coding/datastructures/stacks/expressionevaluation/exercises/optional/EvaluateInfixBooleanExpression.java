@@ -5,38 +5,32 @@ import java.util.*;
 /**
  * Evaluate Infix Boolean Expressions (AND, OR, NOT).
  *
- * <p>Given a valid infix boolean expression containing {@code "true"}, {@code "false"},
- * logical operators {@code "AND"}, {@code "OR"}, {@code "NOT"}, parentheses {@code '('},
- * {@code ')'}, and whitespace, evaluate and return its boolean result.
+ * Given a valid infix boolean expression containing "true", "false",
+ * logical operators "AND", "OR", "NOT", parentheses '(',
+ * ')', and whitespace, evaluate and return its boolean result.
  *
- * <p>Operator precedence from highest to lowest:
- * <ol>
- *   <li>Parentheses {@code (...)}</li>
- *   <li>{@code NOT} (unary prefix, right-associative, e.g., {@code "NOT NOT true"})</li>
- *   <li>{@code AND} (binary, left-associative)</li>
- *   <li>{@code OR} (binary, left-associative)</li>
- * </ol>
+ * Operator precedence from highest to lowest:
+ * - Parentheses (...)
+ * - NOT (unary prefix, right-associative, e.g., "NOT NOT true")
+ * - AND (binary, left-associative)
+ * - OR (binary, left-associative)
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= expression.length() <= 10^4}</li>
- *   <li>Keywords {@code true}, {@code false}, {@code AND}, {@code OR}, {@code NOT} are case-sensitive.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= expression.length() <= 10^4
+ * - Keywords true, false, AND, OR, NOT are case-sensitive.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  "true AND false OR NOT false"
  * Output: true
  * Explanation: Precedence evaluates NOT first (NOT false = true), then AND
- *              (true AND false = false), then OR (false OR true = true).
+ * (true AND false = false), then OR (false OR true = true).
  *
  * Input:  "true OR false AND false"
  * Output: true
  * Explanation: AND has higher precedence than OR, so (false AND false) = false
- *              is evaluated first, then (true OR false) = true.
- * </pre>
+ * is evaluated first, then (true OR false) = true.
  *
- * <p>Technique: Recursive descent or two-stack parser respecting boolean operator precedence
+ * Technique: Recursive descent or two-stack parser respecting boolean operator precedence
  * (see ExpressionEvaluation.md: "Advanced Expression Evaluation — Evaluate Boolean Expressions
  * (AND, OR, NOT)").
  */

@@ -3,21 +3,18 @@ package com.example.coding.graphs.exercises.must;
 /**
  * Course Schedule
  *
- * <p>There are a total of {@code numCourses} courses you have to take, labeled from
- * {@code 0} to {@code numCourses - 1}. You are given an array {@code prerequisites}
- * where {@code prerequisites[i] = [ai, bi]} indicates that you must take course {@code bi}
- * first if you want to take course {@code ai}.
- * Return {@code true} if you can finish all courses, or {@code false} otherwise.
+ * There are a total of numCourses courses you have to take, labeled from
+ * 0 to numCourses - 1. You are given an array prerequisites
+ * where prerequisites[i] = [ai, bi] indicates that you must take course bi
+ * first if you want to take course ai.
+ * Return true if you can finish all courses, or false otherwise.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= numCourses &lt;= 2000</li>
- *   <li>0 &lt;= prerequisites.length &lt;= 5000</li>
- *   <li>All pairs {@code [ai, bi]} are unique.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= numCourses <= 2000
+ * - 0 <= prerequisites.length <= 5000
+ * - All pairs [ai, bi] are unique.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: numCourses = 2, prerequisites = [[1,0]]
  * Output: true
  * Explanation: Course 0 has no prerequisites, and course 1 requires course 0 first (edge 0 -> 1).
@@ -27,9 +24,8 @@ package com.example.coding.graphs.exercises.must;
  * Output: false
  * Explanation: Course 1 requires course 0 and course 0 requires course 1, forming a directed cycle
  * (0 -> 1 -> 0) so neither can be taken first.
- * </pre>
  *
- * <p>Technique: Directed Graph Cycle Detection (3-color DFS or Kahn's Topological Sort).
+ * Technique: Directed Graph Cycle Detection (3-color DFS or Kahn's Topological Sort).
  * (Graphs.md: "# Directed Graphs")
  */
 public class CourseSchedule {

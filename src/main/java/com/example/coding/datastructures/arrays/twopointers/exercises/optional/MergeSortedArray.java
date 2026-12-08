@@ -5,44 +5,40 @@ import java.util.Arrays;
 /**
  * Merge Sorted Array.
  *
- * <p>You are given two integer arrays {@code nums1} and {@code nums2}, sorted in non-decreasing
- * order, and two integers {@code m} and {@code n}, representing the number of initialized elements
- * in {@code nums1} and {@code nums2} respectively. Merge {@code nums1} and {@code nums2} into a
- * single array sorted in non-decreasing order, stored in-place inside {@code nums1} (which has
- * length {@code m + n}, with trailing zeroes reserved for {@code nums2}).
+ * You are given two integer arrays nums1 and nums2, sorted in non-decreasing
+ * order, and two integers m and n, representing the number of initialized elements
+ * in nums1 and nums2 respectively. Merge nums1 and nums2 into a
+ * single array sorted in non-decreasing order, stored in-place inside nums1 (which has
+ * length m + n, with trailing zeroes reserved for nums2).
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code nums1.length == m + n}</li>
- *   <li>{@code nums2.length == n}</li>
- *   <li>{@code 0 <= m, n <= 200}</li>
- * </ul>
+ * Constraints:
+ * - nums1.length == m + n
+ * - nums2.length == n
+ * - 0 <= m, n <= 200
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:       nums1 = [1, 2, 3, 0, 0, 0], m = 3, nums2 = [2, 5, 6], n = 3
  * Output:      [1, 2, 2, 3, 5, 6]
  * Explanation: Merging [1, 2, 3] and [2, 5, 6] from the back fills placeholders from index 5 down
- *              (6, 5, 3, 2, 2, 1), producing [1, 2, 2, 3, 5, 6] in-place in nums1.
+ * (6, 5, 3, 2, 2, 1), producing [1, 2, 2, 3, 5, 6] in-place in nums1.
  *
  * Input:       nums1 = [0], m = 0, nums2 = [1], n = 1
  * Output:      [1]
  * Explanation: Because m = 0, nums1 has no initialized elements (only one placeholder 0),
- *              so the single element 1 from nums2 is placed at index 0.
- * </pre>
+ * so the single element 1 from nums2 is placed at index 0.
  *
- * <p>Technique practised: Two Arrays — Merge Two Sorted Arrays
- * (see {@code TwoPointers.md}).
+ * Technique practised: Two Arrays — Merge Two Sorted Arrays
+ * (see TwoPointers.md).
  */
 public class MergeSortedArray {
 
     /**
-     * Merges {@code nums2} into {@code nums1} in-place in non-decreasing order.
+     * Merges nums2 into nums1 in-place in non-decreasing order.
      *
-     * @param nums1 first sorted array of length {@code m + n}
-     * @param m     number of initialized elements in {@code nums1}
-     * @param nums2 second sorted array of length {@code n}
-     * @param n     number of elements in {@code nums2}
+     * @param nums1 first sorted array of length m + n
+     * @param m     number of initialized elements in nums1
+     * @param nums2 second sorted array of length n
+     * @param n     number of elements in nums2
      */
     public static void merge(int[] nums1, int m, int[] nums2, int n) {
         // TODO: Use two pointers starting from the back of nums1 and nums2 to fill nums1 from the end.

@@ -5,38 +5,34 @@ import java.util.Arrays;
 /**
  * Maximum Subarray (Divide and Conquer).
  *
- * <p>Given an integer array {@code nums}, find the contiguous non-empty subarray
+ * Given an integer array nums, find the contiguous non-empty subarray
  * (containing at least one number) which has the largest sum, and return its sum.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 10^5}</li>
- *   <li>{@code -10^4 <= nums[i] <= 10^4}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 10^5
+ * - -10^4 <= nums[i] <= 10^4
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: {@code nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]}<br>
- *       Output: {@code 6}<br>
- *       Explanation: The contiguous subarray {@code nums[3..6] = [4, -1, 2, 1]} has sum
- *       {@code 4 + (-1) + 2 + 1 = 6} (combining left suffix {@code [4, -1]} = {@code 3} and right
- *       prefix {@code [2, 1]} = {@code 3} across the midpoint), which is the maximum possible.</li>
- *   <li>Input: {@code nums = [5, 4, -1, 7, 8]}<br>
- *       Output: {@code 23}<br>
- *       Explanation: Taking the entire array {@code nums[0..4] = [5, 4, -1, 7, 8]} yields
- *       {@code 5 + 4 - 1 + 7 + 8 = 23}; including {@code -1} bridges {@code [5, 4]} ({@code 9}) and
- *       {@code [7, 8]} ({@code 15}), beating either side alone.</li>
- * </ul>
+ * Examples:
+ * - Input: nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]
+ * Output: 6
+ * Explanation: The contiguous subarray nums[3..6] = [4, -1, 2, 1] has sum
+ * 4 + (-1) + 2 + 1 = 6 (combining left suffix [4, -1] = 3 and right
+ * prefix [2, 1] = 3 across the midpoint), which is the maximum possible.
+ * - Input: nums = [5, 4, -1, 7, 8]
+ * Output: 23
+ * Explanation: Taking the entire array nums[0..4] = [5, 4, -1, 7, 8] yields
+ * 5 + 4 - 1 + 7 + 8 = 23; including -1 bridges [5, 4] (9) and
+ * [7, 8] (15), beating either side alone.
  *
- * <p>Technique practised: General Divide, Conquer, and Combine strategy
- * (see {@code DivideAndConquer.md}, section "Divide and Conquer": split the array
+ * Technique practised: General Divide, Conquer, and Combine strategy
+ * (see DivideAndConquer.md, section "Divide and Conquer": split the array
  * into two halves, solve left and right recursively, and combine with the maximum
  * subarray crossing the midpoint).
  */
 public class MaximumSubarray {
 
     /**
-     * Returns the largest sum of a contiguous non-empty subarray in {@code nums}.
+     * Returns the largest sum of a contiguous non-empty subarray in nums.
      *
      * @param nums non-empty input array of integers
      * @return maximum subarray sum

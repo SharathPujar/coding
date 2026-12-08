@@ -8,18 +8,15 @@ import java.util.PriorityQueue;
 /**
  * Top K Frequent Elements.
  *
- * <p>Given an integer array {@code nums} and an integer {@code k}, return the {@code k} most
+ * Given an integer array nums and an integer k, return the k most
  * frequent elements. You may return the answer in any order.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= nums.length &lt;= 10^5</li>
- *   <li>1 &lt;= k &lt;= number of unique elements in {@code nums}</li>
- *   <li>The answer is guaranteed to be unique for the given {@code k}.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 10^5
+ * - 1 <= k <= number of unique elements in nums
+ * - The answer is guaranteed to be unique for the given k.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 1, 1, 2, 2, 3], k = 2
  * Output: [1, 2]
  * Explanation: Element frequencies are 1: 3, 2: 2, and 3: 1; the 2 most frequent elements are
@@ -28,9 +25,8 @@ import java.util.PriorityQueue;
  * Input: nums = [1], k = 1
  * Output: [1]
  * Explanation: The only element is 1 (frequency 1), so the top 1 element is [1].
- * </pre>
  *
- * <p>Technique: Top K (PriorityQueue.md &rarr; Patterns &rarr; Top K) using a frequency map and a
+ * Technique: Top K (PriorityQueue.md -> Patterns -> Top K) using a frequency map and a
  * min-heap keyed by frequency.
  */
 public class TopKFrequentElements {

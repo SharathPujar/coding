@@ -3,38 +3,34 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.bi
 /**
  * Number of Squareful Arrays
  *
- * <p>An array is <em>squareful</em> if the sum of every pair of adjacent elements is a perfect
- * square. Given an integer array {@code nums}, return the number of distinct permutations of
- * {@code nums} that are squareful. Two permutations {@code perm1} and {@code perm2} are different
- * if there is some index {@code i} such that {@code perm1[i] != perm2[i]}.
+ * An array is squareful if the sum of every pair of adjacent elements is a perfect
+ * square. Given an integer array nums, return the number of distinct permutations of
+ * nums that are squareful. Two permutations perm1 and perm2 are different
+ * if there is some index i such that perm1[i] != perm2[i].
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 12}</li>
- *   <li>{@code 0 <= nums[i] <= 10^9}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 12
+ * - 0 <= nums[i] <= 10^9
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 17, 8]
  * Output: 2
  * Explanation: Pair sums are 1 + 8 = 9 (3^2), 8 + 17 = 25 (5^2), and 1 + 17 = 18
- *   (not a square), so 8 must be in the middle: [1, 8, 17] and [17, 8, 1].
+ * (not a square), so 8 must be in the middle: [1, 8, 17] and [17, 8, 1].
  *
  * Input: nums = [2, 2, 2]
  * Output: 1
  * Explanation: Only 1 distinct permutation exists, [2, 2, 2], and both adjacent
- *   pairs sum to 2 + 2 = 4 (2^2), so it is squareful.
- * </pre>
+ * pairs sum to 2 + 2 = 4 (2^2), so it is squareful.
  *
- * <p>Technique: Pattern B — Subsets plus last element (BitmaskDP.md — Section 4:
- * {@code dp[mask][last]} = number of valid squareful paths over index subset {@code mask} ending at
- * index {@code last}, deduplicating identical values).
+ * Technique: Pattern B — Subsets plus last element (BitmaskDP.md — Section 4:
+ * dp[mask][last] = number of valid squareful paths over index subset mask ending at
+ * index last, deduplicating identical values).
  */
 public class NumberOfSquarefulArrays {
 
     /**
-     * Counts the number of distinct squareful permutations of {@code nums}.
+     * Counts the number of distinct squareful permutations of nums.
      *
      * @param nums input integer array
      * @return number of distinct squareful permutations

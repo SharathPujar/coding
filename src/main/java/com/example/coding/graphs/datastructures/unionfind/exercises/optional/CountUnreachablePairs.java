@@ -5,20 +5,17 @@ import java.util.Arrays;
 /**
  * Count Unreachable Pairs of Nodes in an Undirected Graph.
  *
- * <p>Problem: Given an integer {@code n} representing {@code n} nodes labeled {@code 0} to {@code n - 1},
- * and a 2D array {@code edges} where {@code edges[i] = [ai, bi]} denotes an undirected edge between
- * nodes {@code ai} and {@code bi}, return the number of pairs of different nodes that are unreachable
+ * Problem: Given an integer n representing n nodes labeled 0 to n - 1,
+ * and a 2D array edges where edges[i] = [ai, bi] denotes an undirected edge between
+ * nodes ai and bi, return the number of pairs of different nodes that are unreachable
  * from each other.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n <= 10^5}</li>
- *   <li>{@code 0 <= edges.length <= 2 * 10^5}</li>
- *   <li>{@code 0 <= ai, bi < n}, {@code ai != bi}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 10^5
+ * - 0 <= edges.length <= 2 * 10^5
+ * - 0 <= ai, bi < n, ai != bi
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 3, edges = [[0,1],[0,2],[1,2]]
  * Output: 0
  * Explanation: All 3 nodes belong to a single connected component {0,1,2}, so every pair is reachable.
@@ -27,10 +24,9 @@ import java.util.Arrays;
  * Output: 14
  * Explanation: The graph splits into components {0,2,4,5} (size 4), {1,6} (size 2), and {3} (size 1),
  * yielding 4*2 + 4*1 + 2*1 = 14 unreachable pairs.
- * </pre>
  *
- * <p>Technique: Concept — Disjoint Set initialization, path compression ({@code findRep}),
- * and {@code unionBySize} to track component sizes.
+ * Technique: Concept — Disjoint Set initialization, path compression (findRep),
+ * and unionBySize to track component sizes.
  */
 public class CountUnreachablePairs {
 

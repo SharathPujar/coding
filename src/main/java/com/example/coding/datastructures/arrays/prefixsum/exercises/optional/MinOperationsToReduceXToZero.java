@@ -3,22 +3,19 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.optional;
 /**
  * Minimum Operations to Reduce X to Zero (LeetCode 1658).
  *
- * <p>You are given an integer array {@code nums} and an integer {@code x}. In
+ * You are given an integer array nums and an integer x. In
  * one operation, you can either remove the leftmost or the rightmost element
- * from the array {@code nums} and subtract its value from {@code x}. Note that
+ * from the array nums and subtract its value from x. Note that
  * this modifies the array for future operations. Return the minimum number of
- * operations to reduce {@code x} to exactly {@code 0} if it is possible,
- * otherwise return {@code -1}.
+ * operations to reduce x to exactly 0 if it is possible,
+ * otherwise return -1.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 10^5}</li>
- *   <li>{@code 1 <= nums[i] <= 10^4}</li>
- *   <li>{@code 1 <= x <= 10^9}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 10^5
+ * - 1 <= nums[i] <= 10^4
+ * - 1 <= x <= 10^9
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [1, 1, 4, 2, 3], x = 5
  * Output: 2
  * Explanation: Removing [2, 3] from the right takes 2 operations and reduces x by 2 + 3 = 5, leaving middle subarray [1, 1, 4] of sum 6.
@@ -26,15 +23,14 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.optional;
  * Input: nums = [5, 6, 7, 8, 9], x = 4
  * Output: -1
  * Explanation: Every element is >= 5 > x = 4, so even a single removal from either end overshoots 0.
- * </pre>
  *
- * <p>Technique: Reframing outer removals as longest middle subarray with target sum {@code totalSum - x}
- * ({@code PrefixSum.md} section: "Basic > Minimum Operations to Reduce X to Zero").
+ * Technique: Reframing outer removals as longest middle subarray with target sum totalSum - x
+ * (PrefixSum.md section: "Basic > Minimum Operations to Reduce X to Zero").
  */
 public class MinOperationsToReduceXToZero {
 
     /**
-     * Returns the minimum number of edge removals to reduce {@code x} to zero.
+     * Returns the minimum number of edge removals to reduce x to zero.
      *
      * @param nums positive integer array
      * @param x    target sum to remove from the ends

@@ -5,19 +5,16 @@ import java.util.Arrays;
 /**
  * 0/1 Knapsack
  *
- * <p>Given {@code n} items where the {@code i}-th item has weight {@code weights[i]} and value
- * {@code values[i]}, and a knapsack of capacity {@code capacity}, find the maximum total value
- * you can carry without exceeding {@code capacity}. Each item may be chosen at most once.
+ * Given n items where the i-th item has weight weights[i] and value
+ * values[i], and a knapsack of capacity capacity, find the maximum total value
+ * you can carry without exceeding capacity. Each item may be chosen at most once.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 0 <= capacity <= 10^4}</li>
- *   <li>{@code weights.length == values.length}</li>
- *   <li>{@code weights[i] >= 1}, {@code values[i] >= 0}</li>
- * </ul>
+ * Constraints:
+ * - 0 <= capacity <= 10^4
+ * - weights.length == values.length
+ * - weights[i] >= 1, values[i] >= 0
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: capacity = 4, weights = [4, 5, 1], values = [1, 2, 3]
  * Output: 3
  * Explanation: Item 2 (weight 1, value 3) alone gives value 3; item 1 (weight 5) exceeds capacity 4, and item 0 + item 2 (weight 5) cannot both fit.
@@ -25,9 +22,8 @@ import java.util.Arrays;
  * Input: capacity = 7, weights = [1, 3, 4, 5], values = [1, 4, 5, 7]
  * Output: 9
  * Explanation: Taking item 1 (weight 3, value 4) and item 2 (weight 4, value 5) uses exact capacity 3 + 4 = 7 for maximum value 4 + 5 = 9.
- * </pre>
  *
- * <p>Technique: 0/1 Knapsack (see {@code Knapsack.md} section "0/1 Knapsack").
+ * Technique: 0/1 Knapsack (see Knapsack.md section "0/1 Knapsack").
  */
 public class ZeroOneKnapsack {
 

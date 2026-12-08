@@ -6,32 +6,26 @@ import java.util.Queue;
 /**
  * Diameter of Binary Tree (LeetCode 543).
  *
- * <p>Given the root of a binary tree, return the length of the diameter of the tree.
+ * Given the root of a binary tree, return the length of the diameter of the tree.
  * The diameter of a binary tree is the length (number of edges) of the longest path
- * between any two nodes in a tree. This path may or may not pass through the root.</p>
+ * between any two nodes in a tree. This path may or may not pass through the root.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes is in the range [0, 10^4].</li>
- *   <li>-100 &lt;= Node.val &lt;= 100</li>
- * </ul>
- * </p>
+ * Constraints:
+ * - Number of nodes is in the range [0, 10^4].
+ * - -100 <= Node.val <= 100
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input:  root = [1, 2, 3, 4, 5]
  * Output: 3
  * Explanation: The longest path is [4, 2, 1, 3] (or [5, 2, 1, 3]), spanning 3 edges:
- *              2 edges in root 1's left subtree plus 1 edge in its right subtree.
+ * 2 edges in root 1's left subtree plus 1 edge in its right subtree.
  *
  * Input:  root = [1, 2]
  * Output: 1
  * Explanation: The tree has two nodes connected by a single edge [2, 1], so the diameter is 1 edge.
- * </pre>
- * </p>
  *
- * <p>Technique: Pattern 1 - Return one value, collect the answer at every node
- * (see {@code DPOnTrees.md}, section "Pattern 1: Return one value, collect the answer at every node").</p>
+ * Technique: Pattern 1 - Return one value, collect the answer at every node
+ * (see DPOnTrees.md, section "Pattern 1: Return one value, collect the answer at every node").
  */
 public class DiameterOfBinaryTree {
 

@@ -5,20 +5,17 @@ import java.util.Arrays;
 /**
  * Coin Change (Minimum Coins)
  *
- * <p>Given an integer array {@code coins} representing coins of different denominations and an
- * integer {@code amount}, return the fewest number of coins needed to make up that amount. If that
- * amount of money cannot be made up by any combination of the coins, return {@code -1}. You may
+ * Given an integer array coins representing coins of different denominations and an
+ * integer amount, return the fewest number of coins needed to make up that amount. If that
+ * amount of money cannot be made up by any combination of the coins, return -1. You may
  * assume that you have an infinite number of each kind of coin.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= coins.length &lt;= 12</li>
- *   <li>1 &lt;= coins[i] &lt;= 2^31 - 1</li>
- *   <li>0 &lt;= amount &lt;= 10^4</li>
- * </ul>
+ * Constraints:
+ * - 1 <= coins.length <= 12
+ * - 1 <= coins[i] <= 2^31 - 1
+ * - 0 <= amount <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: coins = [1, 2, 5], amount = 11
  * Output: 3
  * Explanation: Using 5 + 5 + 1 takes 3 coins (dp[6] = 2 via 5 + 1, so dp[11] = dp[6] + 1 = 3),
@@ -28,10 +25,9 @@ import java.util.Arrays;
  * Output: -1
  * Explanation: Only coin 2 is available, which can only form even amounts (dp[1] is unreachable),
  * so amount 3 cannot be made.
- * </pre>
  *
- * <p>Technique: Optimization problems (determining the minimum solution) — see
- * {@code DynamicProgramming.md} section "Categories -&gt; Optimization problems".
+ * Technique: Optimization problems (determining the minimum solution) — see
+ * DynamicProgramming.md section "Categories -> Optimization problems".
  */
 public class CoinChangeMinCoins {
 

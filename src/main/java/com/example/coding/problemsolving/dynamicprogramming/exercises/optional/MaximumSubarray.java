@@ -5,17 +5,14 @@ import java.util.Arrays;
 /**
  * Maximum Subarray
  *
- * <p>Given an integer array {@code nums}, find the contiguous subarray (containing at least one
+ * Given an integer array nums, find the contiguous subarray (containing at least one
  * number) which has the largest sum and return its sum.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= nums.length &lt;= 10^5</li>
- *   <li>-10^4 &lt;= nums[i] &lt;= 10^4</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 10^5
+ * - -10^4 <= nums[i] <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]
  * Output: 6
  * Explanation: Max subarray sums ending at each index are [-2, 1, -2, 4, 3, 5, 6, 1, 5];
@@ -24,12 +21,11 @@ import java.util.Arrays;
  * Input: nums = [5, 4, -1, 7, 8]
  * Output: 23
  * Explanation: Max sums ending at each index are [5, 9, 8, 15, 23]; keeping the prefix
- * 5 + 4 - 1 = 8 &gt; 0 lets the entire array (indices 0..4) achieve the maximum sum 23.
- * </pre>
+ * 5 + 4 - 1 = 8 > 0 lets the entire array (indices 0..4) achieve the maximum sum 23.
  *
- * <p>Technique: Left-to-right looping processing subarrays from start to end — see
- * {@code DynamicProgramming.md} section
- * "Observations -&gt; 2. Order of looping in dynamic programming -&gt; When to Loop Left to Right".
+ * Technique: Left-to-right looping processing subarrays from start to end — see
+ * DynamicProgramming.md section
+ * "Observations -> 2. Order of looping in dynamic programming -> When to Loop Left to Right".
  */
 public class MaximumSubarray {
 

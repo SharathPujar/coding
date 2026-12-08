@@ -3,45 +3,41 @@ package com.example.coding.graphs.spanningtrees.exercises.optional;
 /**
  * Connecting Cities With Minimum Cost (LeetCode 1135).
  *
- * <p>There are {@code n} cities labeled from {@code 1} to {@code n}. You are given
- * {@code connections}, where {@code connections[i] = [xi, yi, costi]} indicates that the cost of
- * connecting city {@code xi} and city {@code yi} (bidirectional connection) is {@code costi}.
+ * There are n cities labeled from 1 to n. You are given
+ * connections, where connections[i] = [xi, yi, costi] indicates that the cost of
+ * connecting city xi and city yi (bidirectional connection) is costi.
  *
- * <p>Return the minimum cost to connect all the {@code n} cities such that there is at least one
- * path between every pair of cities. If it is impossible to connect all the {@code n} cities,
- * return {@code -1}.
+ * Return the minimum cost to connect all the n cities such that there is at least one
+ * path between every pair of cities. If it is impossible to connect all the n cities,
+ * return -1.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= n <= 10^4}</li>
- *   <li>{@code 0 <= connections.length <= 10^4}</li>
- *   <li>{@code 1 <= xi, yi <= n}</li>
- *   <li>{@code 0 <= costi <= 10^5}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= n <= 10^4
+ * - 0 <= connections.length <= 10^4
+ * - 1 <= xi, yi <= n
+ * - 0 <= costi <= 10^5
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: n = 3, connections = [[1,2,5],[1,3,6],[2,3,1]]
  * Output: 6
  * Explanation: Sort edges by cost: (2,3,1), (1,2,5), (1,3,6). Pick (2,3) (cost 1) and (1,2)
- *              (cost 5) for total cost 1 + 5 = 6; (1,3) is skipped since all 3 cities are connected.
+ * (cost 5) for total cost 1 + 5 = 6; (1,3) is skipped since all 3 cities are connected.
  *
  * Input: n = 4, connections = [[1,2,3],[3,4,4]]
  * Output: -1
  * Explanation: Edges connect {1,2} and {3,4} into two separate components, leaving only 2 edges
- *              when n - 1 = 3 edges are needed to connect all 4 cities.
- * </pre>
+ * when n - 1 = 3 edges are needed to connect all 4 cities.
  *
- * <p>Technique: Kruskal's Algorithm (see {@code SpanningTrees.md} -> "Kruskal’s Algorithm").
+ * Technique: Kruskal's Algorithm (see SpanningTrees.md -> "Kruskal’s Algorithm").
  */
 public class ConnectingCitiesWithMinimumCost {
 
     /**
-     * Computes the minimum cost to connect all {@code n} cities, or {@code -1} if impossible.
+     * Computes the minimum cost to connect all n cities, or -1 if impossible.
      *
-     * @param n number of cities labeled {@code 1..n}
-     * @param connections bidirectional weighted edges {@code [u, v, cost]}
-     * @return minimum spanning tree total cost, or {@code -1} if disconnected
+     * @param n number of cities labeled 1..n
+     * @param connections bidirectional weighted edges [u, v, cost]
+     * @return minimum spanning tree total cost, or -1 if disconnected
      */
     public static int minimumCost(int n, int[][] connections) {
         // TODO: Sort edges by cost and apply Kruskal's algorithm with Disjoint Set Union (Union-Find).

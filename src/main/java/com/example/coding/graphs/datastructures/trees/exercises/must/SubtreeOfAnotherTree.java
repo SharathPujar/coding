@@ -1,33 +1,29 @@
 package com.example.coding.graphs.datastructures.trees.exercises.must;
 
 /**
- * Given the roots of two binary trees {@code root} and {@code subRoot}, return {@code true} if
- * there is a subtree of {@code root} with the same structure and node values of {@code subRoot},
- * and {@code false} otherwise.
+ * Given the roots of two binary trees root and subRoot, return true if
+ * there is a subtree of root with the same structure and node values of subRoot,
+ * and false otherwise.
  *
- * <p>A subtree of a binary tree is a tree consisting of a node in the tree and all of its
+ * A subtree of a binary tree is a tree consisting of a node in the tree and all of its
  * descendants.
  *
- * <p>Constraints:
- * <ul>
- *   <li>Number of nodes in {@code root} is in the range [0, 2000].</li>
- *   <li>Number of nodes in {@code subRoot} is in the range [1, 1000].</li>
- *   <li>-10^4 &lt;= Node.val &lt;= 10^4</li>
- * </ul>
+ * Constraints:
+ * - Number of nodes in root is in the range [0, 2000].
+ * - Number of nodes in subRoot is in the range [1, 1000].
+ * - -10^4 <= Node.val <= 10^4
  *
- * <p>Examples:
- * <ul>
- *   <li>Input: root = [3, 4, 5, 1, 2], subRoot = [4, 1, 2]<br>
- *       Output: true<br>
- *       Explanation: The subtree rooted at node 4 in root has children 1 and 2 (both leaves),
- *       matching subRoot [4, 1, 2] identically in values and structure.</li>
- *   <li>Input: root = [3, 4, 5, 1, 2, null, null, null, null, 0], subRoot = [4, 1, 2]<br>
- *       Output: false<br>
- *       Explanation: Node 4 in root has descendant 0 under node 2, whereas node 2 in subRoot is a
- *       leaf; since a subtree must include all descendants, no exact match exists.</li>
- * </ul>
+ * Examples:
+ * - Input: root = [3, 4, 5, 1, 2], subRoot = [4, 1, 2]
+ * Output: true
+ * Explanation: The subtree rooted at node 4 in root has children 1 and 2 (both leaves),
+ * matching subRoot [4, 1, 2] identically in values and structure.
+ * - Input: root = [3, 4, 5, 1, 2, null, null, null, null, 0], subRoot = [4, 1, 2]
+ * Output: false
+ * Explanation: Node 4 in root has descendant 0 under node 2, whereas node 2 in subRoot is a
+ * leaf; since a subtree must include all descendants, no exact match exists.
  *
- * <p>Technique: Structural Tree Comparison Recursion (extending Same Tree check across candidate
+ * Technique: Structural Tree Comparison Recursion (extending Same Tree check across candidate
  * subtree roots), from Trees.md section "Common problems".
  */
 public class SubtreeOfAnotherTree {

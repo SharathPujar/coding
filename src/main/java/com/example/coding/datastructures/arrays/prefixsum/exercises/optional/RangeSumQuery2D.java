@@ -5,27 +5,23 @@ import java.util.Arrays;
 /**
  * Range Sum Query 2D - Immutable (LeetCode 304 style).
  *
- * <p>Given a 2D integer {@code matrix} and a list of rectangular queries
- * {@code queries[i] = [row1, col1, row2, col2]}, return an array containing the
+ * Given a 2D integer matrix and a list of rectangular queries
+ * queries[i] = [row1, col1, row2, col2], return an array containing the
  * sum of elements inside the rectangle defined by upper-left corner
- * {@code (row1, col1)} and lower-right corner {@code (row2, col2)} inclusive.
+ * (row1, col1) and lower-right corner (row2, col2) inclusive.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= matrix.length, matrix[0].length <= 200}</li>
- *   <li>{@code -10^4 <= matrix[r][c] <= 10^4}</li>
- *   <li>{@code 0 <= row1 <= row2 < matrix.length}, {@code 0 <= col1 <= col2 < matrix[0].length}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= matrix.length, matrix[0].length <= 200
+ * - -10^4 <= matrix[r][c] <= 10^4
+ * - 0 <= row1 <= row2 < matrix.length, 0 <= col1 <= col2 < matrix[0].length
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: matrix = [[1, 2], [3, 4]], queries = [[0, 0, 0, 0], [0, 0, 1, 1], [1, 0, 1, 1]]
  * Output: [1, 10, 7]
  * Explanation: Submatrix sums are matrix[0][0] = 1 for [0,0,0,0], all 4 cells (1+2+3+4) = 10 for [0,0,1,1], and bottom row (3+4) = 7 for [1,0,1,1].
- * </pre>
  *
- * <p>Technique: 2D Prefix Sum with inclusion-exclusion
- * ({@code PrefixSum.md} section: "Basic > 2D Prefix Sum").
+ * Technique: 2D Prefix Sum with inclusion-exclusion
+ * (PrefixSum.md section: "Basic > 2D Prefix Sum").
  */
 public class RangeSumQuery2D {
 

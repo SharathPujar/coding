@@ -3,33 +3,29 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.bi
 /**
  * Maximum Compatibility Score Sum
  *
- * <p>There is a survey that consists of {@code n} questions where each question's answer is either
- * {@code 0} or {@code 1}. The survey was given to {@code m} students and {@code m} mentors. The
+ * There is a survey that consists of n questions where each question's answer is either
+ * 0 or 1. The survey was given to m students and m mentors. The
  * compatibility score between a student and a mentor is the number of answers that are the same
  * for both of them. Each student must be assigned to one unique mentor. Return the maximum
  * compatibility score sum that can be achieved.
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= m <= 8}, {@code 1 <= n <= 8}</li>
- *   <li>{@code students[i][k]} and {@code mentors[j][k]} are either {@code 0} or {@code 1}.</li>
- * </ul>
+ * Constraints:
+ * - 1 <= m <= 8, 1 <= n <= 8
+ * - students[i][k] and mentors[j][k] are either 0 or 1.
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: students = [[1,1,0],[1,0,1],[0,0,1]], mentors = [[1,0,0],[0,0,1],[1,1,0]]
  * Output: 8
  * Explanation: Pair student 0 with mentor 2 (score 3), student 1 with mentor 0 (score 2),
- *              and student 2 with mentor 1 (score 3), giving total compatibility 3 + 2 + 3 = 8.
+ * and student 2 with mentor 1 (score 3), giving total compatibility 3 + 2 + 3 = 8.
  *
  * Input: students = [[0,0],[0,0],[0,0]], mentors = [[1,1],[1,1],[1,1]]
  * Output: 0
  * Explanation: Every student answered [0, 0] while every mentor answered [1, 1],
- *              so all pairs have 0 matching answers and any assignment totals 0.
- * </pre>
+ * so all pairs have 0 matching answers and any assignment totals 0.
  *
- * <p>Technique practised: Assignment / Matching Bitmask DP using {@code Integer.bitCount(mask)}
- * (see {@code BitManipulationBitmask.md} - "Minimum XOR Sum of Two Arrays - Bitmask DP").
+ * Technique practised: Assignment / Matching Bitmask DP using Integer.bitCount(mask)
+ * (see BitManipulationBitmask.md - "Minimum XOR Sum of Two Arrays - Bitmask DP").
  */
 public class MaximumCompatibilityScoreSum {
 

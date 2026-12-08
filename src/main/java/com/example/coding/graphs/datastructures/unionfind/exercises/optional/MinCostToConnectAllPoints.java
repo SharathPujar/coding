@@ -5,19 +5,16 @@ import java.util.Arrays;
 /**
  * Min Cost to Connect All Points.
  *
- * <p>Problem: You are given an array {@code points} representing integer coordinates of some points
- * on a 2D-plane, where {@code points[i] = [xi, yi]}. The cost of connecting two points
- * {@code [xi, yi]} and {@code [xj, yj]} is the Manhattan distance {@code |xi - xj| + |yi - yj|}.
+ * Problem: You are given an array points representing integer coordinates of some points
+ * on a 2D-plane, where points[i] = [xi, yi]. The cost of connecting two points
+ * [xi, yi] and [xj, yj] is the Manhattan distance |xi - xj| + |yi - yj|.
  * Return the minimum cost to make all points connected (exactly one simple path between any two points).
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= points.length <= 1000}</li>
- *   <li>{@code -10^6 <= xi, yi <= 10^6}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= points.length <= 1000
+ * - -10^6 <= xi, yi <= 10^6
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: points = [[0,0],[2,2],[3,10],[5,2],[7,0]]
  * Output: 20
  * Explanation: Kruskal's MST selects [2,2]-[5,2] (3), [0,0]-[2,2] (4), [5,2]-[7,0] (4),
@@ -27,16 +24,15 @@ import java.util.Arrays;
  * Output: 18
  * Explanation: Pairwise distances are [-2,5]-[-4,1] = 6, [3,12]-[-2,5] = 12, and [3,12]-[-4,1] = 18;
  * picking the two smallest edges connects all 3 points with cost 6 + 12 = 18.
- * </pre>
  *
- * <p>Technique: Usages &gt; Kruskal's Minimum Spanning Tree (MST) Algorithm.
+ * Technique: Usages > Kruskal's Minimum Spanning Tree (MST) Algorithm.
  */
 public class MinCostToConnectAllPoints {
 
     /**
      * Computes the minimum Manhattan-distance MST weight connecting all points.
      *
-     * @param points array of 2D coordinates {@code [x, y]}
+     * @param points array of 2D coordinates [x, y]
      * @return minimum total connection cost
      */
     public static int minCostConnectPoints(int[][] points) {

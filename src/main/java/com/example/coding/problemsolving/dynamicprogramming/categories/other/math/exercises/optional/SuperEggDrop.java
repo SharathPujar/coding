@@ -3,21 +3,18 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.ma
 /**
  * Super Egg Drop
  *
- * <p>You are given {@code k} identical eggs and a building with {@code n} floors labeled
- * from {@code 1} to {@code n}. There exists a threshold floor {@code f} ({@code 0 <= f <= n})
- * such that any egg dropped from a floor higher than {@code f} will break, and any egg
- * dropped from floor {@code f} or below will not break (and can be reused).
- * Return the minimum number of moves required to determine {@code f} with certainty
+ * You are given k identical eggs and a building with n floors labeled
+ * from 1 to n. There exists a threshold floor f (0 <= f <= n)
+ * such that any egg dropped from a floor higher than f will break, and any egg
+ * dropped from floor f or below will not break (and can be reused).
+ * Return the minimum number of moves required to determine f with certainty
  * in the worst case.
  *
- * <p>Constraints:
- * <ul>
- *   <li>1 &lt;= k &lt;= 100</li>
- *   <li>1 &lt;= n &lt;= 10^4</li>
- * </ul>
+ * Constraints:
+ * - 1 <= k <= 100
+ * - 1 <= n <= 10^4
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: k = 1, n = 2
  * Output: 2
  * Explanation: With 1 egg, test sequentially from floor 1 to floor 2: drop at floor 1
@@ -35,10 +32,9 @@ package com.example.coding.problemsolving.dynamicprogramming.categories.other.ma
  * Explanation: With 3 moves, at most dp[3][3] = 7 floors can be covered; with 4 moves,
  * drop at floor 7 so a break leaves 2 eggs and 3 moves for floors 1..6 (dp[3][2] = 6)
  * and survival leaves 3 eggs and 3 moves for floors 8..14 (dp[3][3] = 7): 6 + 7 + 1 = 14.
- * </pre>
  *
- * <p>Technique: Mathematical Dynamic Programming (moves-by-eggs recurrence
- * {@code dp[m][k] = dp[m-1][k-1] + dp[m-1][k] + 1}) or DP with binary search
+ * Technique: Mathematical Dynamic Programming (moves-by-eggs recurrence
+ * dp[m][k] = dp[m-1][k-1] + dp[m-1][k] + 1) or DP with binary search
  * (see Math.md, section "### Hard" - Super Egg Drop).
  */
 public class SuperEggDrop {

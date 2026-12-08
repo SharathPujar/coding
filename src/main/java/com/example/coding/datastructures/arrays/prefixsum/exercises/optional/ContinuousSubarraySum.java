@@ -3,24 +3,19 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.optional;
 /**
  * Continuous Subarray Sum (LeetCode 523).
  *
- * <p>Given an integer array {@code nums} and an integer {@code k}, return
- * {@code true} if {@code nums} has a good subarray, or {@code false} otherwise.
+ * Given an integer array nums and an integer k, return
+ * true if nums has a good subarray, or false otherwise.
  * A good subarray is a contiguous subarray where:
- * <ul>
- *   <li>Its length is at least two, and</li>
- *   <li>The sum of its elements is a multiple of {@code k} (note that {@code 0}
- *       is always a multiple of {@code k}).</li>
- * </ul>
+ * - Its length is at least two, and
+ * - The sum of its elements is a multiple of k (note that 0
+ * is always a multiple of k).
  *
- * <p>Constraints:
- * <ul>
- *   <li>{@code 1 <= nums.length <= 10^5}</li>
- *   <li>{@code 0 <= nums[i] <= 10^9}</li>
- *   <li>{@code 1 <= k <= 2^31 - 1}</li>
- * </ul>
+ * Constraints:
+ * - 1 <= nums.length <= 10^5
+ * - 0 <= nums[i] <= 10^9
+ * - 1 <= k <= 2^31 - 1
  *
- * <p>Examples:
- * <pre>
+ * Examples:
  * Input: nums = [23, 2, 4, 6, 7], k = 6
  * Output: true
  * Explanation: Subarray [2, 4] (indices 1..2) has length 2 and sum 2 + 4 = 6, which is a multiple of 6.
@@ -28,15 +23,14 @@ package com.example.coding.datastructures.arrays.prefixsum.exercises.optional;
  * Input: nums = [23, 2, 6, 4, 7], k = 13
  * Output: false
  * Explanation: Prefix sums mod 13 are 10, 12, 5, 9, 3 (all distinct and non-zero), so no subarray of length >= 2 sums to a multiple of 13.
- * </pre>
  *
- * <p>Technique: Prefix Sum Modulo Remainder + Earliest-Index HashMap
- * ({@code PrefixSum.md} section: "Basic > With HashMaps > Subarray sums divisible by k").
+ * Technique: Prefix Sum Modulo Remainder + Earliest-Index HashMap
+ * (PrefixSum.md section: "Basic > With HashMaps > Subarray sums divisible by k").
  */
 public class ContinuousSubarraySum {
 
     /**
-     * Checks whether there is a subarray of length >= 2 whose sum is a multiple of {@code k}.
+     * Checks whether there is a subarray of length >= 2 whose sum is a multiple of k.
      *
      * @param nums the input integer array
      * @param k    the positive integer divisor
