@@ -280,6 +280,34 @@ public int maxSubArrayLen(int[] nums, int k) {
 
 #### Minimum Operations to Reduce X to Zero
 
+You are given an integer array `nums` and an integer `x`. In one operation, you can either remove the leftmost or the rightmost element from the array `nums` and subtract its value from `x`. Note that this **modifies** the array for future operations.
+
+Return *the* ***minimum number*** *of operations to reduce* `x` *to* ***exactly*** `0` *if it is possible, otherwise, return* `-1`. 
+
+**Example 1:**
+
+```
+Input: nums = [1,1,4,2,3], x = 5
+Output: 2
+Explanation: The optimal solution is to remove the last two elements to reduce x to zero.
+```
+
+**Example 2:**
+
+```
+Input: nums = [5,6,7,8,9], x = 4
+Output: -1
+```
+
+**Example 3:**
+
+```
+Input: nums = [3,2,20,1,1,3], x = 10
+Output: 5
+Explanation: The optimal solution is to remove the last three elements and the first two elements (5 operations in total) to reduce x to zero.
+```
+
+  
 Initially, this question might look like a DP problem: pick either left or right recursively and collect the number of operations along the way. A brute force approach would result in an `O(2^n)` complexity which isn't great. Memoization would improve this but we'll exceed the memory limit as I've tested. Besides, we can do better.
 
 By simply reframing the question, we can come up with an `O(n)` complexity solution. The difficulty in this question arises from deciding whether to choose the left or the right element to remove at any given point. However, while we're removing elements from the array, we're definitely going to be letting some elements remain as well. In particular, the middle elements.
@@ -433,6 +461,3 @@ public static int kConcatenationMaxSum(int[] arr, int k) {
 }
 ```
 
-### With Greedy
-
-## Summary
