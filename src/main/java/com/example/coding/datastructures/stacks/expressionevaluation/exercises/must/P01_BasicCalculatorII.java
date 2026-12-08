@@ -1,0 +1,53 @@
+package com.example.coding.datastructures.stacks.expressionevaluation.exercises.must;
+
+import java.util.*;
+
+/**
+ * Basic Calculator II (LeetCode 227).
+ *
+ * Given a string s representing an arithmetic expression containing non-negative
+ * integers, '+', '-', '*', '/', and spaces, evaluate the
+ * expression respecting standard operator precedence ('*' and '/' before
+ * '+' and '-'). Integer division should truncate toward zero.
+ *
+ * Constraints:
+ * - 1 <= s.length <= 3 * 10^5
+ * - s is a valid expression with non-negative integers and operators +, -, *, /.
+ * - Division by zero will not occur; intermediate and final results fit in a 32-bit signed integer.
+ *
+ * Examples:
+ * Input:  "3+2*2"
+ * Output: 7
+ * Explanation: '*' has higher precedence than '+', so 2 * 2 = 4 is
+ * evaluated first, then 3 + 4 = 7.
+ *
+ * Input:  "10+2*6-4/2"
+ * Output: 20
+ * Explanation: Multiplication and division run first (2 * 6 = 12,
+ * 4 / 2 = 2), leaving 10 + 12 - 2 = 20.
+ *
+ * Technique: Single-stack operator precedence evaluation
+ * (see ExpressionEvaluation.md: "Basic Expression Evaluation — Evaluate an Arithmetic Expression
+ * with +, -, *, /").
+ */
+public class P01_BasicCalculatorII {
+
+    public static int calculate(String s) {
+        // TODO: Implement stack-based evaluation respecting '*', '/' precedence over '+', '-'.
+        return 0;
+    }
+
+    private static void check(String name, int expected, int actual) {
+        String status = (expected == actual) ? "PASS" : "FAIL";
+        System.out.println(status + " | " + name + " | expected=" + expected + ", actual=" + actual);
+    }
+
+    public static void main(String[] args) {
+        check("precedence multiplication", 7, calculate("3+2*2"));
+        check("integer division", 1, calculate(" 3/2 "));
+        check("mixed with spaces", 5, calculate(" 3+5 / 2 "));
+        check("multi-digit mixed ops", 20, calculate("10+2*6-4/2"));
+        check("subtraction and division", 13, calculate("14-3/2"));
+        check("single zero", 0, calculate("0"));
+    }
+}
